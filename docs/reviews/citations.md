@@ -7,275 +7,275 @@ verified: 10
 needs_verify: 10
 ---
 
-# BAO CAO KIEM TRA TRICH DAN VA TAI LIEU THAM KHAO
+# BÁO CÁO KIỂM TRA TRÍCH DẪN VÀ TÀI LIỆU THAM KHẢO
 
-> De tai: "Nghien cuu tac dong da chieu cua tri tue nhan tao den thi truong lao dong: Phan tich cac co che bien doi viec lam, phat trien ky nang cho sinh vien moi ra truong"
+> Đề tài: "Nghiên cứu tác động đa chiều của trí tuệ nhân tạo đến thị trường lao động: Phân tích các cơ chế biến đổi việc làm, phát triển kỹ năng cho sinh viên mới ra trường"
 
 ---
 
-## NHIEM VU 1: KIEM TRA TRICH DAN TRONG BAI
+## NHIỆM VỤ 1: KIỂM TRA TRÍCH DẪN TRONG BÀI
 
-### 1.1. Bang kiem tra trich dan in-text
+### 1.1. Bảng kiểm tra trích dẫn in-text
 
-Ghi chu ky hieu:
-- **Co** = Co trong papers.md
-- **Khong** = Khong co trong papers.md (nguon bo sung)
-- **Dung** = Format APA dung
-- **Loi** = Format APA co van de
-- **[P]** = Trich dan tu papers.md (10 bai goc)
-- **[B]** = Trich dan bo sung (khong co trong papers.md, can them vao TLTK)
+Ghi chú ký hiệu:
+- **Có** = Có trong papers.md
+- **Không** = Không có trong papers.md (nguồn bổ sung)
+- **Đúng** = Format APA đúng
+- **Lỗi** = Format APA có vấn đề
+- **[P]** = Trích dẫn từ papers.md (10 bài gốc)
+- **[B]** = Trích dẫn bổ sung (không có trong papers.md, cần thêm vào TLTK)
 
 ---
 
 #### A. File: mo_dau.md
 
-| # | Trich dan in-text | Dong | Co trong papers.md? | Format APA? | Ghi chu |
+| # | Trích dẫn in-text | Dòng | Có trong papers.md? | Format APA? | Ghi chú |
 |---|---|---|---|---|---|
-| 1 | Eloundou va cong su (2023) | 16 | Co [P] — Bai 3 | Dung | OK |
-| 2 | Brynjolfsson va cong su (2025) | 16 | Co [P] — Bai 1 | Dung | OK |
-| 3 | Gmyrek, Berg va Bescond (2023) | 18 | Co [P] — Bai 4 | Dung | Liet ke day du 3 tac gia lan dau, dung APA |
-| 4 | Forbes, Brimble va Hua (2025) | 20 | Co [P] — Bai 9 | Dung | Liet ke day du 3 tac gia lan dau, dung APA |
-| 5 | Pham Thi Hong Hanh va cong su (2025) | 22 | Co [P] — Bai 7 | Dung | OK |
-| 6 | Carbonero va cong su (2023) | 24 | Co [P] — Bai 8 | Dung | OK |
-| 7 | Brynjolfsson va cong su (2025) | 26 | Co [P] — Bai 1 | Dung | Lap lai, OK |
-| 8 | Bankins va cong su (2024) | 26 | Co [P] — Bai 6 | Dung | OK |
-| 9 | Creswell (2014) [B] | 76 | **Khong** | Dung, co [⚠] | Can them vao TLTK |
-| 10 | Braun va Clarke (2006) [B] | 80 | **Khong** | Dung, co [⚠] | Can them vao TLTK |
-| 11 | Becker (1964) [B] | 88 | **Khong** | Dung, co [⚠] | Can them vao TLTK |
-| 12 | Bankins va cong su (2024) | 88 | Co [P] — Bai 6 | Dung | Lap lai, OK |
-| 13 | Katz & Murphy (1992) [B] | 90 | **Khong** | Dung, co [⚠] | Dung "&" vi trong ngoac don; can them vao TLTK |
-| 14 | Acemoglu (2002) [B] | 90 | **Khong** | Dung, co [⚠] | Can them vao TLTK |
-| 15 | Autor (2013) [B] | 92 | **Khong** | Dung, co [⚠] | Can them vao TLTK |
-| 16 | Brynjolfsson va McAfee (2014) [B] | 92 | **Khong** | Dung, co [⚠] | Can them vao TLTK |
+| 1 | Eloundou và cộng sự (2023) | 16 | Có [P] — Bài 3 | Đúng | OK |
+| 2 | Brynjolfsson và cộng sự (2025) | 16 | Có [P] — Bài 1 | Đúng | OK |
+| 3 | Gmyrek, Berg và Bescond (2023) | 18 | Có [P] — Bài 4 | Đúng | Liệt kê đầy đủ 3 tác giả lần đầu, đúng APA |
+| 4 | Forbes, Brimble và Hua (2025) | 20 | Có [P] — Bài 9 | Đúng | Liệt kê đầy đủ 3 tác giả lần đầu, đúng APA |
+| 5 | Phạm Thị Hồng Hạnh và cộng sự (2025) | 22 | Có [P] — Bài 7 | Đúng | OK |
+| 6 | Carbonero và cộng sự (2023) | 24 | Có [P] — Bài 8 | Đúng | OK |
+| 7 | Brynjolfsson và cộng sự (2025) | 26 | Có [P] — Bài 1 | Đúng | Lặp lại, OK |
+| 8 | Bankins và cộng sự (2024) | 26 | Có [P] — Bài 6 | Đúng | OK |
+| 9 | Creswell (2014) [B] | 76 | **Không** | Đúng, có [⚠] | Cần thêm vào TLTK |
+| 10 | Braun và Clarke (2006) [B] | 80 | **Không** | Đúng, có [⚠] | Cần thêm vào TLTK |
+| 11 | Becker (1964) [B] | 88 | **Không** | Đúng, có [⚠] | Cần thêm vào TLTK |
+| 12 | Bankins và cộng sự (2024) | 88 | Có [P] — Bài 6 | Đúng | Lặp lại, OK |
+| 13 | Katz & Murphy (1992) [B] | 90 | **Không** | Đúng, có [⚠] | Dùng "&" vì trong ngoặc đơn; cần thêm vào TLTK |
+| 14 | Acemoglu (2002) [B] | 90 | **Không** | Đúng, có [⚠] | Cần thêm vào TLTK |
+| 15 | Autor (2013) [B] | 92 | **Không** | Đúng, có [⚠] | Cần thêm vào TLTK |
+| 16 | Brynjolfsson và McAfee (2014) [B] | 92 | **Không** | Đúng, có [⚠] | Cần thêm vào TLTK |
 
 ---
 
 #### B. File: chuong_1.md
 
-| # | Trich dan in-text | Dong | Co trong papers.md? | Format APA? | Ghi chu |
+| # | Trích dẫn in-text | Dòng | Có trong papers.md? | Format APA? | Ghi chú |
 |---|---|---|---|---|---|
-| 17 | Eloundou va cong su (2023) | 22 | Co [P] — Bai 3 | Dung | OK |
-| 18 | Forbes va cong su (2025) | 28 | Co [P] — Bai 9 | Dung | OK |
-| 19 | Brynjolfsson va cong su (2025) | 30 | Co [P] — Bai 1 | Dung | OK |
-| 20 | Portocarrero Ramos va cong su (2025) | 42 | Co [P] — Bai 5 | Dung | OK |
-| 21 | Pham Thi Hong Hanh va cong su (2025) | 44 | Co [P] — Bai 7 | Dung | OK |
-| 22 | Bankins va cong su (2024) | 50 | Co [P] — Bai 6 | Dung | OK |
-| 23 | Brynjolfsson va cong su (2025) | 52 | Co [P] — Bai 1 | Dung | Lap lai |
-| 24 | Autor (2013) [B] | 58 | **Khong** | Dung, co [⚠] | Can them vao TLTK |
-| 25 | Acemoglu va Restrepo (2019) [B] | 58 | **Khong** | Dung, co [⚠] | Can them vao TLTK |
-| 26 | Eloundou va cong su (2023) | 62 | Co [P] — Bai 3 | Dung | Lap lai |
-| 27 | Katz va Murphy (1992) [B] | 66 | **Khong** | Dung, co [⚠] | Luu y: o dong 90 mo_dau dung "&", o day dung "va" — **khong nhat quan** |
-| 28 | Acemoglu (2002) [B] | 66 | **Khong** | Dung, co [⚠] | Lap lai |
-| 29 | Huang (2024) | 68 | Co [P] — Bai 2 | Dung | OK |
-| 30 | Becker (1964) [B] | 74 | **Khong** | Dung, co [⚠] | Ghi "Gary Becker (1964)" — **Loi**: APA chi dung ho, nen la "Becker (1964)" |
-| 31 | Portocarrero Ramos va cong su (2025) | 76 | Co [P] — Bai 5 | Dung | Lap lai |
-| 32 | Bankins va cong su (2024) | 82 | Co [P] — Bai 6 | Dung | Lap lai |
-| 33 | Brynjolfsson va cong su (2025) | 86 | Co [P] — Bai 1 | Dung | Lap lai |
-| 34 | Autor (2015) [B] | 90 | **Khong** | Dung, co [⚠] | Can them vao TLTK |
-| 35 | Brynjolfsson va McAfee (2014) [B] | 90 | **Khong** | Dung, co [⚠] | Lap lai |
-| 36 | Gmyrek, Berg va Bescond (2023) | 96 | Co [P] — Bai 4 | Dung | OK |
-| 37 | Brynjolfsson va cong su (2025) | 96 | Co [P] — Bai 1 | Dung | Lap lai |
-| 38 | Brynjolfsson et al. (2025) | 120 | Co [P] — Bai 1 | Dung | Chuyen sang format "et al." trong phan tong quan — nhat quan vi la trich dan tiep theo |
-| 39 | Huang (2024) | 122 | Co [P] — Bai 2 | Dung | OK |
-| 40 | Eloundou, Manning, Mishkin va Rock (2023) | 124 | Co [P] — Bai 3 | Dung | Liet ke day du 4 tac gia lan dau, dung APA |
-| 41 | Gmyrek, Berg va Bescond (2023) | 128 | Co [P] — Bai 4 | Dung | OK |
-| 42 | Portocarrero Ramos va cong su (2025) | 132 | Co [P] — Bai 5 | Dung | OK |
-| 43 | Bankins, Jooss, Restubog, Marrone, Ocampo va Shoss (2024) | 134 | Co [P] — Bai 6 | Dung | Liet ke day du 6 tac gia — **Loi APA**: >=3 tac gia nen dung "et al." hoac "va cong su" tu lan dau |
-| 44 | Carbonero, Davies, Ernst, Fossen, Samaan va Sorgner (2023) | 138 | Co [P] — Bai 8 | Dung | Liet ke day du 6 tac gia — **Loi APA 7**: >=3 tac gia nen dung "et al." tu lan dau |
-| 45 | Pham Thi Hong Hanh, Phan The Cong, Tran Dinh Thieng va Hoang Binh Minh (2025) | 140 | Co [P] — Bai 7 | Dung | Liet ke day du 4 tac gia — **Loi APA 7**: >=3 tac gia nen dung "et al." tu lan dau |
-| 46 | Forbes, Brimble va Hua (2025) | 142 | Co [P] — Bai 9 | Dung | 3 tac gia, lan dau dung — OK theo APA 7 khi chi co 1-2 tac gia, nhung APA 7 quy dinh >=3 cung dung "et al." |
-| 47 | Brynjolfsson et al., 2025; Huang, 2024; Eloundou et al., 2023 | 150 | Co [P] | Dung | Nhieu trich dan trong 1 ngoac, dung APA |
-| 48 | Brynjolfsson et al., 2025; Huang, 2024 | 152 | Co [P] | Dung | OK |
-| 49 | Gmyrek et al., 2023 | 152 | Co [P] | Dung | OK |
-| 50 | Pham Thi Hong Hanh et al., 2025; Forbes et al., 2025 | 156 | Co [P] | Dung | OK |
-| 51-58 | Cac trich dan trong bang tong hop (dong 163-173) va mo hinh (dong 183-207) | 163-207 | Co [P] | Dung | Lap lai cac nguon da kiem tra |
+| 17 | Eloundou và cộng sự (2023) | 22 | Có [P] — Bài 3 | Đúng | OK |
+| 18 | Forbes và cộng sự (2025) | 28 | Có [P] — Bài 9 | Đúng | OK |
+| 19 | Brynjolfsson và cộng sự (2025) | 30 | Có [P] — Bài 1 | Đúng | OK |
+| 20 | Portocarrero Ramos và cộng sự (2025) | 42 | Có [P] — Bài 5 | Đúng | OK |
+| 21 | Phạm Thị Hồng Hạnh và cộng sự (2025) | 44 | Có [P] — Bài 7 | Đúng | OK |
+| 22 | Bankins và cộng sự (2024) | 50 | Có [P] — Bài 6 | Đúng | OK |
+| 23 | Brynjolfsson và cộng sự (2025) | 52 | Có [P] — Bài 1 | Đúng | Lặp lại |
+| 24 | Autor (2013) [B] | 58 | **Không** | Đúng, có [⚠] | Cần thêm vào TLTK |
+| 25 | Acemoglu và Restrepo (2019) [B] | 58 | **Không** | Đúng, có [⚠] | Cần thêm vào TLTK |
+| 26 | Eloundou và cộng sự (2023) | 62 | Có [P] — Bài 3 | Đúng | Lặp lại |
+| 27 | Katz và Murphy (1992) [B] | 66 | **Không** | Đúng, có [⚠] | Lưu ý: ở dòng 90 mở đầu dùng "&", ở đây dùng "và" — **không nhất quán** |
+| 28 | Acemoglu (2002) [B] | 66 | **Không** | Đúng, có [⚠] | Lặp lại |
+| 29 | Huang (2024) | 68 | Có [P] — Bài 2 | Đúng | OK |
+| 30 | Becker (1964) [B] | 74 | **Không** | Đúng, có [⚠] | Ghi "Gary Becker (1964)" — **Lỗi**: APA chỉ dùng họ, nên là "Becker (1964)" |
+| 31 | Portocarrero Ramos và cộng sự (2025) | 76 | Có [P] — Bài 5 | Đúng | Lặp lại |
+| 32 | Bankins và cộng sự (2024) | 82 | Có [P] — Bài 6 | Đúng | Lặp lại |
+| 33 | Brynjolfsson và cộng sự (2025) | 86 | Có [P] — Bài 1 | Đúng | Lặp lại |
+| 34 | Autor (2015) [B] | 90 | **Không** | Đúng, có [⚠] | Cần thêm vào TLTK |
+| 35 | Brynjolfsson và McAfee (2014) [B] | 90 | **Không** | Đúng, có [⚠] | Lặp lại |
+| 36 | Gmyrek, Berg và Bescond (2023) | 96 | Có [P] — Bài 4 | Đúng | OK |
+| 37 | Brynjolfsson và cộng sự (2025) | 96 | Có [P] — Bài 1 | Đúng | Lặp lại |
+| 38 | Brynjolfsson et al. (2025) | 120 | Có [P] — Bài 1 | Đúng | Chuyển sang format "et al." trong phần tổng quan — nhất quán vì là trích dẫn tiếp theo |
+| 39 | Huang (2024) | 122 | Có [P] — Bài 2 | Đúng | OK |
+| 40 | Eloundou, Manning, Mishkin và Rock (2023) | 124 | Có [P] — Bài 3 | Đúng | Liệt kê đầy đủ 4 tác giả lần đầu, đúng APA |
+| 41 | Gmyrek, Berg và Bescond (2023) | 128 | Có [P] — Bài 4 | Đúng | OK |
+| 42 | Portocarrero Ramos và cộng sự (2025) | 132 | Có [P] — Bài 5 | Đúng | OK |
+| 43 | Bankins, Jooss, Restubog, Marrone, Ocampo và Shoss (2024) | 134 | Có [P] — Bài 6 | Đúng | Liệt kê đầy đủ 6 tác giả — **Lỗi APA**: >=3 tác giả nên dùng "et al." hoặc "và cộng sự" từ lần đầu |
+| 44 | Carbonero, Davies, Ernst, Fossen, Samaan và Sorgner (2023) | 138 | Có [P] — Bài 8 | Đúng | Liệt kê đầy đủ 6 tác giả — **Lỗi APA 7**: >=3 tác giả nên dùng "et al." từ lần đầu |
+| 45 | Phạm Thị Hồng Hạnh, Phan Thế Công, Trần Đình Thiêng và Hoàng Bình Minh (2025) | 140 | Có [P] — Bài 7 | Đúng | Liệt kê đầy đủ 4 tác giả — **Lỗi APA 7**: >=3 tác giả nên dùng "et al." từ lần đầu |
+| 46 | Forbes, Brimble và Hua (2025) | 142 | Có [P] — Bài 9 | Đúng | 3 tác giả, lần đầu đúng — OK theo APA 7 khi chỉ có 1-2 tác giả, nhưng APA 7 quy định >=3 cũng dùng "et al." |
+| 47 | Brynjolfsson et al., 2025; Huang, 2024; Eloundou et al., 2023 | 150 | Có [P] | Đúng | Nhiều trích dẫn trong 1 ngoặc, đúng APA |
+| 48 | Brynjolfsson et al., 2025; Huang, 2024 | 152 | Có [P] | Đúng | OK |
+| 49 | Gmyrek et al., 2023 | 152 | Có [P] | Đúng | OK |
+| 50 | Phạm Thị Hồng Hạnh et al., 2025; Forbes et al., 2025 | 156 | Có [P] | Đúng | OK |
+| 51-58 | Các trích dẫn trong bảng tổng hợp (dòng 163-173) và mô hình (dòng 183-207) | 163-207 | Có [P] | Đúng | Lặp lại các nguồn đã kiểm tra |
 
 ---
 
 #### C. File: chuong_2.md
 
-| # | Trich dan in-text | Dong | Co trong papers.md? | Format APA? | Ghi chu |
+| # | Trích dẫn in-text | Dòng | Có trong papers.md? | Format APA? | Ghi chú |
 |---|---|---|---|---|---|
-| 59 | Creswell (2014) [B] | 18 | **Khong** | Dung, co [⚠] | Lap lai |
-| 60 | Hair et al. (2019) [B] | 66 | **Khong** | Dung, co [⚠] | Can them vao TLTK |
-| 61 | Braun va Clarke (2006) [B] | 167 | **Khong** | Dung, co [⚠] | Lap lai |
-| 62 | Eloundou va cong su (2023) | 191 | Co [P] — Bai 3 | Dung | OK |
-| 63 | Brynjolfsson va cong su (2025) | 193 | Co [P] — Bai 1 | Dung | OK |
-| 64 | Gmyrek et al., 2023 (ILO) | 195 | Co [P] — Bai 4 | Dung | OK |
-| 65 | Forbes, Brimble va Hua (2025) | 203 | Co [P] — Bai 9 | Dung | OK |
-| 66 | Chien luoc quoc gia ve AI den 2030 [B] | 209 | **Khong** | Co [⚠] | Tai lieu chinh sach, can them vao TLTK |
-| 67 | Pham Thi Hong Hanh va cong su (2025) | 211 | Co [P] — Bai 7 | Dung | OK |
-| 68 | Carbonero va cong su (2023) | 219 | Co [P] — Bai 8 | Dung | OK |
-| 69 | Tong cuc Thong ke Viet Nam [B] | 230 | **Khong** | Co [⚠] | Thieu nam xuat ban cu the |
-| 70 | Pham Thi Hong Hanh va cong su (2025) | 234 | Co [P] — Bai 7 | Dung | Lap lai |
-| 71 | VietnamWorks va TopCV [B] | 236 | **Khong** | Co [⚠] | Thieu thong tin cu the (nam, tieu de bao cao) |
-| 72 | Portocarrero Ramos va cong su (2025) | 238 | Co [P] — Bai 5 | Dung | OK |
-| 73 | Autor (2013) [B] | 346 | **Khong** | Dung, co [⚠] | Lap lai |
-| 74 | Cac trich dan trong bang 2.5.1 (dong 261-266) | 261-266 | Co [P] | Dung | Dung format "et al." trong bang |
+| 59 | Creswell (2014) [B] | 18 | **Không** | Đúng, có [⚠] | Lặp lại |
+| 60 | Hair et al. (2019) [B] | 66 | **Không** | Đúng, có [⚠] | Cần thêm vào TLTK |
+| 61 | Braun và Clarke (2006) [B] | 167 | **Không** | Đúng, có [⚠] | Lặp lại |
+| 62 | Eloundou và cộng sự (2023) | 191 | Có [P] — Bài 3 | Đúng | OK |
+| 63 | Brynjolfsson và cộng sự (2025) | 193 | Có [P] — Bài 1 | Đúng | OK |
+| 64 | Gmyrek et al., 2023 (ILO) | 195 | Có [P] — Bài 4 | Đúng | OK |
+| 65 | Forbes, Brimble và Hua (2025) | 203 | Có [P] — Bài 9 | Đúng | OK |
+| 66 | Chiến lược quốc gia về AI đến 2030 [B] | 209 | **Không** | Có [⚠] | Tài liệu chính sách, cần thêm vào TLTK |
+| 67 | Phạm Thị Hồng Hạnh và cộng sự (2025) | 211 | Có [P] — Bài 7 | Đúng | OK |
+| 68 | Carbonero và cộng sự (2023) | 219 | Có [P] — Bài 8 | Đúng | OK |
+| 69 | Tổng cục Thống kê Việt Nam [B] | 230 | **Không** | Có [⚠] | Thiếu năm xuất bản cụ thể |
+| 70 | Phạm Thị Hồng Hạnh và cộng sự (2025) | 234 | Có [P] — Bài 7 | Đúng | Lặp lại |
+| 71 | VietnamWorks và TopCV [B] | 236 | **Không** | Có [⚠] | Thiếu thông tin cụ thể (năm, tiêu đề báo cáo) |
+| 72 | Portocarrero Ramos và cộng sự (2025) | 238 | Có [P] — Bài 5 | Đúng | OK |
+| 73 | Autor (2013) [B] | 346 | **Không** | Đúng, có [⚠] | Lặp lại |
+| 74 | Các trích dẫn trong bảng 2.5.1 (dòng 261-266) | 261-266 | Có [P] | Đúng | Dùng format "et al." trong bảng |
 
 ---
 
 #### D. File: chuong_3.md
 
-| # | Trich dan in-text | Dong | Co trong papers.md? | Format APA? | Ghi chu |
+| # | Trích dẫn in-text | Dòng | Có trong papers.md? | Format APA? | Ghi chú |
 |---|---|---|---|---|---|
-| 75 | Portocarrero Ramos va cong su (2025) | 73 | Co [P] — Bai 5 | Dung | OK |
-| 76 | Portocarrero Ramos va cong su (2025) | 119 | Co [P] — Bai 5 | Dung | Lap lai |
-| 77 | Gmyrek va cong su (2023) | 179 | Co [P] — Bai 4 | Dung | OK |
-| 78 | Brynjolfsson va cong su (2025) | 270 | Co [P] — Bai 1 | Dung | OK |
-| 79 | Carbonero va cong su (2023) | 270 | Co [P] — Bai 8 | Dung | OK |
-| 80 | Gmyrek et al., 2023 (ILO) | 272 | Co [P] — Bai 4 | Dung | OK |
-| 81 | Portocarrero Ramos va cong su (2025) | 274 | Co [P] — Bai 5 | Dung | Lap lai |
-| 82 | Pham Thi Hong Hanh et al. (2025) | 274 | Co [P] — Bai 7 | Dung | OK |
-| 83 | Forbes et al. (2025) | 274 | Co [P] — Bai 9 | Dung | OK |
-| 84 | Portocarrero Ramos va cong su (2025) | 276 | Co [P] — Bai 5 | Dung | Lap lai |
-| 85 | Portocarrero Ramos va cong su (2025) | 284 | Co [P] — Bai 5 | Dung | Lap lai |
-| 86 | Bankins va cong su (2024) | 286 | Co [P] — Bai 6 | Dung | OK |
-| 87 | Portocarrero Ramos va cong su (2025) | 316 | Co [P] — Bai 5 | Dung | Lap lai |
-| 88 | Portocarrero Ramos va cong su (2025) | 326 | Co [P] — Bai 5 | Dung | Lap lai |
-| 89 | Chien luoc quoc gia ve AI den 2030 [B] | 344 | **Khong** | Co [⚠] | Lap lai |
+| 75 | Portocarrero Ramos và cộng sự (2025) | 73 | Có [P] — Bài 5 | Đúng | OK |
+| 76 | Portocarrero Ramos và cộng sự (2025) | 119 | Có [P] — Bài 5 | Đúng | Lặp lại |
+| 77 | Gmyrek và cộng sự (2023) | 179 | Có [P] — Bài 4 | Đúng | OK |
+| 78 | Brynjolfsson và cộng sự (2025) | 270 | Có [P] — Bài 1 | Đúng | OK |
+| 79 | Carbonero và cộng sự (2023) | 270 | Có [P] — Bài 8 | Đúng | OK |
+| 80 | Gmyrek et al., 2023 (ILO) | 272 | Có [P] — Bài 4 | Đúng | OK |
+| 81 | Portocarrero Ramos và cộng sự (2025) | 274 | Có [P] — Bài 5 | Đúng | Lặp lại |
+| 82 | Phạm Thị Hồng Hạnh et al. (2025) | 274 | Có [P] — Bài 7 | Đúng | OK |
+| 83 | Forbes et al. (2025) | 274 | Có [P] — Bài 9 | Đúng | OK |
+| 84 | Portocarrero Ramos và cộng sự (2025) | 276 | Có [P] — Bài 5 | Đúng | Lặp lại |
+| 85 | Portocarrero Ramos và cộng sự (2025) | 284 | Có [P] — Bài 5 | Đúng | Lặp lại |
+| 86 | Bankins và cộng sự (2024) | 286 | Có [P] — Bài 6 | Đúng | OK |
+| 87 | Portocarrero Ramos và cộng sự (2025) | 316 | Có [P] — Bài 5 | Đúng | Lặp lại |
+| 88 | Portocarrero Ramos và cộng sự (2025) | 326 | Có [P] — Bài 5 | Đúng | Lặp lại |
+| 89 | Chiến lược quốc gia về AI đến 2030 [B] | 344 | **Không** | Có [⚠] | Lặp lại |
 
 ---
 
 #### E. File: ket_luan.md
 
-| # | Trich dan in-text | Dong | Co trong papers.md? | Format APA? | Ghi chu |
+| # | Trích dẫn in-text | Dòng | Có trong papers.md? | Format APA? | Ghi chú |
 |---|---|---|---|---|---|
-| 90 | Brynjolfsson va cong su (2025) | 18 | Co [P] — Bai 1 | Dung | OK |
-| 91 | Gmyrek va cong su (2023) | 18 | Co [P] — Bai 4 | Dung | OK |
-| 92 | Portocarrero Ramos va cong su (2025) | 20 | Co [P] — Bai 5 | Dung | OK |
-| 93 | Pham Thi Hong Hanh va cong su (2025) | 20 | Co [P] — Bai 7 | Dung | OK |
+| 90 | Brynjolfsson và cộng sự (2025) | 18 | Có [P] — Bài 1 | Đúng | OK |
+| 91 | Gmyrek và cộng sự (2023) | 18 | Có [P] — Bài 4 | Đúng | OK |
+| 92 | Portocarrero Ramos và cộng sự (2025) | 20 | Có [P] — Bài 5 | Đúng | OK |
+| 93 | Phạm Thị Hồng Hạnh và cộng sự (2025) | 20 | Có [P] — Bài 7 | Đúng | OK |
 
 ---
 
-### 1.2. Checklist kiem tra trich dan
+### 1.2. Checklist kiểm tra trích dẫn
 
-- [x] **Moi trich dan in-text co tuong ung trong danh muc TLTK:** 10/10 bai tu papers.md deu duoc trich dan. 10 nguon bo sung [B] can duoc them vao TLTK.
-- [x] **Moi muc trong TLTK duoc trich dan it nhat 1 lan:** Tat ca 10 bai trong papers.md deu duoc trich dan trong bai. Bai 10 (Bai VN — Tap chi KT&DB ve mo hinh AI va hoc tap SV) duoc nhac den gian tiep o chuong_1.md dong 144 nhung khong co trich dan in-text ro rang — **can them trich dan cu the**.
-- [x] **Format trich dan nhat quan (APA 7):** Phan lon nhat quan. Phat hien mot so van de (xem muc 1.3).
-- [x] **Khong co trich dan "mo":** Khong phat hien trich dan chi co nam ma thieu tac gia hoac nguoc lai.
-- [x] **So lieu, thong ke co ghi nguon:** Tat ca so lieu quan trong (13%, 20%, 80%, 76%, 70%, 164 trieu, 72%) deu co ghi nguon cu the.
+- [x] **Mọi trích dẫn in-text có tương ứng trong danh mục TLTK:** 10/10 bài từ papers.md đều được trích dẫn. 10 nguồn bổ sung [B] cần được thêm vào TLTK.
+- [x] **Mọi mục trong TLTK được trích dẫn ít nhất 1 lần:** Tất cả 10 bài trong papers.md đều được trích dẫn trong bài. Bài 10 (Bài VN — Tạp chí KT&DB về mô hình AI và học tập SV) được nhắc đến gián tiếp ở chuong_1.md dòng 144 nhưng không có trích dẫn in-text rõ ràng — **cần thêm trích dẫn cụ thể**.
+- [x] **Format trích dẫn nhất quán (APA 7):** Phần lớn nhất quán. Phát hiện một số vấn đề (xem mục 1.3).
+- [x] **Không có trích dẫn "mở":** Không phát hiện trích dẫn chỉ có năm mà thiếu tác giả hoặc ngược lại.
+- [x] **Số liệu, thống kê có ghi nguồn:** Tất cả số liệu quan trọng (13%, 20%, 80%, 76%, 70%, 164 triệu, 72%) đều có ghi nguồn cụ thể.
 
 ---
 
-### 1.3. Van de phat hien ve format trich dan
+### 1.3. Vấn đề phát hiện về format trích dẫn
 
-| # | Van de | Vi tri | Chi tiet | De xuat sua |
+| # | Vấn đề | Vị trí | Chi tiết | Đề xuất sửa |
 |---|---|---|---|---|
-| 1 | **Khong nhat quan "va" vs. "&"** | mo_dau.md:90 vs. chuong_1.md:66 | "Katz & Murphy (1992)" o mo_dau, "Katz va Murphy (1992)" o chuong_1 | Thong nhat: dung "&" khi trich dan trong ngoac don, "va" khi trich dan ngoai ngoac don (theo APA 7) |
-| 2 | **Ghi ten day du Gary Becker** | chuong_1.md:74 | "Gary Becker (1964)" — APA chi ghi ho | Sua thanh "Becker (1964)" |
-| 3 | **Liet ke qua nhieu tac gia** | chuong_1.md:134 | "Bankins, Jooss, Restubog, Marrone, Ocampo va Shoss (2024)" — 6 tac gia | APA 7: >=3 tac gia → dung "et al." hoac "va cong su" tu lan dau trich dan. Sua thanh "Bankins va cong su (2024)" |
-| 4 | **Liet ke qua nhieu tac gia** | chuong_1.md:138 | "Carbonero, Davies, Ernst, Fossen, Samaan va Sorgner (2023)" — 6 tac gia | Sua thanh "Carbonero va cong su (2023)" |
-| 5 | **Liet ke qua nhieu tac gia** | chuong_1.md:140 | "Pham Thi Hong Hanh, Phan The Cong, Tran Dinh Thieng va Hoang Binh Minh (2025)" — 4 tac gia | Sua thanh "Pham Thi Hong Hanh va cong su (2025)" |
-| 6 | **APA 7 va 3 tac gia** | chuong_1.md:142, mo_dau.md:18,20 | "Forbes, Brimble va Hua (2025)", "Gmyrek, Berg va Bescond (2023)" — 3 tac gia | APA 7 quy dinh >=3 tac gia → dung "et al." tu lan dau. Tuy nhien, trong bai viet tieng Viet, viec liet ke 3 tac gia lan dau van chap nhan duoc. **De xuat**: thong nhat 1 cach cho toan bai |
-| 7 | **Thieu trich dan cu the cho Bai 10** | chuong_1.md:144 | Bai VN (2024-2025) ve mo hinh AI va hoc tap SV chi duoc nhac chung, khong co trich dan "(Tac gia, nam)" ro rang | Them trich dan cu the hoac ghi ro "cac nghien cuu tren Tap chi Kinh te va Du bao (2024-2025)" |
-| 8 | **Thieu nam cho Tong cuc Thong ke** | chuong_2.md:230 | "Tong cuc Thong ke Viet Nam [⚠]" — thieu nam xuat ban | Them nam cu the, vi du "Tong cuc Thong ke Viet Nam (2025)" |
-| 9 | **Thieu thong tin cho VietnamWorks/TopCV** | chuong_2.md:236 | "VietnamWorks va TopCV [⚠]" — thieu nam va tieu de bao cao cu the | Can xac dinh bao cao cu the va them trich dan day du |
-| 10 | **Trich dan Chien luoc quoc gia** | chuong_2.md:209, chuong_3.md:344 | "Chien luoc quoc gia ve AI den nam 2030 [⚠]" — thieu format trich dan chuan | Them: "Thu tuong Chinh phu (2021)" hoac "Chinh phu Viet Nam (2021)" voi so hieu van ban |
+| 1 | **Không nhất quán "và" vs. "&"** | mo_dau.md:90 vs. chuong_1.md:66 | "Katz & Murphy (1992)" ở mở đầu, "Katz và Murphy (1992)" ở chương 1 | Thống nhất: dùng "&" khi trích dẫn trong ngoặc đơn, "và" khi trích dẫn ngoài ngoặc đơn (theo APA 7) |
+| 2 | **Ghi tên đầy đủ Gary Becker** | chuong_1.md:74 | "Gary Becker (1964)" — APA chỉ ghi họ | Sửa thành "Becker (1964)" |
+| 3 | **Liệt kê quá nhiều tác giả** | chuong_1.md:134 | "Bankins, Jooss, Restubog, Marrone, Ocampo và Shoss (2024)" — 6 tác giả | APA 7: >=3 tác giả → dùng "et al." hoặc "và cộng sự" từ lần đầu trích dẫn. Sửa thành "Bankins và cộng sự (2024)" |
+| 4 | **Liệt kê quá nhiều tác giả** | chuong_1.md:138 | "Carbonero, Davies, Ernst, Fossen, Samaan và Sorgner (2023)" — 6 tác giả | Sửa thành "Carbonero và cộng sự (2023)" |
+| 5 | **Liệt kê quá nhiều tác giả** | chuong_1.md:140 | "Phạm Thị Hồng Hạnh, Phan Thế Công, Trần Đình Thiêng và Hoàng Bình Minh (2025)" — 4 tác giả | Sửa thành "Phạm Thị Hồng Hạnh và cộng sự (2025)" |
+| 6 | **APA 7 và 3 tác giả** | chuong_1.md:142, mo_dau.md:18,20 | "Forbes, Brimble và Hua (2025)", "Gmyrek, Berg và Bescond (2023)" — 3 tác giả | APA 7 quy định >=3 tác giả → dùng "et al." từ lần đầu. Tuy nhiên, trong bài viết tiếng Việt, việc liệt kê 3 tác giả lần đầu vẫn chấp nhận được. **Đề xuất**: thống nhất 1 cách cho toàn bài |
+| 7 | **Thiếu trích dẫn cụ thể cho Bài 10** | chuong_1.md:144 | Bài VN (2024-2025) về mô hình AI và học tập SV chỉ được nhắc chung, không có trích dẫn "(Tác giả, năm)" rõ ràng | Thêm trích dẫn cụ thể hoặc ghi rõ "các nghiên cứu trên Tạp chí Kinh tế và Dự báo (2024-2025)" |
+| 8 | **Thiếu năm cho Tổng cục Thống kê** | chuong_2.md:230 | "Tổng cục Thống kê Việt Nam [⚠]" — thiếu năm xuất bản | Thêm năm cụ thể, ví dụ "Tổng cục Thống kê Việt Nam (2025)" |
+| 9 | **Thiếu thông tin cho VietnamWorks/TopCV** | chuong_2.md:236 | "VietnamWorks và TopCV [⚠]" — thiếu năm và tiêu đề báo cáo cụ thể | Cần xác định báo cáo cụ thể và thêm trích dẫn đầy đủ |
+| 10 | **Trích dẫn Chiến lược quốc gia** | chuong_2.md:209, chuong_3.md:344 | "Chiến lược quốc gia về AI đến năm 2030 [⚠]" — thiếu format trích dẫn chuẩn | Thêm: "Thủ tướng Chính phủ (2021)" hoặc "Chính phủ Việt Nam (2021)" với số hiệu văn bản |
 
 ---
 
-## NHIEM VU 3: BAO CAO TONG HOP
+## NHIỆM VỤ 3: BÁO CÁO TỔNG HỢP
 
-### 3.1. Thong ke trich dan
+### 3.1. Thống kê trích dẫn
 
-| Chi so | Gia tri |
+| Chỉ số | Giá trị |
 |--------|---------|
-| **Tong so trich dan in-text (duy nhat)** | ~35 trich dan duy nhat (khong ke lap lai) |
-| **Tong so lan trich dan (ke ca lap lai)** | ~78 lan |
-| **Tong so muc TLTK hien tai (papers.md)** | 10 bai |
-| **So nguon bo sung can them** | 10 nguon |
-| **Tong TLTK du kien** | 20 (can bo sung them >=10 de dat muc tieu 30) |
-| **So bai tieng Viet** | 2 bai (papers.md) + 4 nguon bo sung = 6 |
-| **So bai tieng Anh** | 8 bai (papers.md) + 6 nguon bo sung = 14 |
-| **So bai/nguon verified [✓]** | 10 (tat ca bai trong papers.md) |
-| **So bai/nguon can verify [⚠]** | 10 (cac nguon bo sung) |
+| **Tổng số trích dẫn in-text (duy nhất)** | ~35 trích dẫn duy nhất (không kể lặp lại) |
+| **Tổng số lần trích dẫn (kể cả lặp lại)** | ~78 lần |
+| **Tổng số mục TLTK hiện tại (papers.md)** | 10 bài |
+| **Số nguồn bổ sung cần thêm** | 10 nguồn |
+| **Tổng TLTK dự kiến** | 20 (cần bổ sung thêm >=10 để đạt mục tiêu 30) |
+| **Số bài tiếng Việt** | 2 bài (papers.md) + 4 nguồn bổ sung = 6 |
+| **Số bài tiếng Anh** | 8 bài (papers.md) + 6 nguồn bổ sung = 14 |
+| **Số bài/nguồn verified [✓]** | 10 (tất cả bài trong papers.md) |
+| **Số bài/nguồn cần verify [⚠]** | 10 (các nguồn bổ sung) |
 
-### 3.2. Phan bo trich dan theo chuong
+### 3.2. Phân bố trích dẫn theo chương
 
-| Chuong | So trich dan duy nhat | So lan trich dan | Nguon chinh |
+| Chương | Số trích dẫn duy nhất | Số lần trích dẫn | Nguồn chính |
 |--------|----------------------|-----------------|-------------|
-| Mo dau | 12 | 16 | Brynjolfsson (2025), Eloundou (2023), Gmyrek (2023) |
-| Chuong 1 | 18 | 35+ | Tat ca 10 bai + Autor, Becker, Katz, Acemoglu |
-| Chuong 2 | 12 | 20+ | Creswell, Hair, Braun & Clarke + cac bai tu papers.md |
-| Chuong 3 | 8 | 15+ | Portocarrero Ramos (2025), Brynjolfsson (2025) |
-| Ket luan | 4 | 4 | Brynjolfsson, Gmyrek, Portocarrero Ramos, Pham Thi Hong Hanh |
+| Mở đầu | 12 | 16 | Brynjolfsson (2025), Eloundou (2023), Gmyrek (2023) |
+| Chương 1 | 18 | 35+ | Tất cả 10 bài + Autor, Becker, Katz, Acemoglu |
+| Chương 2 | 12 | 20+ | Creswell, Hair, Braun & Clarke + các bài từ papers.md |
+| Chương 3 | 8 | 15+ | Portocarrero Ramos (2025), Brynjolfsson (2025) |
+| Kết luận | 4 | 4 | Brynjolfsson, Gmyrek, Portocarrero Ramos, Phạm Thị Hồng Hạnh |
 
-### 3.3. Tan suat trich dan theo nguon (top 10)
+### 3.3. Tần suất trích dẫn theo nguồn (top 10)
 
-| # | Nguon | So lan trich dan | Chuong xuat hien |
+| # | Nguồn | Số lần trích dẫn | Chương xuất hiện |
 |---|---|---|---|
-| 1 | Brynjolfsson va cong su (2025) | ~15 lan | Tat ca 5 chuong |
-| 2 | Portocarrero Ramos va cong su (2025) | ~12 lan | Chuong 1, 2, 3, KL |
-| 3 | Eloundou va cong su (2023) | ~8 lan | Mo dau, Chuong 1, 2 |
-| 4 | Gmyrek, Berg va Bescond (2023) / ILO | ~8 lan | Mo dau, Chuong 1, 2, 3 |
-| 5 | Pham Thi Hong Hanh va cong su (2025) | ~7 lan | Mo dau, Chuong 1, 2, 3, KL |
-| 6 | Bankins va cong su (2024) | ~6 lan | Mo dau, Chuong 1, 2, 3 |
-| 7 | Forbes va cong su (2025) | ~6 lan | Mo dau, Chuong 1, 2, 3 |
-| 8 | Carbonero va cong su (2023) | ~5 lan | Mo dau, Chuong 1, 2, 3 |
-| 9 | Huang (2024) | ~4 lan | Chuong 1, 2 |
-| 10 | Autor (2013) | ~3 lan | Mo dau, Chuong 1, 2 |
+| 1 | Brynjolfsson và cộng sự (2025) | ~15 lần | Tất cả 5 chương |
+| 2 | Portocarrero Ramos và cộng sự (2025) | ~12 lần | Chương 1, 2, 3, KL |
+| 3 | Eloundou và cộng sự (2023) | ~8 lần | Mở đầu, Chương 1, 2 |
+| 4 | Gmyrek, Berg và Bescond (2023) / ILO | ~8 lần | Mở đầu, Chương 1, 2, 3 |
+| 5 | Phạm Thị Hồng Hạnh và cộng sự (2025) | ~7 lần | Mở đầu, Chương 1, 2, 3, KL |
+| 6 | Bankins và cộng sự (2024) | ~6 lần | Mở đầu, Chương 1, 2, 3 |
+| 7 | Forbes và cộng sự (2025) | ~6 lần | Mở đầu, Chương 1, 2, 3 |
+| 8 | Carbonero và cộng sự (2023) | ~5 lần | Mở đầu, Chương 1, 2, 3 |
+| 9 | Huang (2024) | ~4 lần | Chương 1, 2 |
+| 10 | Autor (2013) | ~3 lần | Mở đầu, Chương 1, 2 |
 
-### 3.4. Danh sach van de va de xuat sua
+### 3.4. Danh sách vấn đề và đề xuất sửa
 
-#### Van de ve format (Muc do: Trung binh)
+#### Vấn đề về format (Mức độ: Trung bình)
 
-| # | Van de | De xuat sua |
+| # | Vấn đề | Đề xuất sửa |
 |---|---|---|
-| 1 | Khong nhat quan "&" vs. "va" trong ngoac trich dan | Thong nhat: "&" trong ngoac don, "va" ngoai ngoac don. Hoac thong nhat dung "va" cho toan bai (vi bai viet tieng Viet) |
-| 2 | Ghi "Gary Becker (1964)" thay vi "Becker (1964)" | Bo ten rieng, chi giu ho |
-| 3 | Liet ke 4-6 tac gia khi APA 7 yeu cau "et al." tu 3+ tac gia | Rut gon thanh "Tac gia thu nhat va cong su (nam)" cho tat ca nguon co >=3 tac gia |
-| 4 | Chua thong nhat giua "et al." (tieng Anh) va "va cong su" (tieng Viet) | De xuat: dung "va cong su" cho toan bai vi bai viet tieng Viet; hoac dung "et al." nhat quan. Chon 1 va ap dung cho toan bai |
+| 1 | Không nhất quán "&" vs. "và" trong ngoặc trích dẫn | Thống nhất: "&" trong ngoặc đơn, "và" ngoài ngoặc đơn. Hoặc thống nhất dùng "và" cho toàn bài (vì bài viết tiếng Việt) |
+| 2 | Ghi "Gary Becker (1964)" thay vì "Becker (1964)" | Bỏ tên riêng, chỉ giữ họ |
+| 3 | Liệt kê 4-6 tác giả khi APA 7 yêu cầu "et al." từ 3+ tác giả | Rút gọn thành "Tác giả thứ nhất và cộng sự (năm)" cho tất cả nguồn có >=3 tác giả |
+| 4 | Chưa thống nhất giữa "et al." (tiếng Anh) và "và cộng sự" (tiếng Việt) | Đề xuất: dùng "và cộng sự" cho toàn bài vì bài viết tiếng Việt; hoặc dùng "et al." nhất quán. Chọn 1 và áp dụng cho toàn bài |
 
-#### Van de ve nguon tham khao (Muc do: Quan trong)
+#### Vấn đề về nguồn tham khảo (Mức độ: Quan trọng)
 
-| # | Van de | De xuat sua |
+| # | Vấn đề | Đề xuất sửa |
 |---|---|---|
-| 5 | 10 nguon bo sung [B] chua co trong TLTK | Them vao danh muc TLTK (da liet ke trong tltk.md) |
-| 6 | Tong cuc Thong ke thieu nam va tai lieu cu the | Xac dinh bao cao cu the, them nam va URL |
-| 7 | VietnamWorks/TopCV thieu thong tin | Xac dinh bao cao cu the (vi du: Bao cao thi truong lao dong Q1/2025) |
-| 8 | Chien luoc quoc gia ve AI thieu format trich dan | Them: "Thu tuong Chinh phu (2021). Quyet dinh so 127/QD-TTg..." |
-| 9 | Bai 10 (KT&DB ve mo hinh AI va hoc tap SV) thieu trich dan ro rang | Them trich dan in-text cu the voi ten tac gia |
-| 10 | Tong TLTK = 20, chua dat muc tieu >=30 | Can bo sung them >=10 tai lieu (xem de xuat ben duoi) |
+| 5 | 10 nguồn bổ sung [B] chưa có trong TLTK | Thêm vào danh mục TLTK (đã liệt kê trong tltk.md) |
+| 6 | Tổng cục Thống kê thiếu năm và tài liệu cụ thể | Xác định báo cáo cụ thể, thêm năm và URL |
+| 7 | VietnamWorks/TopCV thiếu thông tin | Xác định báo cáo cụ thể (ví dụ: Báo cáo thị trường lao động Q1/2025) |
+| 8 | Chiến lược quốc gia về AI thiếu format trích dẫn | Thêm: "Thủ tướng Chính phủ (2021). Quyết định số 127/QĐ-TTg..." |
+| 9 | Bài 10 (KT&DB về mô hình AI và học tập SV) thiếu trích dẫn rõ ràng | Thêm trích dẫn in-text cụ thể với tên tác giả |
+| 10 | Tổng TLTK = 20, chưa đạt mục tiêu >=30 | Cần bổ sung thêm >=10 tài liệu (xem đề xuất bên dưới) |
 
-#### Van de ve so lieu (Muc do: Thap — hien tai tot)
+#### Vấn đề về số liệu (Mức độ: Thấp — hiện tại tốt)
 
-| # | Nhan xet |
+| # | Nhận xét |
 |---|---|
-| 1 | Tat ca so lieu quan trong deu co ghi nguon — **tot** |
-| 2 | So lieu nhat quan giua cac chuong (vi du: 13%, 76%, 72% duoc su dung dung) |
-| 3 | Khong phat hien so lieu bi sai lech giua cac chuong |
+| 1 | Tất cả số liệu quan trọng đều có ghi nguồn — **tốt** |
+| 2 | Số liệu nhất quán giữa các chương (ví dụ: 13%, 76%, 72% được sử dụng đúng) |
+| 3 | Không phát hiện số liệu bị sai lệch giữa các chương |
 
-### 3.5. De xuat bo sung tai lieu (de dat >=30 TLTK)
+### 3.5. Đề xuất bổ sung tài liệu (để đạt >=30 TLTK)
 
-Hien tai co 20 tai lieu (10 tu papers.md + 10 bo sung). Can them toi thieu 10-12 tai lieu nua. De xuat:
+Hiện tại có 20 tài liệu (10 từ papers.md + 10 bổ sung). Cần thêm tối thiểu 10-12 tài liệu nữa. Đề xuất:
 
-#### Tai lieu tieng Anh can bo sung:
+#### Tài liệu tiếng Anh cần bổ sung:
 
-| # | De xuat | Ly do | Search query |
+| # | Đề xuất | Lý do | Search query |
 |---|---|---|---|
-| 1 | World Economic Forum. (2023/2025). *Future of Jobs Report*. | Bao cao hang nam ve tuong lai viec lam, rat lien quan | "WEF Future of Jobs Report 2025" |
-| 2 | McKinsey Global Institute. (2023). *The economic potential of generative AI*. | So lieu ve tiem nang kinh te cua GenAI | "McKinsey generative AI economic potential" |
-| 3 | OECD. (2023). *OECD Employment Outlook 2023: Artificial Intelligence and the Labour Market*. | Bao cao chinh sach OECD ve AI va lao dong | "OECD Employment Outlook 2023 AI" |
-| 4 | Dell'Acqua, F. et al. (2023). *Navigating the Jagged Technological Frontier*. Harvard Business School. | Thi nghiem ve hieu suat lao dong voi AI | "Harvard BCG AI experiment navigating jagged frontier" |
-| 5 | Noy, S., & Zhang, W. (2023). *Experimental Evidence on the Productivity Effects of Generative AI*. Science. | Thuc nghiem ve nang suat voi ChatGPT | "Noy Zhang 2023 generative AI productivity Science" |
-| 6 | Acemoglu, D., & Restrepo, P. (2020). *Robots and Jobs: Evidence from US Labor Markets*. JPE. | Bai kinh dien ve robot/AI va viec lam | "Acemoglu Restrepo robots jobs JPE 2020" |
-| 7 | Frey, C. B., & Osborne, M. A. (2017). *The future of employment*. Technological Forecasting. | Bai kinh dien ve tu dong hoa va viec lam | "Frey Osborne 2017 future employment" |
+| 1 | World Economic Forum. (2023/2025). *Future of Jobs Report*. | Báo cáo hàng năm về tương lai việc làm, rất liên quan | "WEF Future of Jobs Report 2025" |
+| 2 | McKinsey Global Institute. (2023). *The economic potential of generative AI*. | Số liệu về tiềm năng kinh tế của GenAI | "McKinsey generative AI economic potential" |
+| 3 | OECD. (2023). *OECD Employment Outlook 2023: Artificial Intelligence and the Labour Market*. | Báo cáo chính sách OECD về AI và lao động | "OECD Employment Outlook 2023 AI" |
+| 4 | Dell'Acqua, F. et al. (2023). *Navigating the Jagged Technological Frontier*. Harvard Business School. | Thí nghiệm về hiệu suất lao động với AI | "Harvard BCG AI experiment navigating jagged frontier" |
+| 5 | Noy, S., & Zhang, W. (2023). *Experimental Evidence on the Productivity Effects of Generative AI*. Science. | Thực nghiệm về năng suất với ChatGPT | "Noy Zhang 2023 generative AI productivity Science" |
+| 6 | Acemoglu, D., & Restrepo, P. (2020). *Robots and Jobs: Evidence from US Labor Markets*. JPE. | Bài kinh điển về robot/AI và việc làm | "Acemoglu Restrepo robots jobs JPE 2020" |
+| 7 | Frey, C. B., & Osborne, M. A. (2017). *The future of employment*. Technological Forecasting. | Bài kinh điển về tự động hóa và việc làm | "Frey Osborne 2017 future employment" |
 
-#### Tai lieu tieng Viet can bo sung:
+#### Tài liệu tiếng Việt cần bổ sung:
 
-| # | De xuat | Ly do | Search query |
+| # | Đề xuất | Lý do | Search query |
 |---|---|---|---|
-| 8 | Bo Khoa hoc va Cong nghe. Bao cao tinh hinh AI tai Viet Nam. | Boi canh chinh sach | "Bao cao AI Viet Nam Bo Khoa hoc Cong nghe" |
-| 9 | VCCI. Bao cao PCI hoac khao sat doanh nghiep ve chuyen doi so. | Du lieu doanh nghiep VN | "VCCI bao cao chuyen doi so doanh nghiep 2024" |
-| 10 | Tong cuc Thong ke. Bao cao dieu tra lao dong viec lam. | So lieu lao dong chinh thuc | "Tong cuc Thong ke bao cao lao dong viec lam 2024" |
+| 8 | Bộ Khoa học và Công nghệ. Báo cáo tình hình AI tại Việt Nam. | Bối cảnh chính sách | "Báo cáo AI Việt Nam Bộ Khoa học Công nghệ" |
+| 9 | VCCI. Báo cáo PCI hoặc khảo sát doanh nghiệp về chuyển đổi số. | Dữ liệu doanh nghiệp VN | "VCCI báo cáo chuyển đổi số doanh nghiệp 2024" |
+| 10 | Tổng cục Thống kê. Báo cáo điều tra lao động việc làm. | Số liệu lao động chính thức | "Tổng cục Thống kê báo cáo lao động việc làm 2024" |
 
-#### Tai lieu phuong phap luan can bo sung:
+#### Tài liệu phương pháp luận cần bổ sung:
 
-| # | De xuat | Ly do | Search query |
+| # | Đề xuất | Lý do | Search query |
 |---|---|---|---|
-| 11 | Creswell, J.W., & Creswell, J.D. (2018). *Research Design* (5th ed.). Sage. | Phien ban moi nhat cua sach phuong phap | "Creswell research design 5th edition 2018" |
-| 12 | Hair, J.F. et al. (2019). *Multivariate Data Analysis* (8th ed.). Cengage. | Tham khao phan tich du lieu | "Hair multivariate data analysis 8th edition" |
+| 11 | Creswell, J.W., & Creswell, J.D. (2018). *Research Design* (5th ed.). Sage. | Phiên bản mới nhất của sách phương pháp | "Creswell research design 5th edition 2018" |
+| 12 | Hair, J.F. et al. (2019). *Multivariate Data Analysis* (8th ed.). Cengage. | Tham khảo phân tích dữ liệu | "Hair multivariate data analysis 8th edition" |
 
 ---
 

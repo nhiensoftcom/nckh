@@ -5,405 +5,405 @@ status: draft
 depends_on: docs/research/
 ---
 
-# Thiet ke Nghien cuu (Research Design)
+# Thiết kế Nghiên cứu (Research Design)
 
-> **De tai:** "Nghien cuu tac dong da chieu cua tri tue nhan tao den thi truong lao dong: Phan tich cac co che bien doi viec lam, phat trien ky nang cho sinh vien moi ra truong"
+> **Đề tài:** "Nghiên cứu tác động đa chiều của trí tuệ nhân tạo đến thị trường lao động: Phân tích các cơ chế biến đổi việc làm, phát triển kỹ năng cho sinh viên mới ra trường"
 
 ---
 
-## 1. Cau hoi Nghien cuu (Research Questions)
+## 1. Câu hỏi Nghiên cứu (Research Questions)
 
-### RQ1: AI tac dong nhu the nao den co hoi viec lam cua sinh vien moi ra truong tai Viet Nam, xet tren ca hai chieu thay the (displacement) va ho tro (augmentation)?
+### RQ1: AI tác động như thế nào đến cơ hội việc làm của sinh viên mới ra trường tại Việt Nam, xét trên cả hai chiều thay thế (displacement) và hỗ trợ (augmentation)?
 
-| Yeu to | Chi tiet |
+| Yếu tố | Chi tiết |
 |--------|---------|
-| **Loai cau hoi** | Mo ta + kham pha (descriptive + exploratory) |
-| **Phuong phap tra loi** | Dinh luong (khao sat Likert — thang do DIS va AUG) + Dinh tinh (phong van SV va HR) |
-| **Du lieu can** | Bang hoi: items DIS1-DIS5, AUG1-AUG5; phong van: PV-SV1, PV-SV2, PV-HR1, PV-HR2 |
-| **Phan tich** | Thong ke mo ta (trung binh, do lech chuan); so sanh theo nhom (t-test, ANOVA) |
-| **Lien ket Gap** | Gap 1 (thieu du lieu thuc nghiem VN); Gap 2 (phan tich da chieu) |
-| **Ket qua ky vong** | Xac dinh muc do nhan thuc cua SV ve displacement va augmentation; phat hien linh vuc/nhiem vu nao bi anh huong nhieu nhat |
+| **Loại câu hỏi** | Mô tả + khám phá (descriptive + exploratory) |
+| **Phương pháp trả lời** | Định lượng (khảo sát Likert — thang đo DIS và AUG) + Định tính (phỏng vấn SV và HR) |
+| **Dữ liệu cần** | Bảng hỏi: items DIS1-DIS5, AUG1-AUG5; phỏng vấn: PV-SV1, PV-SV2, PV-HR1, PV-HR2 |
+| **Phân tích** | Thống kê mô tả (trung bình, độ lệch chuẩn); so sánh theo nhóm (t-test, ANOVA) |
+| **Liên kết Gap** | Gap 1 (thiếu dữ liệu thực nghiệm VN); Gap 2 (phân tích đa chiều) |
+| **Kết quả kỳ vọng** | Xác định mức độ nhận thức của SV về displacement và augmentation; phát hiện lĩnh vực/nhiệm vụ nào bị ảnh hưởng nhiều nhất |
 
 ---
 
-### RQ2: Khoang cach giua ky nang duoc dao tao tai dai hoc va ky nang AI ma thi truong lao dong yeu cau o Viet Nam hien nay lon den muc nao?
+### RQ2: Khoảng cách giữa kỹ năng được đào tạo tại đại học và kỹ năng AI mà thị trường lao động yêu cầu ở Việt Nam hiện nay lớn đến mức nào?
 
-| Yeu to | Chi tiet |
+| Yếu tố | Chi tiết |
 |--------|---------|
-| **Loai cau hoi** | Do luong (measurement) |
-| **Phuong phap tra loi** | Dinh luong (thang do SKG) + Dinh tinh (phong van so sanh goc nhin SV vs. HR vs. Chuyen gia) |
-| **Du lieu can** | Bang hoi: items SKG1-SKG5; phong van: PV-SV3, PV-SV4, PV-HR3, PV-HR4, PV-CG3, PV-CG4 |
-| **Phan tich** | Thong ke mo ta; so sanh paired (neu co); phan tich thematic tu phong van |
-| **Lien ket Gap** | Gap 4 (khoang cach dao tao - thi truong) |
-| **Ket qua ky vong** | Xac dinh cac ky nang thieu hut chinh; do lon cua khoang cach; danh sach top ky nang can phat trien |
+| **Loại câu hỏi** | Đo lường (measurement) |
+| **Phương pháp trả lời** | Định lượng (thang đo SKG) + Định tính (phỏng vấn so sánh góc nhìn SV vs. HR vs. Chuyên gia) |
+| **Dữ liệu cần** | Bảng hỏi: items SKG1-SKG5; phỏng vấn: PV-SV3, PV-SV4, PV-HR3, PV-HR4, PV-CG3, PV-CG4 |
+| **Phân tích** | Thống kê mô tả; so sánh paired (nếu có); phân tích thematic từ phỏng vấn |
+| **Liên kết Gap** | Gap 4 (khoảng cách đào tạo - thị trường) |
+| **Kết quả kỳ vọng** | Xác định các kỹ năng thiếu hụt chính; độ lớn của khoảng cách; danh sách top kỹ năng cần phát triển |
 
 ---
 
-### RQ3: Nhung yeu to nao anh huong den muc do san sang nghe nghiep (career readiness) cua sinh vien truoc tac dong cua AI?
+### RQ3: Những yếu tố nào ảnh hưởng đến mức độ sẵn sàng nghề nghiệp (career readiness) của sinh viên trước tác động của AI?
 
-| Yeu to | Chi tiet |
+| Yếu tố | Chi tiết |
 |--------|---------|
-| **Loai cau hoi** | Giai thich (explanatory) |
-| **Phuong phap tra loi** | Dinh luong (hoi quy da bien) + Dinh tinh (phong van sau) |
-| **Du lieu can** | Bang hoi: toan bo thang do (DIS, AUG, SKG, AIC, CRD, MUL); phong van: PV-SV5, PV-SV6, PV-CG5 |
-| **Phan tich** | Hoi quy da bien (multiple linear regression); kiem dinh gia thuyet H1, H2, H3 |
-| **Lien ket Gap** | Gap 1 (bang chung thuc nghiem); Gap 3 (mixed-methods); Gap 5 (khung tich hop) |
-| **Ket qua ky vong** | Xac dinh cac yeu to tac dong manh nhat den career readiness; mo hinh du doan |
+| **Loại câu hỏi** | Giải thích (explanatory) |
+| **Phương pháp trả lời** | Định lượng (hồi quy đa biến) + Định tính (phỏng vấn sâu) |
+| **Dữ liệu cần** | Bảng hỏi: toàn bộ thang đo (DIS, AUG, SKG, AIC, CRD, MUL); phỏng vấn: PV-SV5, PV-SV6, PV-CG5 |
+| **Phân tích** | Hồi quy đa biến (multiple linear regression); kiểm định giả thuyết H1, H2, H3 |
+| **Liên kết Gap** | Gap 1 (bằng chứng thực nghiệm); Gap 3 (mixed-methods); Gap 5 (khung tích hợp) |
+| **Kết quả kỳ vọng** | Xác định các yếu tố tác động mạnh nhất đến career readiness; mô hình dự đoán |
 
 ---
 
-### RQ4: Giai phap nao giup sinh vien moi ra truong phat trien ky nang phu hop de thich ung voi thi truong lao dong trong boi canh AI?
+### RQ4: Giải pháp nào giúp sinh viên mới ra trường phát triển kỹ năng phù hợp để thích ứng với thị trường lao động trong bối cảnh AI?
 
-| Yeu to | Chi tiet |
+| Yếu tố | Chi tiết |
 |--------|---------|
-| **Loai cau hoi** | Ung dung (applied / prescriptive) |
-| **Phuong phap tra loi** | Dinh tinh la chinh (phong van 3 nhom) + Tong hop tu ket qua dinh luong |
-| **Du lieu can** | Phong van: PV-SV6, PV-SV7, PV-HR5, PV-HR6, PV-CG5, PV-CG6, PV-CG7; ket qua hoi quy va thong ke mo ta |
-| **Phan tich** | Thematic analysis; tong hop va doi chieu 3 goc nhin (SV, HR, chuyen gia) |
-| **Lien ket Gap** | Gap 4 (khoang cach ky nang); Gap 5 (khung ly thuyet tich hop) |
-| **Ket qua ky vong** | Bo giai phap cu the cho SV, nha truong, doanh nghiep; lo trinh phat trien ky nang |
+| **Loại câu hỏi** | Ứng dụng (applied / prescriptive) |
+| **Phương pháp trả lời** | Định tính là chính (phỏng vấn 3 nhóm) + Tổng hợp từ kết quả định lượng |
+| **Dữ liệu cần** | Phỏng vấn: PV-SV6, PV-SV7, PV-HR5, PV-HR6, PV-CG5, PV-CG6, PV-CG7; kết quả hồi quy và thống kê mô tả |
+| **Phân tích** | Thematic analysis; tổng hợp và đối chiếu 3 góc nhìn (SV, HR, chuyên gia) |
+| **Liên kết Gap** | Gap 4 (khoảng cách kỹ năng); Gap 5 (khung lý thuyết tích hợp) |
+| **Kết quả kỳ vọng** | Bộ giải pháp cụ thể cho SV, nhà trường, doanh nghiệp; lộ trình phát triển kỹ năng |
 
 ---
 
-## 2. Gia thuyet Nghien cuu (Research Hypotheses)
+## 2. Giả thuyết Nghiên cứu (Research Hypotheses)
 
-### H1: Nhan thuc ve AI (AI awareness) cua sinh vien co tuong quan thuan voi muc do san sang nghe nghiep (career readiness)
-
-```
-Phat bieu:
-  Sinh vien co muc do nhan thuc cao hon ve tac dong cua AI (bao gom
-  hieu biet ve displacement va augmentation) thi co muc do san sang
-  nghe nghiep cao hon.
-
-Bien doc lap:
-  - Nhan thuc ve AI displacement (DIS): 5 items, Likert 1-5
-  - Nhan thuc ve AI augmentation (AUG): 5 items, Likert 1-5
-
-Bien phu thuoc:
-  - Muc do san sang nghe nghiep (Career Readiness — CRD): 5 items, Likert 1-5
-
-Kiem dinh:
-  - Hoi quy da bien (Multiple Linear Regression)
-  - He so Beta chuan hoa, p-value < 0.05
-  - R-binh phuong dieu chinh (Adjusted R²)
-
-Co so ly thuyet:
-  - Human Capital Theory (Becker, 1964): nhan thuc la buoc dau cua dau tu
-  - Career Stage Theory (Bankins et al., 2024): nhan thuc anh huong den
-    chien luoc ung pho o giai doan early career
-
-Ky vong: Beta(DIS→CRD) > 0 va Beta(AUG→CRD) > 0 (tac dong thuan)
-```
-
----
-
-### H2: Khoang cach ky nang (skill gap) co tuong quan nghich voi kha nang tuyen dung (employability) cua sinh vien
+### H1: Nhận thức về AI (AI awareness) của sinh viên có tương quan thuận với mức độ sẵn sàng nghề nghiệp (career readiness)
 
 ```
-Phat bieu:
-  Khoang cach cang lon giua ky nang duoc dao tao tai dai hoc va ky nang
-  AI ma thi truong yeu cau, thi muc do san sang nghe nghiep (career
-  readiness) cua sinh vien cang thap.
+Phát biểu:
+  Sinh viên có mức độ nhận thức cao hơn về tác động của AI (bao gồm
+  hiểu biết về displacement và augmentation) thì có mức độ sẵn sàng
+  nghề nghiệp cao hơn.
 
-Bien doc lap:
-  - Khoang cach ky nang (Skill Gap — SKG): 5 items, Likert 1-5
-    (diem cang cao = khoang cach cang lon)
+Biến độc lập:
+  - Nhận thức về AI displacement (DIS): 5 items, Likert 1-5
+  - Nhận thức về AI augmentation (AUG): 5 items, Likert 1-5
 
-Bien phu thuoc:
-  - Muc do san sang nghe nghiep (Career Readiness — CRD): 5 items, Likert 1-5
+Biến phụ thuộc:
+  - Mức độ sẵn sàng nghề nghiệp (Career Readiness — CRD): 5 items, Likert 1-5
 
-Kiem dinh:
-  - Hoi quy da bien (trong cung mo hinh voi H1)
-  - He so Beta chuan hoa, p-value < 0.05
+Kiểm định:
+  - Hồi quy đa biến (Multiple Linear Regression)
+  - Hệ số Beta chuẩn hóa, p-value < 0.05
+  - R-bình phương điều chỉnh (Adjusted R²)
 
-Co so ly thuyet:
-  - SBTC (Katz & Murphy, 1992): cong nghe thien ky nang lam giam co hoi
-    cua nguoi thieu ky nang
-  - Portocarrero Ramos et al. (2025): ky nang AI tang employability
+Cơ sở lý thuyết:
+  - Human Capital Theory (Becker, 1964): nhận thức là bước đầu của đầu tư
+  - Career Stage Theory (Bankins et al., 2024): nhận thức ảnh hưởng đến
+    chiến lược ứng phó ở giai đoạn early career
 
-Ky vong: Beta(SKG→CRD) < 0 (tac dong nghich)
+Kỳ vọng: Beta(DIS→CRD) > 0 và Beta(AUG→CRD) > 0 (tác động thuận)
 ```
 
 ---
 
-### H3: Nang luc AI ca nhan co tac dong thuan den muc do san sang nghe nghiep, va moi quan he nay bi dieu tiet boi nhan thuc tac dong da chieu cua AI
+### H2: Khoảng cách kỹ năng (skill gap) có tương quan nghịch với khả năng tuyển dụng (employability) của sinh viên
 
 ```
-Phat bieu:
-  Nang luc su dung AI cua sinh vien (AI competency) co tac dong tich cuc
-  den muc do san sang nghe nghiep, va tac dong nay manh hon khi sinh vien
-  co nhan thuc toan dien (da chieu) ve vai tro cua AI trong thi truong
-  lao dong.
+Phát biểu:
+  Khoảng cách càng lớn giữa kỹ năng được đào tạo tại đại học và kỹ năng
+  AI mà thị trường yêu cầu, thì mức độ sẵn sàng nghề nghiệp (career
+  readiness) của sinh viên càng thấp.
 
-Bien doc lap:
-  - Nang luc AI ca nhan (AI Competency — AIC): 5 items, Likert 1-5
+Biến độc lập:
+  - Khoảng cách kỹ năng (Skill Gap — SKG): 5 items, Likert 1-5
+    (điểm càng cao = khoảng cách càng lớn)
 
-Bien phu thuoc:
-  - Muc do san sang nghe nghiep (Career Readiness — CRD): 5 items, Likert 1-5
+Biến phụ thuộc:
+  - Mức độ sẵn sàng nghề nghiệp (Career Readiness — CRD): 5 items, Likert 1-5
 
-Bien dieu tiet (Moderator):
-  - Nhan thuc tac dong da chieu (Multi-dimensional Awareness — MUL):
+Kiểm định:
+  - Hồi quy đa biến (trong cùng mô hình với H1)
+  - Hệ số Beta chuẩn hóa, p-value < 0.05
+
+Cơ sở lý thuyết:
+  - SBTC (Katz & Murphy, 1992): công nghệ thiên kỹ năng làm giảm cơ hội
+    của người thiếu kỹ năng
+  - Portocarrero Ramos et al. (2025): kỹ năng AI tăng employability
+
+Kỳ vọng: Beta(SKG→CRD) < 0 (tác động nghịch)
+```
+
+---
+
+### H3: Năng lực AI cá nhân có tác động thuận đến mức độ sẵn sàng nghề nghiệp, và mối quan hệ này bị điều tiết bởi nhận thức tác động đa chiều của AI
+
+```
+Phát biểu:
+  Năng lực sử dụng AI của sinh viên (AI competency) có tác động tích cực
+  đến mức độ sẵn sàng nghề nghiệp, và tác động này mạnh hơn khi sinh viên
+  có nhận thức toàn diện (đa chiều) về vai trò của AI trong thị trường
+  lao động.
+
+Biến độc lập:
+  - Năng lực AI cá nhân (AI Competency — AIC): 5 items, Likert 1-5
+
+Biến phụ thuộc:
+  - Mức độ sẵn sàng nghề nghiệp (Career Readiness — CRD): 5 items, Likert 1-5
+
+Biến điều tiết (Moderator):
+  - Nhận thức tác động đa chiều (Multi-dimensional Awareness — MUL):
     5 items, Likert 1-5
 
-Kiem dinh:
-  - Hoi quy co bien tuong tac (Moderated Regression Analysis)
-  - Buoc 1: AIC → CRD (tac dong chinh)
-  - Buoc 2: AIC + MUL → CRD
-  - Buoc 3: AIC + MUL + (AIC × MUL) → CRD
-  - Neu R² tang co y nghia o Buoc 3 → hieu ung dieu tiet ton tai
+Kiểm định:
+  - Hồi quy có biến tương tác (Moderated Regression Analysis)
+  - Bước 1: AIC → CRD (tác động chính)
+  - Bước 2: AIC + MUL → CRD
+  - Bước 3: AIC + MUL + (AIC × MUL) → CRD
+  - Nếu R² tăng có ý nghĩa ở Bước 3 → hiệu ứng điều tiết tồn tại
 
-Co so ly thuyet:
-  - Task-based framework (Autor, 2013): hieu biet nhiem vu giup ung dung
-    AI hieu qua hon
-  - Augmentation vs. Automation (Brynjolfsson): nhan thuc da chieu giup
-    SV chon chien luoc phu hop
+Cơ sở lý thuyết:
+  - Task-based framework (Autor, 2013): hiểu biết nhiệm vụ giúp ứng dụng
+    AI hiệu quả hơn
+  - Augmentation vs. Automation (Brynjolfsson): nhận thức đa chiều giúp
+    SV chọn chiến lược phù hợp
 
-Ky vong: Beta(AIC→CRD) > 0; Beta(AIC×MUL→CRD) > 0 (dieu tiet tang cuong)
+Kỳ vọng: Beta(AIC→CRD) > 0; Beta(AIC×MUL→CRD) > 0 (điều tiết tăng cường)
 ```
 
 ---
 
-## 3. Mo hinh Nghien cuu (Research Model)
+## 3. Mô hình Nghiên cứu (Research Model)
 
-### 3.1. So do mo hinh (ASCII Diagram)
+### 3.1. Sơ đồ mô hình (ASCII Diagram)
 
 ```
-    BIEN DOC LAP                               BIEN PHU THUOC
+    BIẾN ĐỘC LẬP                               BIẾN PHỤ THUỘC
     (Independent Variables)                    (Dependent Variable)
 
     ┌─────────────────────┐
-    │ Nhan thuc AI        │
+    │ Nhận thức AI        │
     │ Displacement (DIS)  │────── H1(+) ──────┐
     │ (5 items)           │                    │
     └─────────────────────┘                    │
                                                │
     ┌─────────────────────┐                    │    ┌─────────────────────┐
-    │ Nhan thuc AI        │                    ├───►│ Muc do San sang     │
-    │ Augmentation (AUG)  │────── H1(+) ──────┤    │ Nghe nghiep         │
+    │ Nhận thức AI        │                    ├───►│ Mức độ Sẵn sàng    │
+    │ Augmentation (AUG)  │────── H1(+) ──────┤    │ Nghề nghiệp        │
     │ (5 items)           │                    │    │ (Career Readiness   │
     └─────────────────────┘                    │    │  — CRD)             │
                                                │    │ (5 items)           │
     ┌─────────────────────┐                    │    └─────────────────────┘
-    │ Khoang cach Ky nang │                    │              ▲
+    │ Khoảng cách Kỹ năng │                    │              ▲
     │ (Skill Gap — SKG)   │────── H2(-) ──────┘              │
     │ (5 items)           │                                   │
     └─────────────────────┘                                   │
                                                               │
     ┌─────────────────────┐                                   │
-    │ Nang luc AI         │                                   │
-    │ Ca nhan (AIC)       │──────────── H3(+) ───────────────┘
+    │ Năng lực AI         │                                   │
+    │ Cá nhân (AIC)       │──────────── H3(+) ───────────────┘
     │ (5 items)           │                    ▲
     └─────────────────────┘                    │
-                                               │ Dieu tiet
+                                               │ Điều tiết
                                                │ (Moderating)
                                     ┌──────────┴──────────┐
-    BIEN DIEU TIET                  │ Nhan thuc Tac dong  │
-    (Moderator)                     │ Da chieu (MUL)      │
+    BIẾN ĐIỀU TIẾT                  │ Nhận thức Tác động  │
+    (Moderator)                     │ Đa chiều (MUL)      │
                                     │ (5 items)           │
                                     └─────────────────────┘
 
 
-    BIEN KIEM SOAT (Control Variables):
+    BIẾN KIỂM SOÁT (Control Variables):
     ┌─────────────────────────────────────────────┐
-    │ Gioi tinh | Nganh hoc | Truong | Tinh trang │
-    │ viec lam | Kinh nghiem su dung AI            │
+    │ Giới tính | Ngành học | Trường | Tình trạng │
+    │ việc làm | Kinh nghiệm sử dụng AI           │
     └─────────────────────────────────────────────┘
 
-    BIEN BO SUNG (phan tich mo ta, khong co gia thuyet chinh thuc):
+    BIẾN BỔ SUNG (phân tích mô tả, không có giả thuyết chính thức):
     ┌─────────────────────────────────────────────┐
-    │ ANX (Lo au Nghe nghiep) — 3 items           │
-    │ LSE (Tu tin Hoc hoi) — 3 items              │
+    │ ANX (Lo âu Nghề nghiệp) — 3 items           │
+    │ LSE (Tự tin Học hỏi) — 3 items              │
     └─────────────────────────────────────────────┘
 ```
 
 ---
 
-### 3.2. Bang tom tat cac bien nghien cuu
+### 3.2. Bảng tóm tắt các biến nghiên cứu
 
-| Ky hieu | Ten bien | Loai bien | So items | Thang do | Nguon tham khao |
+| Ký hiệu | Tên biến | Loại biến | Số items | Thang đo | Nguồn tham khảo |
 |---------|---------|-----------|----------|----------|----------------|
-| DIS | Nhan thuc AI Displacement | Doc lap | 5 | Likert 1-5 | Brynjolfsson et al. (2025); Eloundou et al. (2023) |
-| AUG | Nhan thuc AI Augmentation | Doc lap | 5 | Likert 1-5 | ILO/Gmyrek et al. (2023); Brynjolfsson et al. (2025) |
-| SKG | Khoang cach Ky nang (Skill Gap) | Doc lap | 5 | Likert 1-5 | Portocarrero Ramos et al. (2025); Forbes et al. (2025) |
-| AIC | Nang luc AI Ca nhan (AI Competency) | Doc lap | 5 | Likert 1-5 | Portocarrero Ramos et al. (2025); bai VN KT&DB |
-| CRD | Muc do San sang Nghe nghiep (Career Readiness) | Phu thuoc | 5 | Likert 1-5 | Bankins et al. (2024); tu phat trien |
-| MUL | Nhan thuc Tac dong Da chieu | Dieu tiet | 5 | Likert 1-5 | Tu phat trien dua tren task-based framework |
-| ANX | Lo au Nghe nghiep (AI Career Anxiety) | Bo sung/Mo ta | 3 | Likert 1-5 | Tu phat trien; do chieu cam xuc (emotional dimension) |
-| LSE | Tu tin Hoc hoi (Learning Self-Efficacy) | Bo sung/Mo ta | 3 | Likert 1-5 | Tu phat trien; do muc tu tin hoc ky nang AI moi (self-efficacy) |
+| DIS | Nhận thức AI Displacement | Độc lập | 5 | Likert 1-5 | Brynjolfsson et al. (2025); Eloundou et al. (2023) |
+| AUG | Nhận thức AI Augmentation | Độc lập | 5 | Likert 1-5 | ILO/Gmyrek et al. (2023); Brynjolfsson et al. (2025) |
+| SKG | Khoảng cách Kỹ năng (Skill Gap) | Độc lập | 5 | Likert 1-5 | Portocarrero Ramos et al. (2025); Forbes et al. (2025) |
+| AIC | Năng lực AI Cá nhân (AI Competency) | Độc lập | 5 | Likert 1-5 | Portocarrero Ramos et al. (2025); bài VN KT&DB |
+| CRD | Mức độ Sẵn sàng Nghề nghiệp (Career Readiness) | Phụ thuộc | 5 | Likert 1-5 | Bankins et al. (2024); tự phát triển |
+| MUL | Nhận thức Tác động Đa chiều | Điều tiết | 5 | Likert 1-5 | Tự phát triển dựa trên task-based framework |
+| ANX | Lo âu Nghề nghiệp (AI Career Anxiety) | Bổ sung/Mô tả | 3 | Likert 1-5 | Tự phát triển; đo chiều cảm xúc (emotional dimension) |
+| LSE | Tự tin Học hỏi (Learning Self-Efficacy) | Bổ sung/Mô tả | 3 | Likert 1-5 | Tự phát triển; đo mức tự tin học kỹ năng AI mới (self-efficacy) |
 
-> **Ghi chu:** ANX va LSE la bien bo sung, duoc phan tich o muc thong ke mo ta va tuong quan. Khong co gia thuyet chinh thuc cho 2 bien nay trong mo hinh H1-H3.
+> **Ghi chú:** ANX và LSE là biến bổ sung, được phân tích ở mức thống kê mô tả và tương quan. Không có giả thuyết chính thức cho 2 biến này trong mô hình H1-H3.
 
 ---
 
-### 3.3. Cac moi quan he va gia thuyet trong mo hinh
+### 3.3. Các mối quan hệ và giả thuyết trong mô hình
 
-| Gia thuyet | Moi quan he | Chieu tac dong | Phuong phap kiem dinh |
+| Giả thuyết | Mối quan hệ | Chiều tác động | Phương pháp kiểm định |
 |------------|-------------|----------------|----------------------|
-| H1 | DIS + AUG → CRD | Thuan (+) | Hoi quy da bien |
-| H2 | SKG → CRD | Nghich (-) | Hoi quy da bien |
-| H3 | AIC → CRD (dieu tiet boi MUL) | Thuan (+), dieu tiet tang cuong | Hoi quy dieu tiet (moderated regression) |
+| H1 | DIS + AUG → CRD | Thuận (+) | Hồi quy đa biến |
+| H2 | SKG → CRD | Nghịch (-) | Hồi quy đa biến |
+| H3 | AIC → CRD (điều tiết bởi MUL) | Thuận (+), điều tiết tăng cường | Hồi quy điều tiết (moderated regression) |
 
 ---
 
-## 4. Thiet ke Nghien cuu Tong the
+## 4. Thiết kế Nghiên cứu Tổng thể
 
-### 4.1. Loai hinh thiet ke
+### 4.1. Loại hình thiết kế
 
 ```
-Nghien cuu hon hop tuan tu giai thich
+Nghiên cứu hỗn hợp tuần tự giải thích
 (Sequential Explanatory Mixed-Methods Design)
 
-Giai doan 1           Giai doan 2           Giai doan 3
+Giai đoạn 1           Giai đoạn 2           Giai đoạn 3
 ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
-│   DINH LUONG │     │  DINH TINH   │     │  TICH HOP    │
+│   ĐỊNH LƯỢNG │     │  ĐỊNH TÍNH   │     │  TÍCH HỢP    │
 │   (QUANT)    │────►│  (qual)      │────►│  (Integration)│
 │              │     │              │     │              │
-│ • Khao sat   │     │ • Phong van  │     │ • Doi chieu  │
-│   n >= 200   │     │   sau 8-12   │     │ • Giai thich │
-│ • Likert 5   │     │   nguoi      │     │ • Tong hop   │
-│ • SPSS       │     │ • 3 nhom     │     │ • De xuat    │
+│ • Khảo sát   │     │ • Phỏng vấn  │     │ • Đối chiếu  │
+│   n >= 200   │     │   sâu 8-12   │     │ • Giải thích │
+│ • Likert 5   │     │   người      │     │ • Tổng hợp   │
+│ • SPSS       │     │ • 3 nhóm     │     │ • Đề xuất    │
 └──────────────┘     └──────────────┘     └──────────────┘
       │                     │                     │
       ▼                     ▼                     ▼
-  Tra loi             Lam sau              Tra loi
+  Trả lời             Làm sâu              Trả lời
   RQ1, RQ2, RQ3      RQ1, RQ2, RQ3        RQ4
-  (phan dinh luong)   (giai thich)         (giai phap)
+  (phần định lượng)   (giải thích)         (giải pháp)
 ```
 
 ---
 
-### 4.2. Quy trinh chon mau
+### 4.2. Quy trình chọn mẫu
 
-**Dinh luong (n >= 200):**
+**Định lượng (n >= 200):**
 
-| Tieu chi | Noi dung |
+| Tiêu chí | Nội dung |
 |----------|---------|
-| Tong the | SV nam cuoi va cuu SV moi tot nghiep (0-2 nam) tai cac truong DH o TP.HCM va Ha Noi |
-| Phuong phap chon mau | Thuan tien ket hop phan tang (truong/nganh) |
-| Co mau toi thieu | n >= 200 (dam bao du cho EFA voi >= 5 bien, Hair et al. 2019: ti le 10:1 hoac toi thieu 200) |
-| Phan bo du kien | ~100 SV TP.HCM + ~100 SV Ha Noi; da nganh (CNTT, kinh te, ky thuat, xa hoi, y duoc) |
-| Tieu chi chon | Tuoi 20-27; dang hoc nam cuoi hoac tot nghiep trong vong 2 nam; co su dung AI (it nhat 1 lan) |
+| Tổng thể | SV năm cuối và cựu SV mới tốt nghiệp (0-2 năm) tại các trường ĐH ở TP.HCM và Hà Nội |
+| Phương pháp chọn mẫu | Thuận tiện kết hợp phân tầng (trường/ngành) |
+| Cỡ mẫu tối thiểu | n >= 200 (đảm bảo đủ cho EFA với >= 5 biến, Hair et al. 2019: tỉ lệ 10:1 hoặc tối thiểu 200) |
+| Phân bổ dự kiến | ~100 SV TP.HCM + ~100 SV Hà Nội; đa ngành (CNTT, kinh tế, kỹ thuật, xã hội, y dược) |
+| Tiêu chí chọn | Tuổi 20-27; đang học năm cuối hoặc tốt nghiệp trong vòng 2 năm; có sử dụng AI (ít nhất 1 lần) |
 
-**Dinh tinh (8-12 nguoi):**
+**Định tính (8-12 người):**
 
-| Nhom | So luong | Tieu chi chon | Phuong phap |
+| Nhóm | Số lượng | Tiêu chí chọn | Phương pháp |
 |------|----------|---------------|-------------|
-| SV/Cuu SV | 4-5 nguoi | Da nganh, da tinh trang viec lam, co va chua su dung AI thuong xuyen | Purposive sampling |
-| Nha tuyen dung/HR | 2-3 nguoi | HR managers tai cac DN da ung dung AI; da nghe/quy mo | Purposive + snowball |
-| Chuyen gia/GV | 2-3 nguoi | Giang vien DH hoac chuyen gia CNTT/kinh te lao dong | Purposive |
+| SV/Cựu SV | 4-5 người | Đa ngành, đa tình trạng việc làm, có và chưa sử dụng AI thường xuyên | Purposive sampling |
+| Nhà tuyển dụng/HR | 2-3 người | HR managers tại các DN đã ứng dụng AI; đa nghề/quy mô | Purposive + snowball |
+| Chuyên gia/GV | 2-3 người | Giảng viên ĐH hoặc chuyên gia CNTT/kinh tế lao động | Purposive |
 
 ---
 
-### 4.3. Pipeline Phan tich Du lieu
+### 4.3. Pipeline Phân tích Dữ liệu
 
 ```
-DU LIEU DINH LUONG (SPSS)
+DỮ LIỆU ĐỊNH LƯỢNG (SPSS)
 ──────────────────────────
-Buoc 1: Lam sach du lieu (data cleaning)
-  → Loai phieu khong hop le, kiem tra missing values, outliers
+Bước 1: Làm sạch dữ liệu (data cleaning)
+  → Loại phiếu không hợp lệ, kiểm tra missing values, outliers
 
-Buoc 2: Thong ke mo ta (Descriptive Statistics)
-  → Tan suat, trung binh, do lech chuan, histogram
+Bước 2: Thống kê mô tả (Descriptive Statistics)
+  → Tần suất, trung bình, độ lệch chuẩn, histogram
 
-Buoc 3: Kiem tra do tin cay (Reliability Analysis)
-  → Cronbach's Alpha >= 0.6 cho tung thang do
+Bước 3: Kiểm tra độ tin cậy (Reliability Analysis)
+  → Cronbach's Alpha >= 0.6 cho từng thang đo
   → Corrected item-total correlation >= 0.3
-  → Loai item khong dat va chay lai
+  → Loại item không đạt và chạy lại
 
-Buoc 4: Phan tich nhan to kham pha (EFA)
+Bước 4: Phân tích nhân tố khám phá (EFA)
   → KMO >= 0.5
   → Bartlett's test of sphericity: p < 0.05
   → Factor loading >= 0.5
   → Eigenvalue > 1
-  → Tong phuong sai trich >= 50%
-  → Phuong phap: Principal Axis Factoring + Promax rotation
+  → Tổng phương sai trích >= 50%
+  → Phương pháp: Principal Axis Factoring + Promax rotation
 
-Buoc 5: Hoi quy da bien (Multiple Regression)
-  → Kiem dinh H1, H2: DIS + AUG + SKG → CRD
-  → Kiem tra gia dinh:
-    • Da cong tuyen: VIF < 10 (ly tuong < 5)
-    • Tu tuong quan: Durbin-Watson 1.5-2.5
-    • Phuong sai sai so thay doi: bieu do scatter
-    • Phan phoi chuan phan du: bieu do histogram + P-P plot
+Bước 5: Hồi quy đa biến (Multiple Regression)
+  → Kiểm định H1, H2: DIS + AUG + SKG → CRD
+  → Kiểm tra giả định:
+    • Đa cộng tuyến: VIF < 10 (lý tưởng < 5)
+    • Tự tương quan: Durbin-Watson 1.5-2.5
+    • Phương sai sai số thay đổi: biểu đồ scatter
+    • Phân phối chuẩn phần dư: biểu đồ histogram + P-P plot
 
-Buoc 6: Hoi quy dieu tiet (Moderated Regression)
-  → Kiem dinh H3: AIC × MUL → CRD
-  → 3 buoc: (1) AIC → CRD; (2) AIC + MUL; (3) AIC + MUL + AIC×MUL
-  → So sanh Delta R² giua cac buoc
+Bước 6: Hồi quy điều tiết (Moderated Regression)
+  → Kiểm định H3: AIC × MUL → CRD
+  → 3 bước: (1) AIC → CRD; (2) AIC + MUL; (3) AIC + MUL + AIC×MUL
+  → So sánh Delta R² giữa các bước
 
-Buoc 7: Kiem dinh bo sung
-  → t-test doc lap: so sanh CRD theo gioi tinh
-  → ANOVA 1 yeu to: so sanh CRD theo nganh hoc
-  → Post-hoc Tukey/Bonferroni neu ANOVA co y nghia
+Bước 7: Kiểm định bổ sung
+  → t-test độc lập: so sánh CRD theo giới tính
+  → ANOVA 1 yếu tố: so sánh CRD theo ngành học
+  → Post-hoc Tukey/Bonferroni nếu ANOVA có ý nghĩa
 
 
-DU LIEU DINH TINH (Thematic Analysis)
+DỮ LIỆU ĐỊNH TÍNH (Thematic Analysis)
 ──────────────────────────────────────
-Buoc 1: Chep ban (transcription)
-  → Chuyen file ghi am thanh van ban
+Bước 1: Chép bản (transcription)
+  → Chuyển file ghi âm thành văn bản
 
-Buoc 2: Lam quen du lieu
-  → Doc di doc lai nhieu lan, ghi chu ban dau
+Bước 2: Làm quen dữ liệu
+  → Đọc đi đọc lại nhiều lần, ghi chú ban đầu
 
-Buoc 3: Ma hoa mo (open coding)
-  → Gan ma (codes) cho tung doan y nghia
+Bước 3: Mã hóa mở (open coding)
+  → Gán mã (codes) cho từng đoạn ý nghĩa
 
-Buoc 4: Tim chu de (searching for themes)
-  → Nhom cac ma thanh chu de lon hon
+Bước 4: Tìm chủ đề (searching for themes)
+  → Nhóm các mã thành chủ đề lớn hơn
 
-Buoc 5: Kiem tra chu de (reviewing themes)
-  → So sanh chu de voi du lieu goc va ket qua dinh luong
+Bước 5: Kiểm tra chủ đề (reviewing themes)
+  → So sánh chủ đề với dữ liệu gốc và kết quả định lượng
 
-Buoc 6: Dinh nghia va viet bao cao
-  → Mo ta chi tiet tung chu de kem trich dan
+Bước 6: Định nghĩa và viết báo cáo
+  → Mô tả chi tiết từng chủ đề kèm trích dẫn
 ```
 
 ---
 
-## 5. Ma tran Lien ket: RQ — Gap — Gia thuyet — Phuong phap
+## 5. Ma trận Liên kết: RQ — Gap — Giả thuyết — Phương pháp
 
-| Cau hoi | Research Gap | Gia thuyet | Bien chinh | Phuong phap | Chuong |
+| Câu hỏi | Research Gap | Giả thuyết | Biến chính | Phương pháp | Chương |
 |---------|-------------|------------|------------|-------------|--------|
-| RQ1 | Gap 1, 2 | H1 | DIS, AUG, CRD | Thong ke mo ta + Hoi quy + Phong van | 3.1, 3.2 |
-| RQ2 | Gap 4 | H2 | SKG, CRD | Thong ke mo ta + Hoi quy + Phong van | 3.1, 3.2 |
-| RQ3 | Gap 1, 3, 5 | H1, H2, H3 | DIS, AUG, SKG, AIC, MUL, CRD | Hoi quy da bien + Hoi quy dieu tiet | 3.1 |
-| RQ4 | Gap 4, 5 | — | — | Thematic analysis + Tong hop | 3.2, 3.4 |
+| RQ1 | Gap 1, 2 | H1 | DIS, AUG, CRD | Thống kê mô tả + Hồi quy + Phỏng vấn | 3.1, 3.2 |
+| RQ2 | Gap 4 | H2 | SKG, CRD | Thống kê mô tả + Hồi quy + Phỏng vấn | 3.1, 3.2 |
+| RQ3 | Gap 1, 3, 5 | H1, H2, H3 | DIS, AUG, SKG, AIC, MUL, CRD | Hồi quy đa biến + Hồi quy điều tiết | 3.1 |
+| RQ4 | Gap 4, 5 | — | — | Thematic analysis + Tổng hợp | 3.2, 3.4 |
 
 ---
 
-## 6. Cong cu Do luong Bo sung: Ma tran Ky nang (Skills Matrix)
+## 6. Công cụ Đo lường Bổ sung: Ma trận Kỹ năng (Skills Matrix)
 
-### 6.1. Muc dich
+### 6.1. Mục đích
 
-Ma tran ky nang (Skills Matrix) la cong cu do luong bo sung phuc vu RQ2 (do luong khoang cach ky nang). Thay vi chi do khoang cach ky nang chung qua 5 items SKG, ma tran nay do luong khoang cach cu the cho tung ky nang AI.
+Ma trận kỹ năng (Skills Matrix) là công cụ đo lường bổ sung phục vụ RQ2 (đo lường khoảng cách kỹ năng). Thay vì chỉ đo khoảng cách kỹ năng chung qua 5 items SKG, ma trận này đo lường khoảng cách cụ thể cho từng kỹ năng AI.
 
-### 6.2. Cau truc
+### 6.2. Cấu trúc
 
-Sinh vien tu danh gia 8 ky nang AI cu the (SK1-SK8) tren 2 chieu:
-- **Chieu A — Muc do quan trong:** Ky nang nay quan trong nhu the nao cho cong viec trong boi canh AI? (Likert 1-5)
-- **Chieu B — Muc do thanh thao:** Ban tu danh gia minh thanh thao ky nang nay o muc nao? (Likert 1-5)
+Sinh viên tự đánh giá 8 kỹ năng AI cụ thể (SK1-SK8) trên 2 chiều:
+- **Chiều A — Mức độ quan trọng:** Kỹ năng này quan trọng như thế nào cho công việc trong bối cảnh AI? (Likert 1-5)
+- **Chiều B — Mức độ thành thạo:** Bạn tự đánh giá mình thành thạo kỹ năng này ở mức nào? (Likert 1-5)
 
-| Ma | Ky nang | Chieu A (Quan trong) | Chieu B (Thanh thao) |
+| Mã | Kỹ năng | Chiều A (Quan trọng) | Chiều B (Thành thạo) |
 |----|---------|---------------------|---------------------|
-| SK1 | Viet chi thi (prompt) cho AI hieu qua | 1-5 | 1-5 |
-| SK2 | Danh gia va kiem tra ket qua AI tao ra | 1-5 | 1-5 |
-| SK3 | Ket hop AI voi ky nang chuyen mon cua minh | 1-5 | 1-5 |
-| SK4 | Tu duy phan bien (critical thinking) khi lam viec voi AI | 1-5 | 1-5 |
-| SK5 | Giao tiep va hop tac voi dong nghiep ve ung dung AI | 1-5 | 1-5 |
-| SK6 | Tu hoc va cap nhat ky nang AI moi lien tuc | 1-5 | 1-5 |
-| SK7 | Phan tich du lieu co ban de ho tro ra quyet dinh | 1-5 | 1-5 |
-| SK8 | Hieu biet ve dao duc AI, bien kien (bias), ban quyen, quyen rieng tu | 1-5 | 1-5 |
+| SK1 | Viết chỉ thị (prompt) cho AI hiệu quả | 1-5 | 1-5 |
+| SK2 | Đánh giá và kiểm tra kết quả AI tạo ra | 1-5 | 1-5 |
+| SK3 | Kết hợp AI với kỹ năng chuyên môn của mình | 1-5 | 1-5 |
+| SK4 | Tư duy phản biện (critical thinking) khi làm việc với AI | 1-5 | 1-5 |
+| SK5 | Giao tiếp và hợp tác với đồng nghiệp về ứng dụng AI | 1-5 | 1-5 |
+| SK6 | Tự học và cập nhật kỹ năng AI mới liên tục | 1-5 | 1-5 |
+| SK7 | Phân tích dữ liệu cơ bản để hỗ trợ ra quyết định | 1-5 | 1-5 |
+| SK8 | Hiểu biết về đạo đức AI, thiên kiến (bias), bản quyền, quyền riêng tư | 1-5 | 1-5 |
 
-### 6.3. Cach tinh khoang cach ky nang
+### 6.3. Cách tính khoảng cách kỹ năng
 
 ```
-SK_gap(i) = SK(i)_B - SK(i)_A   (Khoang cach tung ky nang)
-SK_gap_mean = MEAN(SK1_gap, SK2_gap, ..., SK8_gap)   (Khoang cach trung binh)
+SK_gap(i) = SK(i)_B - SK(i)_A   (Khoảng cách từng kỹ năng)
+SK_gap_mean = MEAN(SK1_gap, SK2_gap, ..., SK8_gap)   (Khoảng cách trung bình)
 ```
 
-Gia tri am (SK_gap < 0) cho thay sinh vien chua dat muc thanh thao so voi muc do quan trong nhan thuc duoc — tuc la ton tai khoang cach ky nang.
+Giá trị âm (SK_gap < 0) cho thấy sinh viên chưa đạt mức thành thạo so với mức độ quan trọng nhận thức được — tức là tồn tại khoảng cách kỹ năng.
 
-> **Ghi chu:** Ma tran ky nang la cong cu do luong bo sung cho RQ2, cung cap buc tranh chi tiet hon ve khoang cach ky nang so voi thang do SKG tong quat. Ket qua SK_gap_mean co the duoc su dung nhu bien kiem soat hoac bien bo sung trong phan tich hoi quy.
+> **Ghi chú:** Ma trận kỹ năng là công cụ đo lường bổ sung cho RQ2, cung cấp bức tranh chi tiết hơn về khoảng cách kỹ năng so với thang đo SKG tổng quát. Kết quả SK_gap_mean có thể được sử dụng như biến kiểm soát hoặc biến bổ sung trong phân tích hồi quy.
 
 ---
 

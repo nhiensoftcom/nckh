@@ -172,9 +172,9 @@ Nguoi dung can kiem tra su ton tai va tinh chinh xac cua cac tai lieu danh dau [
 | Braun & Clarke (2006) | "Braun Clarke 2006 thematic analysis psychology" |
 | Brynjolfsson & McAfee (2014) | "Brynjolfsson McAfee 2014 second machine age" |
 | Creswell (2014) | "Creswell 2014 research design 4th edition" |
-| Hair et al. (2019) | "Hair Black Babin Anderson 2019 multivariate data analysis 8th" |
+| Hair va cong su (2019) | "Hair Black Babin Anderson 2019 multivariate data analysis 8th" |
 | Katz & Murphy (1992) | "Katz Murphy 1992 changes relative wages QJE" |
-| Dell'Acqua et al. (2023) | "Dell'Acqua 2023 navigating jagged technological frontier Harvard" |
+| Dell'Acqua va cong su (2023) | "Dell'Acqua 2023 navigating jagged technological frontier Harvard" |
 | Frey & Osborne (2017) | "Frey Osborne 2017 future employment computerisation" |
 | Noy & Zhang (2023) | "Noy Zhang 2023 generative AI productivity Science" |
 

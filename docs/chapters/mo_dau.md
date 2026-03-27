@@ -1,124 +1,124 @@
 ---
 agent: 05_WRITER
-chapter: Phan Mo dau
+chapter: Phần Mở đầu
 created: 2026-03-26
 status: draft
 word_count: 3200
 depends_on: [docs/merged/proposal.md, docs/outline/outline.md, docs/outline/research_design.md, docs/research/papers.md]
 ---
 
-# PHAN MO DAU
+# PHẦN MỞ ĐẦU
 
-## 1. Ly do chon de tai
+## 1. Lý do chọn đề tài
 
-Tri tue nhan tao (Artificial Intelligence - AI) dang tao ra mot trong nhung cuoc cach mang cong nghe co tac dong sau rong nhat trong lich su nhan loai. Ke tu su xuat hien cua cac mo hinh ngon ngu lon (Large Language Models - LLMs) vao cuoi nam 2022 voi su ra mat cua ChatGPT, AI tao sinh (Generative AI) da nhanh chong tham nhap vao hau het cac linh vuc cua doi song kinh te - xa hoi. Toc do phat trien va ung dung cua cong nghe nay da vuot xa moi du bao truoc do, dat ra nhung thach thuc va co hoi chua tung co tien le doi voi thi truong lao dong toan cau.
+Trí tuệ nhân tạo (Artificial Intelligence - AI) đang tạo ra một trong những cuộc cách mạng công nghệ có tác động sâu rộng nhất trong lịch sử nhân loại. Kể từ sự xuất hiện của các mô hình ngôn ngữ lớn (Large Language Models - LLMs) vào cuối năm 2022 với sự ra mắt của ChatGPT, AI tạo sinh (Generative AI) đã nhanh chóng thâm nhập vào hầu hết các lĩnh vực của đời sống kinh tế - xã hội. Tốc độ phát triển và ứng dụng của công nghệ này đã vượt xa mọi dự báo trước đó, đặt ra những thách thức và cơ hội chưa từng có tiền lệ đối với thị trường lao động toàn cầu.
 
-Tren binh dien quoc te, cac nghien cuu gan day da cung cap nhung bang chung thuc nghiem dang chu y ve tac dong cua AI den viec lam. Nghien cuu cua Eloundou va cong su (2023) duoc cong bo tren tap chi Science cho thay khoang 80% luc luong lao dong tai Hoa Ky co it nhat 10% nhiem vu cong viec bi anh huong boi cac mo hinh ngon ngu lon, trong do khoang 19% lao dong co hon 50% nhiem vu bi tac dong. Dang chu y hon, Brynjolfsson va cong su (2025) su dung du lieu bang luong thuc te tu hon 25 trieu nguoi lao dong tai Hoa Ky giai doan 2021-2025 da phat hien rang nhom lao dong tre tu 22 den 25 tuoi trong cac nghe nghiep co muc do phoi nhiem AI cao da giam toi 13% viec lam tuong doi, trong do lap trinh vien tre giam gan 20%. Trong khi do, lao dong tren 30 tuoi trong cung nhom nghe nghiep van tang truong tu 6 den 12%. Nhung phat hien nay cho thay tac dong cua AI khong dong deu ma mang tinh bat doi xung ro ret theo do tuoi va kinh nghiem, trong do nhom lao dong tre moi buoc vao thi truong chiu anh huong nang ne nhat.
+Trên bình diện quốc tế, các nghiên cứu gần đây đã cung cấp những bằng chứng thực nghiệm đáng chú ý về tác động của AI đến việc làm. Nghiên cứu của Eloundou và cộng sự (2023) được công bố trên tạp chí Science cho thấy khoảng 80% lực lượng lao động tại Hoa Kỳ có ít nhất 10% nhiệm vụ công việc bị ảnh hưởng bởi các mô hình ngôn ngữ lớn, trong đó khoảng 19% lao động có hơn 50% nhiệm vụ bị tác động. Đáng chú ý hơn, Brynjolfsson và cộng sự (2025) sử dụng dữ liệu bảng lương thực tế từ hơn 25 triệu người lao động tại Hoa Kỳ giai đoạn 2021-2025 đã phát hiện rằng nhóm lao động trẻ từ 22 đến 25 tuổi trong các nghề nghiệp có mức độ phơi nhiễm AI cao đã giảm tới 13% việc làm tương đối, trong đó lập trình viên trẻ giảm gần 20%. Trong khi đó, lao động trên 30 tuổi trong cùng nhóm nghề nghiệp vẫn tăng trưởng từ 6 đến 12%. Những phát hiện này cho thấy tác động của AI không đồng đều mà mang tính bất đối xứng rõ rệt theo độ tuổi và kinh nghiệm, trong đó nhóm lao động trẻ mới bước vào thị trường chịu ảnh hưởng nặng nề nhất.
 
-Tuy nhien, tac dong cua AI den thi truong lao dong khong chi don thuan la "mat viec". To chuc Lao dong Quoc te (International Labour Organization - ILO) thong qua nghien cuu cua Gmyrek va cong su (2023) da chi ra rang tac dong chu yeu cua AI tao sinh la ho tro va nang cao nang suat (augmentation) chu khong phai tu dong hoa hoan toan (full automation). Chi co nhom nghe thu ky va hanh chinh (clerical work) co muc do phoi nhiem cao, voi 24% nhiem vu bi phoi nhiem o muc cao va 58% o muc trung binh. Cac nhom nghe nghiep khac chu yeu trai nghiem tac dong mang tinh ho tro. Dieu nay cho thay AI tao ra mot buc tranh da chieu (multi-dimensional), vua co the thay the mot so nhiem vu, vua co the bo sung va tao ra nhung co hoi moi cho nguoi lao dong.
+Tuy nhiên, tác động của AI đến thị trường lao động không chỉ đơn thuần là "mất việc". Tổ chức Lao động Quốc tế (International Labour Organization - ILO) thông qua nghiên cứu của Gmyrek và cộng sự (2023) đã chỉ ra rằng tác động chủ yếu của AI tạo sinh là hỗ trợ và nâng cao năng suất (augmentation) chứ không phải tự động hóa hoàn toàn (full automation). Chỉ có nhóm nghề thư ký và hành chính (clerical work) có mức độ phơi nhiễm cao, với 24% nhiệm vụ bị phơi nhiễm ở mức cao và 58% ở mức trung bình. Các nhóm nghề nghiệp khác chủ yếu trải nghiệm tác động mang tính hỗ trợ. Điều này cho thấy AI tạo ra một bức tranh đa chiều (multi-dimensional), vừa có thể thay thế một số nhiệm vụ, vừa có thể bổ sung và tạo ra những cơ hội mới cho người lao động.
 
-Trong boi canh khu vuc Dong Nam A (ASEAN), bao cao cua Forbes va cong su (2025) hop tac voi LinkedIn uoc tinh rang khoang 164 trieu lao dong — tuong duong hon 50% luc luong lao dong ASEAN — se bi gian doan boi AI tao sinh. Dac biet, ky nang can thiet cho viec lam tai khu vuc nay du kien se thay doi toi 72% trong giai doan 2016-2030, tang dang ke so voi muc 40% cua giai doan 2016-2025. Khoang 66% lanh dao doanh nghiep ASEAN cho biet se khong tuyen dung ung vien thieu ky nang AI, phan anh su chuyen dich manh me trong yeu cau cua thi truong lao dong.
+Trong bối cảnh khu vực Đông Nam Á (ASEAN), báo cáo của Forbes và cộng sự (2025) hợp tác với LinkedIn ước tính rằng khoảng 164 triệu lao động — tương đương hơn 50% lực lượng lao động ASEAN — sẽ bị gián đoạn bởi AI tạo sinh. Đặc biệt, kỹ năng cần thiết cho việc làm tại khu vực này dự kiến sẽ thay đổi tới 72% trong giai đoạn 2016-2030, tăng đáng kể so với mức 40% của giai đoạn 2016-2025. Khoảng 66% lãnh đạo doanh nghiệp ASEAN cho biết sẽ không tuyển dụng ứng viên thiếu kỹ năng AI, phản ánh sự chuyển dịch mạnh mẽ trong yêu cầu của thị trường lao động.
 
-Doi voi Viet Nam, tac dong cua AI den thi truong lao dong cang tro nen cap thiet khi dat nuoc dang trong qua trinh chuyen doi so manh me. Nghien cuu cua Pham Thi Hong Hanh va cong su (2025) tren Tap chi Kinh te va Du bao cho thay khoang 70% cong viec truyen thong tai Viet Nam se bi anh huong dang ke boi AI trong thap ky toi. Dang lo ngai hon, 76% lanh dao doanh nghiep Viet Nam — cao hon muc trung binh toan cau 66% — tuyen bo se khong tuyen dung ung vien thieu ky nang AI. Dong thoi, hon 60% doanh nghiep gap kho khan trong viec tim kiem nhan su co ky nang so (digital skills). Nhung so lieu nay phan anh mot khoang cach lon giua nang luc cua nguoi lao dong, dac biet la sinh vien moi ra truong, va yeu cau ngay cang cao cua thi truong.
+Đối với Việt Nam, tác động của AI đến thị trường lao động càng trở nên cấp thiết khi đất nước đang trong quá trình chuyển đổi số mạnh mẽ. Nghiên cứu của Phạm Thị Hồng Hạnh và cộng sự (2025) trên Tạp chí Kinh tế và Dự báo cho thấy khoảng 70% công việc truyền thống tại Việt Nam sẽ bị ảnh hưởng đáng kể bởi AI trong thập kỷ tới. Đáng lo ngại hơn, 76% lãnh đạo doanh nghiệp Việt Nam — cao hơn mức trung bình toàn cầu 66% — tuyên bố sẽ không tuyển dụng ứng viên thiếu kỹ năng AI. Đồng thời, hơn 60% doanh nghiệp gặp khó khăn trong việc tìm kiếm nhân sự có kỹ năng số (digital skills). Những số liệu này phản ánh một khoảng cách lớn giữa năng lực của người lao động, đặc biệt là sinh viên mới ra trường, và yêu cầu ngày càng cao của thị trường.
 
-Nghien cuu cua Carbonero va cong su (2023) tren Journal of Evolutionary Economics — mot trong so it nghien cuu truc tiep phan tich boi canh Viet Nam — da chi ra rang lao dong do thi Viet Nam tap trung nhieu hon o cac nghe nghiep bi anh huong boi AI so voi Lao, va tac dong nay mang tinh da dang (heterogeneous), voi nhieu nguoi co nguy co bi thay the cao. Tuy nhien, nghien cuu nay su dung du lieu truoc khi AI tao sinh xuat hien va chua phan tich theo nhom tuoi hay giai doan su nghiep.
+Nghiên cứu của Carbonero và cộng sự (2023) trên Journal of Evolutionary Economics — một trong số ít nghiên cứu trực tiếp phân tích bối cảnh Việt Nam — đã chỉ ra rằng lao động đô thị Việt Nam tập trung nhiều hơn ở các nghề nghiệp bị ảnh hưởng bởi AI so với Lào, và tác động này mang tính đa dạng (heterogeneous), với nhiều người có nguy cơ bị thay thế cao. Tuy nhiên, nghiên cứu này sử dụng dữ liệu trước khi AI tạo sinh xuất hiện và chưa phân tích theo nhóm tuổi hay giai đoạn sự nghiệp.
 
-Thuc te cho thay, mac du co nhieu nghien cuu quoc te ve tac dong cua AI den thi truong lao dong, van con mot khoang trong dang ke trong tai lieu hoc thuat: chua co nghien cuu thuc nghiem nao tai Viet Nam tap trung phan tich tac dong da chieu cua AI den nhom doi tuong sinh vien moi ra truong — nhom lao dong tre duoc Brynjolfsson va cong su (2025) xac dinh la chiu tac dong nang ne nhat. Sinh vien moi ra truong, thuoc giai doan "career entry" theo ly thuyet giai doan su nghiep (career stage theory) cua Bankins va cong su (2024), la nhom dac biet ton thuong truoc bien dong thi truong do chua co kinh nghiem va mang luoi nghe nghiep. Viec tim hieu nhan thuc, muc do san sang, va khoang cach ky nang cua nhom doi tuong nay truoc tac dong cua AI la van de co tinh cap thiet ca ve ly luan lan thuc tien.
+Thực tế cho thấy, mặc dù có nhiều nghiên cứu quốc tế về tác động của AI đến thị trường lao động, vẫn còn một khoảng trống đáng kể trong tài liệu học thuật: chưa có nghiên cứu thực nghiệm nào tại Việt Nam tập trung phân tích tác động đa chiều của AI đến nhóm đối tượng sinh viên mới ra trường — nhóm lao động trẻ được Brynjolfsson và cộng sự (2025) xác định là chịu tác động nặng nề nhất. Sinh viên mới ra trường, thuộc giai đoạn "career entry" theo lý thuyết giai đoạn sự nghiệp (career stage theory) của Bankins và cộng sự (2024), là nhóm đặc biệt tổn thương trước biến động thị trường do chưa có kinh nghiệm và mạng lưới nghề nghiệp. Việc tìm hiểu nhận thức, mức độ sẵn sàng, và khoảng cách kỹ năng của nhóm đối tượng này trước tác động của AI là vấn đề có tính cấp thiết cả về lý luận lẫn thực tiễn.
 
-Xuat phat tu nhung ly do tren, de tai "Nghien cuu tac dong da chieu cua tri tue nhan tao den thi truong lao dong: Phan tich cac co che bien doi viec lam, phat trien ky nang cho sinh vien moi ra truong" duoc lua chon nham gop phan lap day khoang trong nghien cuu, cung cap bang chung thuc nghiem cho boi canh Viet Nam, va de xuat giai phap thiet thuc cho sinh vien, nha truong va doanh nghiep.
+Xuất phát từ những lý do trên, đề tài "Nghiên cứu tác động đa chiều của trí tuệ nhân tạo đến thị trường lao động: Phân tích các cơ chế biến đổi việc làm, phát triển kỹ năng cho sinh viên mới ra trường" được lựa chọn nhằm góp phần lấp đầy khoảng trống nghiên cứu, cung cấp bằng chứng thực nghiệm cho bối cảnh Việt Nam, và đề xuất giải pháp thiết thực cho sinh viên, nhà trường và doanh nghiệp.
 
-## 2. Muc tieu nghien cuu
+## 2. Mục tiêu nghiên cứu
 
-### 2.1. Muc tieu tong quat
+### 2.1. Mục tiêu tổng quát
 
-Phan tich tac dong da chieu cua tri tue nhan tao den thi truong lao dong va de xuat giai phap phat trien ky nang cho sinh vien moi ra truong tai Viet Nam.
+Phân tích tác động đa chiều của trí tuệ nhân tạo đến thị trường lao động và đề xuất giải pháp phát triển kỹ năng cho sinh viên mới ra trường tại Việt Nam.
 
-### 2.2. Muc tieu cu the
+### 2.2. Mục tiêu cụ thể
 
-De tai huong den bon muc tieu cu the sau:
+Đề tài hướng đến bốn mục tiêu cụ thể sau:
 
-**Thu nhat,** danh gia nhan thuc cua sinh vien moi ra truong ve muc do AI thay the (displacement) va ho tro (augmentation) doi voi cac cong viec dau vao (entry-level), qua do lam ro buc tranh da chieu ve tac dong cua AI tu goc nhin cua nhom lao dong tre.
+**Thứ nhất,** đánh giá nhận thức của sinh viên mới ra trường về mức độ AI thay thế (displacement) và hỗ trợ (augmentation) đối với các công việc đầu vào (entry-level), qua đó làm rõ bức tranh đa chiều về tác động của AI từ góc nhìn của nhóm lao động trẻ.
 
-**Thu hai,** do luong khoang cach ky nang (skill gap) giua nhung gi sinh vien duoc dao tao tai dai hoc va nhung ky nang lien quan den AI ma thi truong lao dong dang yeu cau, nham xac dinh cac linh vuc ky nang can duoc uu tien phat trien.
+**Thứ hai,** đo lường khoảng cách kỹ năng (skill gap) giữa những gì sinh viên được đào tạo tại đại học và những kỹ năng liên quan đến AI mà thị trường lao động đang yêu cầu, nhằm xác định các lĩnh vực kỹ năng cần được ưu tiên phát triển.
 
-**Thu ba,** xac dinh cac yeu to anh huong den muc do san sang nghe nghiep (career readiness) cua sinh vien truoc tac dong cua AI, bao gom nhan thuc ve AI, khoang cach ky nang, nang luc AI ca nhan, va nhan thuc tac dong da chieu.
+**Thứ ba,** xác định các yếu tố ảnh hưởng đến mức độ sẵn sàng nghề nghiệp (career readiness) của sinh viên trước tác động của AI, bao gồm nhận thức về AI, khoảng cách kỹ năng, năng lực AI cá nhân, và nhận thức tác động đa chiều.
 
-**Thu tu,** de xuat khung phat trien ky nang va cac khuyen nghi cu the cho sinh vien, co so dao tao, doanh nghiep va co quan hoach dinh chinh sach nham giup sinh vien moi ra truong thich ung hieu qua voi thi truong lao dong trong ky nguyen AI.
+**Thứ tư,** đề xuất khung phát triển kỹ năng và các khuyến nghị cụ thể cho sinh viên, cơ sở đào tạo, doanh nghiệp và cơ quan hoạch định chính sách nhằm giúp sinh viên mới ra trường thích ứng hiệu quả với thị trường lao động trong kỷ nguyên AI.
 
-## 3. Cau hoi nghien cuu
+## 3. Câu hỏi nghiên cứu
 
-De tai duoc dinh huong boi bon cau hoi nghien cuu chinh:
+Đề tài được định hướng bởi bốn câu hỏi nghiên cứu chính:
 
-**RQ1:** Tri tue nhan tao tac dong nhu the nao den co hoi viec lam cua sinh vien moi ra truong tai Viet Nam, xet tren ca hai chieu thay the (displacement) va ho tro (augmentation)?
+**RQ1:** Trí tuệ nhân tạo tác động như thế nào đến cơ hội việc làm của sinh viên mới ra trường tại Việt Nam, xét trên cả hai chiều thay thế (displacement) và hỗ trợ (augmentation)?
 
-**RQ2:** Khoang cach giua ky nang duoc dao tao tai dai hoc va ky nang AI ma thi truong lao dong yeu cau o Viet Nam hien nay lon den muc nao?
+**RQ2:** Khoảng cách giữa kỹ năng được đào tạo tại đại học và kỹ năng AI mà thị trường lao động yêu cầu ở Việt Nam hiện nay lớn đến mức nào?
 
-**RQ3:** Nhung yeu to nao anh huong den muc do san sang nghe nghiep (career readiness) cua sinh vien truoc tac dong cua AI?
+**RQ3:** Những yếu tố nào ảnh hưởng đến mức độ sẵn sàng nghề nghiệp (career readiness) của sinh viên trước tác động của AI?
 
-**RQ4:** Giai phap nao giup sinh vien moi ra truong phat trien ky nang phu hop de thich ung voi thi truong lao dong trong boi canh AI?
+**RQ4:** Giải pháp nào giúp sinh viên mới ra trường phát triển kỹ năng phù hợp để thích ứng với thị trường lao động trong bối cảnh AI?
 
-Bon cau hoi nghien cuu nay duoc xay dung tu cac khoang trong nghien cuu (research gaps) da duoc xac dinh trong qua trinh tong quan tai lieu, trong do RQ1 lien ket voi Gap 1 va Gap 2 (thieu nghien cuu thuc nghiem tai Viet Nam va thieu phan tich da chieu), RQ2 lien ket voi Gap 4 (khoang cach dao tao va thi truong), RQ3 lien ket voi Gap 1 va Gap 3 (thieu bang chung va thieu nghien cuu hon hop), va RQ4 lien ket voi Gap 4 va Gap 5 (khoang cach ky nang va thieu khung ly thuyet tich hop).
+Bốn câu hỏi nghiên cứu này được xây dựng từ các khoảng trống nghiên cứu (research gaps) đã được xác định trong quá trình tổng quan tài liệu, trong đó RQ1 liên kết với Gap 1 và Gap 2 (thiếu nghiên cứu thực nghiệm tại Việt Nam và thiếu phân tích đa chiều), RQ2 liên kết với Gap 4 (khoảng cách đào tạo và thị trường), RQ3 liên kết với Gap 1 và Gap 3 (thiếu bằng chứng và thiếu nghiên cứu hỗn hợp), và RQ4 liên kết với Gap 4 và Gap 5 (khoảng cách kỹ năng và thiếu khung lý thuyết tích hợp).
 
-## 4. Doi tuong va pham vi nghien cuu
+## 4. Đối tượng và phạm vi nghiên cứu
 
-**Doi tuong nghien cuu:** Tac dong da chieu cua tri tue nhan tao den thi truong lao dong va ky nang nghe nghiep cua sinh vien moi ra truong.
+**Đối tượng nghiên cứu:** Tác động đa chiều của trí tuệ nhân tạo đến thị trường lao động và kỹ năng nghề nghiệp của sinh viên mới ra trường.
 
-**Doi tuong khao sat:** Doi tuong khao sat chinh la sinh vien nam cuoi va cuu sinh vien moi tot nghiep trong vong 0-2 nam, do tuoi tu 22 den 25, dang hoc tap hoac lam viec tai cac thanh pho lon o Viet Nam. Ben canh do, nghien cuu cung khao sat hai nhom doi tuong bo sung gom nha tuyen dung/quan ly nhan su (HR) tai cac doanh nghiep da ung dung AI va chuyen gia/giang vien trong linh vuc cong nghe thong tin, kinh te lao dong hoac giao duc.
+**Đối tượng khảo sát:** Đối tượng khảo sát chính là sinh viên năm cuối và cựu sinh viên mới tốt nghiệp trong vòng 0-2 năm, độ tuổi từ 22 đến 25, đang học tập hoặc làm việc tại các thành phố lớn ở Việt Nam. Bên cạnh đó, nghiên cứu cũng khảo sát hai nhóm đối tượng bổ sung gồm nhà tuyển dụng/quản lý nhân sự (HR) tại các doanh nghiệp đã ứng dụng AI và chuyên gia/giảng viên trong lĩnh vực công nghệ thông tin, kinh tế lao động hoặc giáo dục.
 
-**Pham vi khong gian:** Nghien cuu duoc thuc hien tai cac truong dai hoc o Thanh pho Ho Chi Minh va Ha Noi — hai trung tam kinh te va giao duc lon nhat Viet Nam, noi co muc do ung dung AI va chuyen doi so cao nhat ca nuoc.
+**Phạm vi không gian:** Nghiên cứu được thực hiện tại các trường đại học ở Thành phố Hồ Chí Minh và Hà Nội — hai trung tâm kinh tế và giáo dục lớn nhất Việt Nam, nơi có mức độ ứng dụng AI và chuyển đổi số cao nhất cả nước.
 
-**Pham vi thoi gian:** Du lieu so cap duoc thu thap trong nam 2026.
+**Phạm vi thời gian:** Dữ liệu sơ cấp được thu thập trong năm 2026.
 
-**Pham vi noi dung:** Nghien cuu tap trung vao bon chieu tac dong chinh cua AI: (1) thay the (displacement) — AI thay the cac nhiem vu/cong viec; (2) ho tro (augmentation) — AI nang cao nang suat va tao co hoi moi; (3) chuyen doi ky nang (skill transformation) — yeu cau ky nang moi va khoang cach ky nang; (4) phan ung cam xuc (emotional response) — lo au nghe nghiep truoc nguy co bi thay the va muc do tu tin hoc hoi ky nang moi. Nghien cuu tiep can tu goc do nhan thuc va trai nghiem cua sinh vien, khong do luong tac dong kinh te vi mo.
+**Phạm vi nội dung:** Nghiên cứu tập trung vào bốn chiều tác động chính của AI: (1) thay thế (displacement) — AI thay thế các nhiệm vụ/công việc; (2) hỗ trợ (augmentation) — AI nâng cao năng suất và tạo cơ hội mới; (3) chuyển đổi kỹ năng (skill transformation) — yêu cầu kỹ năng mới và khoảng cách kỹ năng; (4) phản ứng cảm xúc (emotional response) — lo âu nghề nghiệp trước nguy cơ bị thay thế và mức độ tự tin học hỏi kỹ năng mới. Nghiên cứu tiếp cận từ góc độ nhận thức và trải nghiệm của sinh viên, không đo lường tác động kinh tế vĩ mô.
 
-## 5. Phuong phap nghien cuu (tom tat)
+## 5. Phương pháp nghiên cứu (tóm tắt)
 
-Nghien cuu su dung thiet ke nghien cuu hon hop tuan tu giai thich (Sequential Explanatory Mixed-Methods Design) theo huong dan cua Creswell (2014) [⚠], bao gom ba giai doan:
+Nghiên cứu sử dụng thiết kế nghiên cứu hỗn hợp tuần tự giải thích (Sequential Explanatory Mixed-Methods Design) theo hướng dẫn của Creswell (2014) [⚠], bao gồm ba giai đoạn:
 
-**Giai doan 1 — Nghien cuu dinh luong (QUANT):** Khao sat bang bang hoi tu dien (self-administered questionnaire) su dung thang do Likert 5 diem voi 36 items (30 items do luong 6 bien chinh + 6 items do luong 2 bien bo sung: lo au nghe nghiep va tu tin hoc hoi), kem theo ma tran ky nang (Skills Matrix) 8 ky nang x 2 chieu do luong, phuc vu 8 bien nghien cuu (6 chinh + 2 bo sung). Co mau toi thieu n = 200, doi tuong la sinh vien nam cuoi va cuu sinh vien 22-25 tuoi tai Thanh pho Ho Chi Minh va Ha Noi. Phuong phap chon mau thuan tien ket hop phan tang theo truong va nganh hoc (convenience sampling combined with stratified sampling). Du lieu duoc phan tich bang phan mem SPSS theo pipeline: thong ke mo ta, kiem dinh do tin cay (Cronbach's Alpha), phan tich nhan to kham pha (Exploratory Factor Analysis - EFA), va hoi quy da bien (Multiple Linear Regression) de kiem dinh cac gia thuyet.
+**Giai đoạn 1 — Nghiên cứu định lượng (QUANT):** Khảo sát bằng bảng hỏi tự điền (self-administered questionnaire) sử dụng thang đo Likert 5 điểm với 36 items (30 items đo lường 6 biến chính + 6 items đo lường 2 biến bổ sung: lo âu nghề nghiệp và tự tin học hỏi), kèm theo ma trận kỹ năng (Skills Matrix) 8 kỹ năng x 2 chiều đo lường, phục vụ 8 biến nghiên cứu (6 chính + 2 bổ sung). Cỡ mẫu tối thiểu n = 200, đối tượng là sinh viên năm cuối và cựu sinh viên 22-25 tuổi tại Thành phố Hồ Chí Minh và Hà Nội. Phương pháp chọn mẫu thuận tiện kết hợp phân tầng theo trường và ngành học (convenience sampling combined with stratified sampling). Dữ liệu được phân tích bằng phần mềm SPSS theo pipeline: thống kê mô tả, kiểm định độ tin cậy (Cronbach's Alpha), phân tích nhân tố khám phá (Exploratory Factor Analysis - EFA), và hồi quy đa biến (Multiple Linear Regression) để kiểm định các giả thuyết.
 
-**Giai doan 2 — Nghien cuu dinh tinh (qual):** Phong van sau ban cau truc (semi-structured interview) voi 8-12 nguoi tham gia tu ba nhom: sinh vien/cuu sinh vien (4-5 nguoi), nha tuyen dung/HR (2-3 nguoi), va chuyen gia/giang vien (2-3 nguoi). Phuong phap chon mau co muc dich (purposive sampling). Du lieu duoc phan tich bang phuong phap ma hoa chu de (thematic analysis) theo 6 buoc cua Braun va Clarke (2006) [⚠].
+**Giai đoạn 2 — Nghiên cứu định tính (qual):** Phỏng vấn sâu bán cấu trúc (semi-structured interview) với 8-12 người tham gia từ ba nhóm: sinh viên/cựu sinh viên (4-5 người), nhà tuyển dụng/HR (2-3 người), và chuyên gia/giảng viên (2-3 người). Phương pháp chọn mẫu có mục đích (purposive sampling). Dữ liệu được phân tích bằng phương pháp mã hóa chủ đề (thematic analysis) theo 6 bước của Braun và Clarke (2006) [⚠].
 
-**Giai doan 3 — Tich hop (Integration):** Doi chieu va tong hop ket qua dinh luong va dinh tinh de tra loi toan dien cac cau hoi nghien cuu, dac biet la RQ4 ve giai phap phat trien ky nang.
+**Giai đoạn 3 — Tích hợp (Integration):** Đối chiếu và tổng hợp kết quả định lượng và định tính để trả lời toàn diện các câu hỏi nghiên cứu, đặc biệt là RQ4 về giải pháp phát triển kỹ năng.
 
-## 6. Gia thuyet nghien cuu
+## 6. Giả thuyết nghiên cứu
 
-Dua tren khung ly thuyet va tong quan tai lieu, nghien cuu de xuat ba gia thuyet sau:
+Dựa trên khung lý thuyết và tổng quan tài liệu, nghiên cứu đề xuất ba giả thuyết sau:
 
-**H1:** Muc do nhan thuc ve AI (AI awareness), bao gom nhan thuc ve displacement va augmentation, cua sinh vien co tuong quan thuan voi muc do san sang nghe nghiep (career readiness). Cu the, sinh vien co muc do nhan thuc cao hon ve tac dong cua AI (bao gom hieu biet ve displacement va augmentation) thi co muc do san sang nghe nghiep cao hon. Gia thuyet nay duoc xay dung tren co so ly thuyet von nhan luc (Human Capital Theory) cua Becker (1964) [⚠] — nhan thuc la buoc dau cua dau tu — va ly thuyet giai doan su nghiep (Career Stage Theory) cua Bankins va cong su (2024) — nhan thuc anh huong den chien luoc ung pho o giai doan early career.
+**H1:** Mức độ nhận thức về AI (AI awareness), bao gồm nhận thức về displacement và augmentation, của sinh viên có tương quan thuận với mức độ sẵn sàng nghề nghiệp (career readiness). Cụ thể, sinh viên có mức độ nhận thức cao hơn về tác động của AI (bao gồm hiểu biết về displacement và augmentation) thì có mức độ sẵn sàng nghề nghiệp cao hơn. Giả thuyết này được xây dựng trên cơ sở lý thuyết vốn nhân lực (Human Capital Theory) của Becker (1964) [⚠] — nhận thức là bước đầu của đầu tư — và lý thuyết giai đoạn sự nghiệp (Career Stage Theory) của Bankins và cộng sự (2024) — nhận thức ảnh hưởng đến chiến lược ứng phó ở giai đoạn early career.
 
-**H2:** Khoang cach ky nang (skill gap) giua dao tao dai hoc va yeu cau thi truong co tuong quan nghich voi muc do san sang nghe nghiep (career readiness) cua sinh vien. Noi cach khac, khoang cach ky nang cang lon thi muc do san sang nghe nghiep cang thap. Gia thuyet nay dua tren ly thuyet thay doi cong nghe thien ky nang (Skill-Biased Technological Change — SBTC): cong nghe moi lam giam co hoi cua nguoi lao dong thieu ky nang phu hop (Katz & Murphy, 1992 [⚠]; Acemoglu, 2002 [⚠]).
+**H2:** Khoảng cách kỹ năng (skill gap) giữa đào tạo đại học và yêu cầu thị trường có tương quan nghịch với mức độ sẵn sàng nghề nghiệp (career readiness) của sinh viên. Nói cách khác, khoảng cách kỹ năng càng lớn thì mức độ sẵn sàng nghề nghiệp càng thấp. Giả thuyết này dựa trên lý thuyết thay đổi công nghệ thiên kỹ năng (Skill-Biased Technological Change — SBTC): công nghệ mới làm giảm cơ hội của người lao động thiếu kỹ năng phù hợp (Katz & Murphy, 1992 [⚠]; Acemoglu, 2002 [⚠]).
 
-**H3:** Nang luc AI ca nhan (AI competency) cua sinh vien co tac dong thuan den muc do san sang nghe nghiep (career readiness), va moi quan he nay bi dieu tiet (moderate) boi nhan thuc tac dong da chieu cua AI. Cac sinh vien co nang luc AI cao hon va dong thoi co nhan thuc toan dien (da chieu) ve vai tro cua AI se co muc do san sang nghe nghiep cao nhat. Gia thuyet nay duoc xay dung tren khung phan tich theo nhiem vu (Task-based Framework) cua Autor (2013) [⚠] va khung tang cuong doi lap tu dong hoa (Augmentation vs. Automation) cua Brynjolfsson va McAfee (2014) [⚠].
+**H3:** Năng lực AI cá nhân (AI competency) của sinh viên có tác động thuận đến mức độ sẵn sàng nghề nghiệp (career readiness), và mối quan hệ này bị điều tiết (moderate) bởi nhận thức tác động đa chiều của AI. Các sinh viên có năng lực AI cao hơn và đồng thời có nhận thức toàn diện (đa chiều) về vai trò của AI sẽ có mức độ sẵn sàng nghề nghiệp cao nhất. Giả thuyết này được xây dựng trên khung phân tích theo nhiệm vụ (Task-based Framework) của Autor (2013) [⚠] và khung tăng cường đối lập tự động hóa (Augmentation vs. Automation) của Brynjolfsson và McAfee (2014) [⚠].
 
-## 7. Dong gop moi cua de tai
+## 7. Đóng góp mới của đề tài
 
-### 7.1. Dong gop ve ly luan
+### 7.1. Đóng góp về lý luận
 
-**Thu nhat,** de tai tich hop khung phan tich da chieu (displacement + augmentation + skill gap + emotional response) tu nhieu ly thuyet nen tang (Task-based Framework, SBTC, Human Capital Theory, Career Stage Theory) cho boi canh nuoc dang phat trien. Hien tai chua co nghien cuu nao thuc hien su tich hop nay cho doi tuong sinh vien moi ra truong tai cac quoc gia dang phat trien nhu Viet Nam.
+**Thứ nhất,** đề tài tích hợp khung phân tích đa chiều (displacement + augmentation + skill gap + emotional response) từ nhiều lý thuyết nền tảng (Task-based Framework, SBTC, Human Capital Theory, Career Stage Theory) cho bối cảnh nước đang phát triển. Hiện tại chưa có nghiên cứu nào thực hiện sự tích hợp này cho đối tượng sinh viên mới ra trường tại các quốc gia đang phát triển như Việt Nam.
 
-**Thu hai,** de tai cung cap bang chung thuc nghiem dau tien ve tac dong cua AI len sinh vien moi ra truong tai Viet Nam thong qua phuong phap nghien cuu hon hop (mixed methods), gop phan lap day khoang trong nghien cuu da duoc xac dinh trong tai lieu hoc thuat.
+**Thứ hai,** đề tài cung cấp bằng chứng thực nghiệm đầu tiên về tác động của AI lên sinh viên mới ra trường tại Việt Nam thông qua phương pháp nghiên cứu hỗn hợp (mixed methods), góp phần lấp đầy khoảng trống nghiên cứu đã được xác định trong tài liệu học thuật.
 
-**Thu ba (ve ly luan),** de tai bo sung chieu do luong cam xuc (emotional dimension) — cu the la lo au nghe nghiep (career anxiety) va tu tin hoc hoi (learning self-efficacy) — vao nghien cuu tac dong cua AI den sinh vien. Day la khia canh ma hau het cac nghien cuu truoc day chua de cap, du phan ung cam xuc co the la co che trung gian quan trong giua nhan thuc ve AI va muc do san sang nghe nghiep.
+**Thứ ba (về lý luận),** đề tài bổ sung chiều đo lường cảm xúc (emotional dimension) — cụ thể là lo âu nghề nghiệp (career anxiety) và tự tin học hỏi (learning self-efficacy) — vào nghiên cứu tác động của AI đến sinh viên. Đây là khía cạnh mà hầu hết các nghiên cứu trước đây chưa đề cập, dù phản ứng cảm xúc có thể là cơ chế trung gian quan trọng giữa nhận thức về AI và mức độ sẵn sàng nghề nghiệp.
 
-### 7.2. Dong gop ve thuc tien
+### 7.2. Đóng góp về thực tiễn
 
-**Thu tu,** de tai xac dinh bo ky nang cu the (skill taxonomy) ma sinh vien Viet Nam can phat trien de thich ung voi thi truong lao dong trong boi canh AI, dua tren ca du lieu dinh luong (do luong khoang cach ky nang qua ma tran 8 ky nang AI) va du lieu dinh tinh (goc nhin tu sinh vien, nha tuyen dung va chuyen gia).
+**Thứ tư,** đề tài xác định bộ kỹ năng cụ thể (skill taxonomy) mà sinh viên Việt Nam cần phát triển để thích ứng với thị trường lao động trong bối cảnh AI, dựa trên cả dữ liệu định lượng (đo lường khoảng cách kỹ năng qua ma trận 8 kỹ năng AI) và dữ liệu định tính (góc nhìn từ sinh viên, nhà tuyển dụng và chuyên gia).
 
-**Thu nam,** de tai de xuat cac giai phap cu the, co co so thuc nghiem, cho bon nhom doi tuong: sinh vien, co so dao tao dai hoc, doanh nghiep va co quan hoach dinh chinh sach.
+**Thứ năm,** đề tài đề xuất các giải pháp cụ thể, có cơ sở thực nghiệm, cho bốn nhóm đối tượng: sinh viên, cơ sở đào tạo đại học, doanh nghiệp và cơ quan hoạch định chính sách.
 
-## 8. Ket cau de tai
+## 8. Kết cấu đề tài
 
-Ngoai phan Mo dau va Ket luan, de tai duoc ket cau thanh ba chuong chinh:
+Ngoài phần Mở đầu và Kết luận, đề tài được kết cấu thành ba chương chính:
 
-**Chuong 1 — Co so ly luan va Tong quan nghien cuu:** Trinh bay cac khai niem co ban (tri tue nhan tao, thi truong lao dong, ky nang nghe nghiep, sinh vien moi ra truong), cac ly thuyet nen tang (Task-based Framework, SBTC, Human Capital Theory, Career Stage Theory, Augmentation vs. Automation), tong quan cac nghien cuu trong va ngoai nuoc, xac dinh khoang trong nghien cuu, va de xuat mo hinh nghien cuu.
+**Chương 1 — Cơ sở lý luận và Tổng quan nghiên cứu:** Trình bày các khái niệm cơ bản (trí tuệ nhân tạo, thị trường lao động, kỹ năng nghề nghiệp, sinh viên mới ra trường), các lý thuyết nền tảng (Task-based Framework, SBTC, Human Capital Theory, Career Stage Theory, Augmentation vs. Automation), tổng quan các nghiên cứu trong và ngoài nước, xác định khoảng trống nghiên cứu, và đề xuất mô hình nghiên cứu.
 
-**Chuong 2 — Phuong phap nghien cuu va Thuc trang:** Mo ta chi tiet thiet ke nghien cuu hon hop, quy trinh thu thap du lieu (khao sat dinh luong va phong van sau), pipeline phan tich du lieu (SPSS va thematic analysis), phan tich thuc trang AI va thi truong lao dong (toan cau, ASEAN, Viet Nam, sinh vien moi ra truong), va trinh bay cac thang do va bien nghien cuu.
+**Chương 2 — Phương pháp nghiên cứu và Thực trạng:** Mô tả chi tiết thiết kế nghiên cứu hỗn hợp, quy trình thu thập dữ liệu (khảo sát định lượng và phỏng vấn sâu), pipeline phân tích dữ liệu (SPSS và thematic analysis), phân tích thực trạng AI và thị trường lao động (toàn cầu, ASEAN, Việt Nam, sinh viên mới ra trường), và trình bày các thang đo và biến nghiên cứu.
 
-**Chuong 3 — Ket qua nghien cuu va Thao luan:** Trinh bay ket qua phan tich dinh luong (mo ta mau, kiem dinh thang do, hoi quy, kiem dinh gia thuyet), ket qua phong van sau (cac chu de chinh), thao luan va doi chieu voi cac nghien cuu truoc, va de xuat giai phap cho sinh vien, nha truong, doanh nghiep va chinh sach.
+**Chương 3 — Kết quả nghiên cứu và Thảo luận:** Trình bày kết quả phân tích định lượng (mô tả mẫu, kiểm định thang đo, hồi quy, kiểm định giả thuyết), kết quả phỏng vấn sâu (các chủ đề chính), thảo luận và đối chiếu với các nghiên cứu trước, và đề xuất giải pháp cho sinh viên, nhà trường, doanh nghiệp và chính sách.
 
-Phan **Ket luan va Kien nghi** tom tat cac phat hien chinh, dong gop, han che cua nghien cuu, va dua ra cac kien nghi cho thuc tien cung nhu huong nghien cuu tuong lai.
+Phần **Kết luận và Kiến nghị** tóm tắt các phát hiện chính, đóng góp, hạn chế của nghiên cứu, và đưa ra các kiến nghị cho thực tiễn cùng như hướng nghiên cứu tương lai.
 
 ---
 
-*Chuyen tiep: Phan Mo dau da trinh bay tong quan ve ly do, muc tieu, phuong phap va cau truc de tai. Chuong 1 tiep theo se di sau vao co so ly luan va tong quan cac nghien cuu lien quan, lam nen tang cho thiet ke nghien cuu duoc trinh bay o Chuong 2.*
+*Chuyển tiếp: Phần Mở đầu đã trình bày tổng quan về lý do, mục tiêu, phương pháp và cấu trúc đề tài. Chương 1 tiếp theo sẽ đi sâu vào cơ sở lý luận và tổng quan các nghiên cứu liên quan, làm nền tảng cho thiết kế nghiên cứu được trình bày ở Chương 2.*

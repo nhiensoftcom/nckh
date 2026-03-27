@@ -5,137 +5,137 @@ status: draft
 depends_on: [docs/research/, docs/outline/, docs/plan/]
 ---
 
-# Kiem tra Tinh Nhat quan & Chat luong (Consistency Check)
+# Kiểm tra Tính Nhất quán & Chất lượng (Consistency Check)
 
-> De tai: "Nghien cuu tac dong da chieu cua tri tue nhan tao den thi truong lao dong: Phan tich cac co che bien doi viec lam, phat trien ky nang cho sinh vien moi ra truong"
-
----
-
-## NHIEM VU 1: Kiem tra tinh nhat quan giua 3 Agent
+> Đề tài: "Nghiên cứu tác động đa chiều của trí tuệ nhân tạo đến thị trường lao động: Phân tích các cơ chế biến đổi việc làm, phát triển kỹ năng cho sinh viên mới ra trường"
 
 ---
 
-### 1.1 Cross-check bang
+## NHIỆM VỤ 1: Kiểm tra tính nhất quán giữa 3 Agent
 
-| # | Kiem tra | Ket qua | Ghi chu chi tiet |
+---
+
+### 1.1 Cross-check bảng
+
+| # | Kiểm tra | Kết quả | Ghi chú chi tiết |
 |---|---------|---------|-----------------|
-| 1 | Research gap --> Outline co cover het? | ✅ DAT | **Gap 1** (thieu NC thuc nghiem VN) --> Outline: Phan Mo dau (ly do chon de tai), Chuong 2 (thu thap du lieu so cap n>=200 + 8-12 PVS), Chuong 3 (ket qua). **Gap 2** (thieu phan tich da chieu) --> Outline: Mo hinh nghien cuu 3 chieu (DIS + AUG + SKG), gia thuyet H1-H3. **Gap 3** (thieu mixed-methods o nuoc dang phat trien) --> Outline: Thiet ke sequential explanatory mixed-methods. **Gap 4** (khoang cach ky nang DH - thi truong) --> Outline: RQ2 + bien SKG + phong van HR. **Gap 5** (thieu khung ly thuyet tich hop) --> Outline: Muc 1.2 tich hop 4-5 ly thuyet. Tat ca 5 gaps deu duoc de cap trong outline. |
-| 2 | Ly thuyet trong outline co papers support? | ✅ DAT | **Task-based framework**: Eloundou et al. (2023), Brynjolfsson et al. (2025), Gmyrek/ILO (2023) -- deu su dung khung nay [papers.md Bai 1, 3, 4]. **SBTC**: Huang (2024) su dung truc tiep [Bai 2]. **Human Capital Theory**: Portocarrero Ramos et al. (2025) ap dung ngam dinh [Bai 5]; bai VN KT&DB tham chieu [Bai 10]. **Career Stage Theory**: Bankins et al. (2024) la nguon chinh [Bai 6]. **Augmentation vs. Automation**: Brynjolfsson (2025) + ILO (2023) [Bai 1, 4]. Tat ca ly thuyet deu co it nhat 1 bai peer-reviewed ho tro. |
-| 3 | Phuong phap (outline) khop timeline? | ✅ DAT (co luu y) | Outline: sequential explanatory (dinh luong truoc, dinh tinh sau). Timeline: Khao sat tuan 7-10, PVS tuan 9-10 -- **dung thu tu**. Tuy nhien, timeline cho phep PVS bat dau tu tuan 9 trong khi khao sat van dang chay (tuan 9 la dot 3 neu chua du). Day la hop ly vi chi can ket qua so bo tu dinh luong de huong dan PVS, khong can toan bo data. Pipeline SPSS (Cronbach -> EFA -> Hoi quy) bat dau tuan 10-12 -- khop voi outline. |
-| 4 | Co mau n>=200 co du thoi gian thu thap? | ✅ DAT (co rui ro) | Timeline danh **3-4 tuan** (tuan 7-10) de thu thap 200+ responses. Theo milestones: tuan 8 can >=100, tuan 10 dong khao sat voi >=200. **Tinh kha thi**: 200 responses / 4 tuan = 50/tuan = ~7-8/ngay -- kha thi voi Google Forms + phat truc tiep. **Rui ro**: Day la rui ro R1 (xac suat Cao) trong risks.md. Backup plan da ro: ha xuong n=150 neu can, them kenh phat. **Ket luan**: Du thoi gian neu thuc hien dung ke hoach va khong gap su co. Nen thu thap du phong 240-250 (nhu risks.md de xuat). |
-| 5 | 8-12 PVS realistic trong timeline? | ✅ DAT | Timeline danh **2 tuan** (tuan 9-10) cho 8-12 PVS, moi PVS 30-45 phut. Tinh: 2 PVS/ngay x 3 ngay/tuan x 2 tuan = 12 PVS -- vua du tran. Lien he tu tuan 8 (milestones.md M2: danh sach ung vien >=10 nguoi). **Thach thuc**: Transcript 8-12 bai x 30-45 phut trong tuan 10-12 -- se can ho tro AI (Whisper/Otter). Risks.md da bao phu R2 (thieu nguoi PVS) voi backup giam xuong 6-8. **Ket luan**: Realistic nhung can quan ly chat lich hen. |
-| 6 | Bai mau VN co/khong anh huong outline? | ✅ DAT | Agent 01 tim duoc 3 bai VN: Pham Thi Hong Hanh et al. (2025) [tong quan], Carbonero et al. (2023) [co du lieu VN do thi], bai KT&DB [de xuat mo hinh]. Cac bai nay **anh huong tich cuc** den outline: (1) Cung cap so lieu boi canh VN cho Phan Mo dau va muc 2.4 Thuc trang; (2) Xac nhan research gap (thieu NC thuc nghiem VN); (3) Mo hinh TAM tu bai KT&DB goi y bien AIC va cach thiet ke khao sat. Tuy nhien, **khong co bai VN nao** dung mixed-methods ve AI + viec lam SV -- cang xac nhan tinh moi cua de tai. |
-| 7 | Thang do khop voi mo hinh nghien cuu? | ✅ DAT | Mo hinh (research_design.md muc 3): DIS + AUG --> CRD (H1), SKG --> CRD (H2), AIC --> CRD dieu tiet boi MUL (H3). Thang do (instruments.md): DIS (5 items), AUG (5 items), SKG (5 items), AIC (4 items), CRD (5 items), MUL (4 items) -- tong 28 items. **Moi bien trong mo hinh deu co thang do tuong ung**. Cac items duoc xay dung co nguon tham khao ro rang (Brynjolfsson, ILO, Portocarrero Ramos, Bankins). Likert 5 diem nhat quan. |
-| 8 | Pipeline phan tich (SPSS) khop gia thuyet? | ✅ DAT | **H1** (DIS + AUG --> CRD, thuan): Kiem dinh bang hoi quy da bien -- **khop** (research_design.md: Buoc 5). **H2** (SKG --> CRD, nghich): Kiem dinh trong cung mo hinh hoi quy da bien -- **khop** (Buoc 5). **H3** (AIC --> CRD, dieu tiet boi MUL): Kiem dinh bang hoi quy dieu tiet 3 buoc (AIC → AIC+MUL → AIC+MUL+AIC*MUL) -- **khop** (Buoc 6). Pipeline: Cronbach -> EFA -> Hoi quy da bien -> Hoi quy dieu tiet -> t-test/ANOVA bo sung. Day la pipeline chuan cho nghien cuu dinh luong cap truong. |
+| 1 | Research gap --> Outline có cover hết? | ✅ ĐẠT | **Gap 1** (thiếu NC thực nghiệm VN) --> Outline: Phần Mở đầu (lý do chọn đề tài), Chương 2 (thu thập dữ liệu sơ cấp n>=200 + 8-12 PVS), Chương 3 (kết quả). **Gap 2** (thiếu phân tích đa chiều) --> Outline: Mô hình nghiên cứu 3 chiều (DIS + AUG + SKG), giả thuyết H1-H3. **Gap 3** (thiếu mixed-methods ở nước đang phát triển) --> Outline: Thiết kế sequential explanatory mixed-methods. **Gap 4** (khoảng cách kỹ năng ĐH - thị trường) --> Outline: RQ2 + biến SKG + phỏng vấn HR. **Gap 5** (thiếu khung lý thuyết tích hợp) --> Outline: Mục 1.2 tích hợp 4-5 lý thuyết. Tất cả 5 gaps đều được đề cập trong outline. |
+| 2 | Lý thuyết trong outline có papers support? | ✅ ĐẠT | **Task-based framework**: Eloundou et al. (2023), Brynjolfsson et al. (2025), Gmyrek/ILO (2023) -- đều sử dụng khung này [papers.md Bài 1, 3, 4]. **SBTC**: Huang (2024) sử dụng trực tiếp [Bài 2]. **Human Capital Theory**: Portocarrero Ramos et al. (2025) áp dụng ngầm định [Bài 5]; bài VN KT&DB tham chiếu [Bài 10]. **Career Stage Theory**: Bankins et al. (2024) là nguồn chính [Bài 6]. **Augmentation vs. Automation**: Brynjolfsson (2025) + ILO (2023) [Bài 1, 4]. Tất cả lý thuyết đều có ít nhất 1 bài peer-reviewed hỗ trợ. |
+| 3 | Phương pháp (outline) khớp timeline? | ✅ ĐẠT (có lưu ý) | Outline: sequential explanatory (định lượng trước, định tính sau). Timeline: Khảo sát tuần 7-10, PVS tuần 9-10 -- **đúng thứ tự**. Tuy nhiên, timeline cho phép PVS bắt đầu từ tuần 9 trong khi khảo sát vẫn đang chạy (tuần 9 là đợt 3 nếu chưa đủ). Đây là hợp lý vì chỉ cần kết quả sơ bộ từ định lượng để hướng dẫn PVS, không cần toàn bộ data. Pipeline SPSS (Cronbach -> EFA -> Hồi quy) bắt đầu tuần 10-12 -- khớp với outline. |
+| 4 | Cỡ mẫu n>=200 có đủ thời gian thu thập? | ✅ ĐẠT (có rủi ro) | Timeline dành **3-4 tuần** (tuần 7-10) để thu thập 200+ responses. Theo milestones: tuần 8 cần >=100, tuần 10 đóng khảo sát với >=200. **Tính khả thi**: 200 responses / 4 tuần = 50/tuần = ~7-8/ngày -- khả thi với Google Forms + phát trực tiếp. **Rủi ro**: Đây là rủi ro R1 (xác suất Cao) trong risks.md. Backup plan đã rõ: hạ xuống n=150 nếu cần, thêm kênh phát. **Kết luận**: Đủ thời gian nếu thực hiện đúng kế hoạch và không gặp sự cố. Nên thu thập dự phòng 240-250 (như risks.md đề xuất). |
+| 5 | 8-12 PVS realistic trong timeline? | ✅ ĐẠT | Timeline dành **2 tuần** (tuần 9-10) cho 8-12 PVS, mỗi PVS 30-45 phút. Tính: 2 PVS/ngày x 3 ngày/tuần x 2 tuần = 12 PVS -- vừa đủ trần. Liên hệ từ tuần 8 (milestones.md M2: danh sách ứng viên >=10 người). **Thách thức**: Transcript 8-12 bài x 30-45 phút trong tuần 10-12 -- sẽ cần hỗ trợ AI (Whisper/Otter). Risks.md đã bao phủ R2 (thiếu người PVS) với backup giảm xuống 6-8. **Kết luận**: Realistic nhưng cần quản lý chặt lịch hẹn. |
+| 6 | Bài mẫu VN có/không ảnh hưởng outline? | ✅ ĐẠT | Agent 01 tìm được 3 bài VN: Phạm Thị Hồng Hạnh et al. (2025) [tổng quan], Carbonero et al. (2023) [có dữ liệu VN đô thị], bài KT&DB [đề xuất mô hình]. Các bài này **ảnh hưởng tích cực** đến outline: (1) Cung cấp số liệu bối cảnh VN cho Phần Mở đầu và mục 2.4 Thực trạng; (2) Xác nhận research gap (thiếu NC thực nghiệm VN); (3) Mô hình TAM từ bài KT&DB gợi ý biến AIC và cách thiết kế khảo sát. Tuy nhiên, **không có bài VN nào** dùng mixed-methods về AI + việc làm SV -- càng xác nhận tính mới của đề tài. |
+| 7 | Thang đo khớp với mô hình nghiên cứu? | ✅ ĐẠT | Mô hình (research_design.md mục 3): DIS + AUG --> CRD (H1), SKG --> CRD (H2), AIC --> CRD điều tiết bởi MUL (H3). Thang đo (instruments.md): DIS (5 items), AUG (5 items), SKG (5 items), AIC (4 items), CRD (5 items), MUL (4 items) -- tổng 28 items. **Mỗi biến trong mô hình đều có thang đo tương ứng**. Các items được xây dựng có nguồn tham khảo rõ ràng (Brynjolfsson, ILO, Portocarrero Ramos, Bankins). Likert 5 điểm nhất quán. |
+| 8 | Pipeline phân tích (SPSS) khớp giả thuyết? | ✅ ĐẠT | **H1** (DIS + AUG --> CRD, thuận): Kiểm định bằng hồi quy đa biến -- **khớp** (research_design.md: Bước 5). **H2** (SKG --> CRD, nghịch): Kiểm định trong cùng mô hình hồi quy đa biến -- **khớp** (Bước 5). **H3** (AIC --> CRD, điều tiết bởi MUL): Kiểm định bằng hồi quy điều tiết 3 bước (AIC → AIC+MUL → AIC+MUL+AIC*MUL) -- **khớp** (Bước 6). Pipeline: Cronbach -> EFA -> Hồi quy đa biến -> Hồi quy điều tiết -> t-test/ANOVA bổ sung. Đây là pipeline chuẩn cho nghiên cứu định lượng cấp trường. |
 
-**Tong ket: 8/8 muc dat.** Khong co van de nhat quan nghiem trong giua 3 agents. Co mot so diem can luu y (chi tiet o muc 1.2).
+**Tổng kết: 8/8 mục đạt.** Không có vấn đề nhất quán nghiêm trọng giữa 3 agents. Có một số điểm cần lưu ý (chi tiết ở mục 1.2).
 
 ---
 
-### 1.2 Phat hien mau thuan va diem can luu y
+### 1.2 Phát hiện mâu thuẫn và điểm cần lưu ý
 
-#### Mau thuan 1: So luong cau hoi nghien cuu
+#### Mâu thuẫn 1: Số lượng câu hỏi nghiên cứu
 
-| Agent | Noi dung |
+| Agent | Nội dung |
 |-------|---------|
-| **Context (00_CONTEXT.md)** | De cap "4 RQ" |
-| **Agent 01 (approaches.md)** | Goi y 3 cau hoi nghien cuu chinh |
-| **Agent 02 (outline.md, research_design.md)** | 4 RQ ro rang (RQ1-RQ4) |
+| **Context (00_CONTEXT.md)** | Đề cập "4 RQ" |
+| **Agent 01 (approaches.md)** | Gợi ý 3 câu hỏi nghiên cứu chính |
+| **Agent 02 (outline.md, research_design.md)** | 4 RQ rõ ràng (RQ1-RQ4) |
 
-**Phan tich:** Agent 01 de cap "3 cau hoi NC" trong tuan 1 cua approaches.md (goc tiep can 2), nhung Agent 02 da thiet ke 4 RQ day du trong outline va research_design. Day khong phai mau thuan thuc su -- Agent 01 la giai doan de xuat ban dau, Agent 02 da hoan thien thanh 4 RQ. RQ4 (giai phap) la cau hoi ung dung, khong co gia thuyet di kem, duoc tra loi chu yeu bang dinh tinh.
+**Phân tích:** Agent 01 đề cập "3 câu hỏi NC" trong tuần 1 của approaches.md (góc tiếp cận 2), nhưng Agent 02 đã thiết kế 4 RQ đầy đủ trong outline và research_design. Đây không phải mâu thuẫn thực sự -- Agent 01 là giai đoạn đề xuất ban đầu, Agent 02 đã hoàn thiện thành 4 RQ. RQ4 (giải pháp) là câu hỏi ứng dụng, không có giả thuyết đi kèm, được trả lời chủ yếu bằng định tính.
 
-**Giai phap:** Giu 4 RQ nhu Agent 02 da thiet ke. Khong can dieu chinh.
+**Giải pháp:** Giữ 4 RQ như Agent 02 đã thiết kế. Không cần điều chỉnh.
 
 ---
 
-#### Mau thuan 2: Timeline tuan 1 -- "3 cau hoi NC" vs "4 RQ da xac dinh"
+#### Mâu thuẫn 2: Timeline tuần 1 -- "3 câu hỏi NC" vs "4 RQ đã xác định"
 
-| Agent | Noi dung |
+| Agent | Nội dung |
 |-------|---------|
-| **Agent 03 (timeline.md)** | Tuan 1: "Xac dinh ro 3 cau hoi nghien cuu + gia thuyet ban dau" |
-| **Agent 02 (research_design.md)** | Da co 4 RQ + 3 gia thuyet hoan chinh |
+| **Agent 03 (timeline.md)** | Tuần 1: "Xác định rõ 3 câu hỏi nghiên cứu + giả thuyết ban đầu" |
+| **Agent 02 (research_design.md)** | Đã có 4 RQ + 3 giả thuyết hoàn chỉnh |
 
-**Phan tich:** Timeline noi "3 cau hoi NC" nhung research_design da co 4 RQ. Day la loi nho (minor inconsistency) -- co the Agent 03 tham chieu approaches.md (3 RQ goi y) thay vi outline.md (4 RQ chinh thuc). Khong anh huong den tien do thuc te vi RQ4 la cau hoi ung dung/dinh tinh.
+**Phân tích:** Timeline nói "3 câu hỏi NC" nhưng research_design đã có 4 RQ. Đây là lỗi nhỏ (minor inconsistency) -- có thể Agent 03 tham chiếu approaches.md (3 RQ gợi ý) thay vì outline.md (4 RQ chính thức). Không ảnh hưởng đến tiến độ thực tế vì RQ4 là câu hỏi ứng dụng/định tính.
 
-**Giai phap:** Cap nhat timeline tuan 1 thanh "4 cau hoi nghien cuu". Tuy nhien, vi day chi la van de van ban, khong can hanh dong khan cap.
+**Giải pháp:** Cập nhật timeline tuần 1 thành "4 câu hỏi nghiên cứu". Tuy nhiên, vì đây chỉ là vấn đề văn bản, không cần hành động khẩn cấp.
 
 ---
 
-#### Mau thuan 3: Doi tuong phong van -- Outline vs. Context
+#### Mâu thuẫn 3: Đối tượng phỏng vấn -- Outline vs. Context
 
-| Agent | Noi dung |
+| Agent | Nội dung |
 |-------|---------|
-| **Context (00_CONTEXT.md)** | "Phong van sau 8-12 nguoi (ban cau truc)" -- khong chi ro nhom |
-| **Agent 02 (research_design.md)** | 3 nhom: SV/Cuu SV (4-5), HR (2-3), Chuyen gia/GV (2-3) |
+| **Context (00_CONTEXT.md)** | "Phỏng vấn sâu 8-12 người (bán cấu trúc)" -- không chỉ rõ nhóm |
+| **Agent 02 (research_design.md)** | 3 nhóm: SV/Cựu SV (4-5), HR (2-3), Chuyên gia/GV (2-3) |
 
-**Phan tich:** Context chi noi 8-12 nguoi phong van noi chung. Agent 02 mo rong thanh 3 nhom doi tuong (SV, HR, Chuyen gia) -- day la **cai tien tot** vi tao ra goc nhin da chieu (triangulation). Tong so van la 8-12 (4-5 + 2-3 + 2-3 = 8-11). Tuy nhien, viec tiep can HR va chuyen gia **kho hon** SV -- risks.md R2 da bao phu nhung chi de cap SV va alumni, chua nhan manh kho khan tiep can HR.
+**Phân tích:** Context chỉ nói 8-12 người phỏng vấn nói chung. Agent 02 mở rộng thành 3 nhóm đối tượng (SV, HR, Chuyên gia) -- đây là **cải tiến tốt** vì tạo ra góc nhìn đa chiều (triangulation). Tổng số vẫn là 8-12 (4-5 + 2-3 + 2-3 = 8-11). Tuy nhiên, việc tiếp cận HR và chuyên gia **khó hơn** SV -- risks.md R2 đã bao phủ nhưng chỉ đề cập SV và alumni, chưa nhấn mạnh khó khăn tiếp cận HR.
 
-**Giai phap:** Giu thiet ke 3 nhom cua Agent 02. Bo sung vao backup plan R2: "Neu khong du HR/chuyen gia, tang so SV/cuu SV len 6-7 de bu."
+**Giải pháp:** Giữ thiết kế 3 nhóm của Agent 02. Bổ sung vào backup plan R2: "Nếu không đủ HR/chuyên gia, tăng số SV/cựu SV lên 6-7 để bù."
 
 ---
 
-#### Mau thuan 4: Nguong Cronbach's Alpha
+#### Mâu thuẫn 4: Ngưỡng Cronbach's Alpha
 
-| Agent | Noi dung |
+| Agent | Nội dung |
 |-------|---------|
-| **Agent 02 (research_design.md)** | "Cronbach's Alpha >= 0.6" (buoc 3 pipeline) |
-| **Agent 03 (milestones.md)** | M2: "Alpha >= 0.6 cho pilot"; M3: "Alpha >= 0.7 cho chinh thuc" |
+| **Agent 02 (research_design.md)** | "Cronbach's Alpha >= 0.6" (bước 3 pipeline) |
+| **Agent 03 (milestones.md)** | M2: "Alpha >= 0.6 cho pilot"; M3: "Alpha >= 0.7 cho chính thức" |
 
-**Phan tich:** Research_design chi ghi nguong 0.6 chung cho ca pilot va chinh thuc. Milestones phan biet ro hon: 0.6 cho pilot (chap nhan duoc vi co mau nho) va 0.7 cho chinh thuc (chuan thong thuong). Day khong phai mau thuan ma la **Agent 03 cai tien** chi tiet hon.
+**Phân tích:** Research_design chỉ ghi ngưỡng 0.6 chung cho cả pilot và chính thức. Milestones phân biệt rõ hơn: 0.6 cho pilot (chấp nhận được vì cỡ mẫu nhỏ) và 0.7 cho chính thức (chuẩn thông thường). Đây không phải mâu thuẫn mà là **Agent 03 cải tiến** chi tiết hơn.
 
-**Giai phap:** Thong nhat: Alpha >= 0.6 cho pilot test, Alpha >= 0.7 cho phan tich chinh thuc. Cap nhat research_design phan biet 2 nguong.
-
----
-
-#### Diem can luu y 5: Bien AIC chi co 4 items (it hon cac bien khac)
-
-**Phan tich:** Cac bien DIS, AUG, SKG, CRD deu co 5 items; chi AIC (Nang luc AI Ca nhan) va MUL (Nhan thuc Da chieu) co 4 items. Theo quy tac chung, moi bien nen co toi thieu 3-4 items de dam bao do tin cay -- 4 items la DAT nhung sat nguong. Neu EFA loai 1 item thi chi con 3, co the anh huong Alpha.
-
-**Giai phap:** Can nhac them 1 item cho AIC va MUL (tong tang tu 28 len 30 items). Vi du: AIC5 -- "Toi co the ung dung AI de giai quyet van de thuc te trong linh vuc chuyen mon cua minh"; MUL5 -- "Toi nhan thuc rang tac dong cua AI thay doi theo thoi gian va con phat trien manh hon trong tuong lai." Tuy nhien, day la tuy chon, khong bat buoc.
+**Giải pháp:** Thống nhất: Alpha >= 0.6 cho pilot test, Alpha >= 0.7 cho phân tích chính thức. Cập nhật research_design phân biệt 2 ngưỡng.
 
 ---
 
-#### Diem can luu y 6: Tong gio timeline vuot 280 gio du kien
+#### Điểm cần lưu ý 5: Biến AIC chỉ có 4 items (ít hơn các biến khác)
 
-**Phan tich:** Context ghi 15-20 gio/tuan x 16 tuan = 240-320 gio. Timeline tong hop: 351 gio (~18 gio/tuan trung binh). Con nam trong khoang 15-20 gio/tuan nhung sat gioi han tren. Mot so tuan (tuan 1: 22 gio, tuan 12-13: 20+ gio) se vuot 20 gio.
+**Phân tích:** Các biến DIS, AUG, SKG, CRD đều có 5 items; chỉ AIC (Năng lực AI Cá nhân) và MUL (Nhận thức Đa chiều) có 4 items. Theo quy tắc chung, mỗi biến nên có tối thiểu 3-4 items để đảm bảo độ tin cậy -- 4 items là ĐẠT nhưng sát ngưỡng. Nếu EFA loại 1 item thì chỉ còn 3, có thể ảnh hưởng Alpha.
 
-**Giai phap:** Chap nhan duoc. Cac tuan "nang" co the dieu chinh bang viec su dung ban ho tro hoac doi cong viec sang tuan sau. Nen theo doi thuc te va dieu chinh.
+**Giải pháp:** Cân nhắc thêm 1 item cho AIC và MUL (tổng tăng từ 28 lên 30 items). Ví dụ: AIC5 -- "Tôi có thể ứng dụng AI để giải quyết vấn đề thực tế trong lĩnh vực chuyên môn của mình"; MUL5 -- "Tôi nhận thức rằng tác động của AI thay đổi theo thời gian và còn phát triển mạnh hơn trong tương lai." Tuy nhiên, đây là tùy chọn, không bắt buộc.
 
 ---
 
-### 1.3 Danh gia Coverage
+#### Điểm cần lưu ý 6: Tổng giờ timeline vượt 280 giờ dự kiến
 
-| Tieu chi | Trang thai | Chi tiet |
+**Phân tích:** Context ghi 15-20 giờ/tuần x 16 tuần = 240-320 giờ. Timeline tổng hợp: 351 giờ (~18 giờ/tuần trung bình). Còn nằm trong khoảng 15-20 giờ/tuần nhưng sát giới hạn trên. Một số tuần (tuần 1: 22 giờ, tuần 12-13: 20+ giờ) sẽ vượt 20 giờ.
+
+**Giải pháp:** Chấp nhận được. Các tuần "nặng" có thể điều chỉnh bằng việc sử dụng bạn hỗ trợ hoặc dời công việc sang tuần sau. Nên theo dõi thực tế và điều chỉnh.
+
+---
+
+### 1.3 Đánh giá Coverage
+
+| Tiêu chí | Trạng thái | Chi tiết |
 |----------|-----------|---------|
-| [x] Co du 4 RQ? | ✅ DAT | RQ1 (tac dong displacement + augmentation), RQ2 (skill gap), RQ3 (yeu to anh huong career readiness), RQ4 (giai phap). Day du, bao quat 4 khia canh chinh cua de tai. |
-| [x] Co >=3 gia thuyet? | ✅ DAT | H1 (DIS+AUG --> CRD, thuan), H2 (SKG --> CRD, nghich), H3 (AIC --> CRD dieu tiet boi MUL). 3 gia thuyet, moi gia thuyet co bien ro rang, co so ly thuyet, va phuong phap kiem dinh cu the. |
-| [x] Mixed methods ro rang? | ✅ DAT | Sequential explanatory design: Dinh luong (n>=200, Likert, SPSS) --> Dinh tinh (8-12 PVS, thematic analysis) --> Tich hop. Co so do quy trinh, co giai thich ly do chon thiet ke (Creswell, 2014). |
-| [x] Doi tuong + pham vi cu the? | ✅ DAT | Doi tuong: SV nam cuoi va cuu SV 22-25 tuoi. Pham vi: TP.HCM va Ha Noi. Thoi gian: 2026. Noi dung: 3 chieu (displacement, augmentation, skill transformation). Ro rang va gioi han hop ly cho cap truong. |
-| [x] Dong gop moi xac dinh? | ✅ DAT | 4 dong gop: (1) Khung phan tich tich hop da chieu (ly luan); (2) Bang chung thuc nghiem dau tien tai VN (ly luan); (3) Bo ky nang cu the cho SV VN (thuc tien); (4) Giai phap cho nha truong/DN (thuc tien). Lien ket truc tiep voi 5 Research Gaps. |
+| [x] Có đủ 4 RQ? | ✅ ĐẠT | RQ1 (tác động displacement + augmentation), RQ2 (skill gap), RQ3 (yếu tố ảnh hưởng career readiness), RQ4 (giải pháp). Đầy đủ, bao quát 4 khía cạnh chính của đề tài. |
+| [x] Có >=3 giả thuyết? | ✅ ĐẠT | H1 (DIS+AUG --> CRD, thuận), H2 (SKG --> CRD, nghịch), H3 (AIC --> CRD điều tiết bởi MUL). 3 giả thuyết, mỗi giả thuyết có biến rõ ràng, cơ sở lý thuyết, và phương pháp kiểm định cụ thể. |
+| [x] Mixed methods rõ ràng? | ✅ ĐẠT | Sequential explanatory design: Định lượng (n>=200, Likert, SPSS) --> Định tính (8-12 PVS, thematic analysis) --> Tích hợp. Có sơ đồ quy trình, có giải thích lý do chọn thiết kế (Creswell, 2014). |
+| [x] Đối tượng + phạm vi cụ thể? | ✅ ĐẠT | Đối tượng: SV năm cuối và cựu SV 22-25 tuổi. Phạm vi: TP.HCM và Hà Nội. Thời gian: 2026. Nội dung: 3 chiều (displacement, augmentation, skill transformation). Rõ ràng và giới hạn hợp lý cho cấp trường. |
+| [x] Đóng góp mới xác định? | ✅ ĐẠT | 4 đóng góp: (1) Khung phân tích tích hợp đa chiều (lý luận); (2) Bằng chứng thực nghiệm đầu tiên tại VN (lý luận); (3) Bộ kỹ năng cụ thể cho SV VN (thực tiễn); (4) Giải pháp cho nhà trường/DN (thực tiễn). Liên kết trực tiếp với 5 Research Gaps. |
 
-**Tong ket Coverage: 5/5 dat.** De cuong bao quat day du yeu cau NCKH cap truong.
+**Tổng kết Coverage: 5/5 đạt.** Đề cương bao quát đầy đủ yêu cầu NCKH cấp trường.
 
 ---
 
-### 1.4 Danh gia chat luong tung agent
+### 1.4 Đánh giá chất lượng từng agent
 
-| Agent | Diem manh | Diem yeu | Diem tong (1-5) |
+| Agent | Điểm mạnh | Điểm yếu | Điểm tổng (1-5) |
 |-------|-----------|----------|-----------------|
-| **01 (Research)** | 10 bai da dang (quoc te + VN + ASEAN); tat ca [✓] verify; 5 gaps ro rang; 3 goc tiep can co so sanh | Thieu bai peer-reviewed VN (cac bai VN chu yeu la desk research/de xuat mo hinh); chua co bai ve phuong phap mixed-methods de tham khao | 4.5/5 |
-| **02 (Outline)** | Cau truc chuan NCKH; mo hinh NC ro rang; thang do day du 28 items; bo cau hoi PVS bao quat; lien ket RQ-Gap-H nhat quan | AIC va MUL chi co 4 items (sat nguong); chua co muc ve dao duc NC trong outline chinh (chi co trong instruments.md); thieu cau attention check trong thang do | 4.5/5 |
-| **03 (Plan)** | Timeline thuc te, chi tiet tung tuan; 7 rui ro co ma tran va backup plan; 4 milestones co tieu chi pass/fail ro rang; lich gap GVHD 8 lan | De cap "3 cau hoi NC" (thay vi 4); tong gio 351 sat gioi han; chua co file tools.md (du directory map yeu cau) | 4/5 |
+| **01 (Research)** | 10 bài đa dạng (quốc tế + VN + ASEAN); tất cả [✓] verify; 5 gaps rõ ràng; 3 góc tiếp cận có so sánh | Thiếu bài peer-reviewed VN (các bài VN chủ yếu là desk research/đề xuất mô hình); chưa có bài về phương pháp mixed-methods để tham khảo | 4.5/5 |
+| **02 (Outline)** | Cấu trúc chuẩn NCKH; mô hình NC rõ ràng; thang đo đầy đủ 28 items; bộ câu hỏi PVS bao quát; liên kết RQ-Gap-H nhất quán | AIC và MUL chỉ có 4 items (sát ngưỡng); chưa có mục về đạo đức NC trong outline chính (chỉ có trong instruments.md); thiếu câu attention check trong thang đo | 4.5/5 |
+| **03 (Plan)** | Timeline thực tế, chi tiết từng tuần; 7 rủi ro có ma trận và backup plan; 4 milestones có tiêu chí pass/fail rõ ràng; lịch gặp GVHD 8 lần | Đề cập "3 câu hỏi NC" (thay vì 4); tổng giờ 351 sát giới hạn; chưa có file tools.md (dù directory map yêu cầu) | 4/5 |
 
 ---
 
-## Tong ket Nhiem vu 1
+## Tổng kết Nhiệm vụ 1
 
-**Tinh nhat quan tong the: TOT (8/8 cross-check dat; 4 diem can luu y nho; khong co mau thuan nghiem trong)**
+**Tính nhất quán tổng thể: TỐT (8/8 cross-check đạt; 4 điểm cần lưu ý nhỏ; không có mâu thuẫn nghiêm trọng)**
 
-Cac diem can dieu chinh:
-1. Thong nhat so RQ = 4 trong toan bo tai lieu
-2. Phan biet nguong Alpha: 0.6 (pilot) va 0.7 (chinh thuc)
-3. Can nhac them item cho AIC va MUL (4 --> 5 items)
-4. Bo sung backup plan cho truong hop khong du HR/chuyen gia phong van
+Các điểm cần điều chỉnh:
+1. Thống nhất số RQ = 4 trong toàn bộ tài liệu
+2. Phân biệt ngưỡng Alpha: 0.6 (pilot) và 0.7 (chính thức)
+3. Cân nhắc thêm item cho AIC và MUL (4 --> 5 items)
+4. Bổ sung backup plan cho trường hợp không đủ HR/chuyên gia phỏng vấn
 
 ---
 
