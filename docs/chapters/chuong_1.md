@@ -111,9 +111,19 @@ Gmyrek và cộng sự (2023) trong nghiên cứu cho ILO đã áp dụng khung 
 
 Khung này là nền tảng để đề tài phân tích đồng thời cả hai chiều tác động của AI đến sinh viên mới ra trường (displacement và augmentation), thay vì chỉ tập trung vào một chiều, từ đó cung cấp bức tranh toàn diện hơn. Nó cũng làm cơ sở cho giả thuyết H3 về vai trò điều tiết của nhận thức đa chiều (hiểu cả displacement và augmentation) đối với mức độ sẵn sàng nghề nghiệp.
 
-### 1.2.6. Tổng hợp khung lý thuyết
+### 1.2.6. Mo hinh ung dung trong cac nghien cuu truoc
 
-Năm lý thuyết nền tảng trên không tồn tại độc lập mà có mối liên hệ chặt chẽ và bổ sung cho nhau trong việc phân tích tác động đa chiều của AI đến sinh viên mới ra trường:
+Cac ly thuyet nen tang trinh bay o tren da duoc cac nha nghien cuu ap dung vao thuc tien theo nhieu cach khac nhau. Viec xem xet cac mo hinh ung dung cu the giup lam ro cach thuc van dung ly thuyet vao phan tich thuc nghiem va rut ra bai hoc cho viec thiet ke nghien cuu cua de tai.
+
+**Autor (2013) — Ung dung khung phan tich theo nhiem vu (Task-based Framework).** Autor da ap dung khung task-based framework de phan tich su thay doi cau truc viec lam tai Hoa Ky trong suot ba thap ky (1980-2010). Cu the, tac gia phan loai toan bo luc luong lao dong theo ba nhom nhiem vu — thuong nhat (routine), phi thuong nhat nhan thuc (non-routine cognitive) va phi thuong nhat thu cong (non-routine manual) — sau do theo doi su dich chuyen ty trong viec lam giua cac nhom qua thoi gian. Mo hinh ung dung nay cho phep giai thich hien tuong "phan cuc viec lam" (job polarization), trong do viec lam o nhom nhiem vu thuong nhat (ke toan, hanh chinh, lap rap) giam manh do tu dong hoa, trong khi viec lam o hai dau pho (nhiem vu sang tao bac cao va nhiem vu thu cong bac thap) lai tang. Cach ung dung nay cua Autor da tro thanh khung mau (template) duoc nhieu nghien cuu sau ap dung, bao gom Eloundou va cong su (2023) khi phan loai 1.016 nghe nghiep theo muc do phoi nhiem AI. Doi voi de tai, mo hinh cua Autor cung cap phuong phap luan de phan tich cu the AI dang thay the nhung nhiem vu nao trong cac cong viec entry-level ma sinh vien moi ra truong thuong dam nhan.
+
+**Huang (2024) — Ung dung ly thuyet SBTC cho du lieu cap vung kinh te.** Huang da van dung khung ly thuyet SBTC de phan tich tac dong cua AI den viec lam tai cac vung kinh te (commuting zones) o Hoa Ky giai doan 2010-2021. Tac gia su dung phuong phap shift-share, trong do muc do ung dung AI cua tung vung duoc do bang ty le doanh nghiep su dung cong nghe AI (du lieu tu Annual Business Survey cua Census Bureau), va tac dong den viec lam duoc uoc tinh bang su thay doi ty le viec lam tren dan so. Mo hinh thuc nghiem nay cho phep kiem chung du doan cua SBTC rang cong nghe lam giam nhu cau lao dong ky nang thap va trung binh: ket qua cho thay cac vung co muc ung dung AI cao hon co ty le viec lam giam manh hon, dac biet trong linh vuc san xuat va dich vu ky nang thap. Bai hoc rut ra cho de tai la cach thuc Huang cau truc hoa du lieu theo cap do dia ly va su dung bien dai dien (proxy variable) de do luong muc do AI adoption — mot phuong phap co the tham chieu khi phan tich boi canh Viet Nam.
+
+**Portocarrero Ramos va cong su (2025) — Ung dung ly thuyet von nhan luc de thiet ke khao sat sinh vien.** Portocarrero Ramos da van dung truc tiep khung ly thuyet von nhan luc (Human Capital Theory) de xay dung thiet ke nghien cuu khao sat sinh vien tot nghiep dai hoc tai Peru. Theo logic cua ly thuyet nay, nhom tac gia lap luan rang kien thuc va ky nang AI la mot dang "von nhan luc" moi ma sinh vien can tich luy de nang cao kha nang tuyen dung. Tren co so do, ho thiet ke bang khao sat Likert 15 muc bao gom ba thanh phan: kien thuc ve AI (tuong ung voi "von nhan thuc"), ky nang su dung AI (tuong ung voi "von ky nang"), va thai do doi voi AI (tuong ung voi "dong luc dau tu von"). Mo hinh ung dung nay cho phep do luong truc tiep muc do tich luy "von nhan luc AI" cua sinh vien va kiem dinh moi quan he giua von nay voi kha nang tuyen dung. Doi voi de tai, cach ung dung cua Portocarrero Ramos la tham chieu quan trong nhat vi co su tuong dong cao ve doi tuong nghien cuu (sinh vien tot nghiep), cong cu nghien cuu (bang khao sat Likert), va khung ly thuyet (Human Capital Theory). De tai ke thua cach tiep can nay dong thoi mo rong bang viec tich hop them cac khung ly thuyet khac (Task-based, SBTC, Career Stage) de tao khung phan tich da chieu hon.
+
+### 1.2.7. Tong hop khung ly thuyet
+
+Nam ly thuyet nen tang tren khong ton tai doc lap ma co moi lien he chat che va bo sung cho nhau trong viec phan tich tac dong da chieu cua AI den sinh vien moi ra truong:
 
 | Lý thuyết | Vai trò trong đề tài | Liên kết giả thuyết |
 |-----------|---------------------|---------------------|
@@ -183,7 +193,7 @@ Tren co so tong quan cac nghien cuu tren, co the xac dinh nam khoang trong nghie
 
 **Gap 5 — Thiếu khung lý thuyết tích hợp cho nước đang phát triển:** Các lý thuyết hiện có (Task-based, SBTC, Human Capital, Career Stage) phần lớn được phát triển và kiểm chứng trong bối cảnh nước phát triển. Chưa có nghiên cứu nào tích hợp các khung lý thuyết này để phân tích tác động đa chiều của AI cho đối tượng sinh viên mới ra trường tại các nước đang phát triển như Việt Nam.
 
-### 1.3.4. Bảng tổng hợp các nghiên cứu liên quan
+### 1.3.5. Bang tong hop cac nghien cuu lien quan
 
 | # | Nghiên cứu | Phương pháp | Bối cảnh | Phát hiện chính | Liên hệ đề tài |
 |---|-----------|------------|---------|-----------------|---------------|
