@@ -1,460 +1,460 @@
 ---
 agent: 05_WRITER
-chapter: Chuong 2 - Phuong phap Nghien cuu va Thuc trang
+chapter: Chương 2 - Phương pháp Nghiên cứu và Thực trạng
 created: 2026-03-26
 status: draft
 word_count: 8500
 depends_on: [docs/merged/proposal.md, docs/outline/outline.md, docs/outline/research_design.md, docs/outline/instruments.md, docs/research/papers.md]
 ---
 
-# CHUONG 2: PHUONG PHAP NGHIEN CUU VA THUC TRANG
+# CHƯƠNG 2: PHƯƠNG PHÁP NGHIÊN CỨU VÀ THỰC TRẠNG
 
-Chuong nay trinh bay chi tiet thiet ke nghien cuu, quy trinh thu thap va phan tich du lieu, phan tich thuc trang AI va thi truong lao dong, cung nhu cac thang do va bien nghien cuu duoc su dung trong de tai. Day la co so phuong phap luan dam bao tinh khoa hoc va do tin cay cua cac ket qua nghien cuu.
+Chương này trình bày chi tiết thiết kế nghiên cứu, quy trình thu thập và phân tích dữ liệu, phân tích thực trạng AI và thị trường lao động, cũng như các thang đo và biến nghiên cứu được sử dụng trong đề tài. Đây là cơ sở phương pháp luận đảm bảo tính khoa học và độ tin cậy của các kết quả nghiên cứu.
 
-## 2.1. Thiet ke nghien cuu
+## 2.1. Thiết kế nghiên cứu
 
-### 2.1.1. Tiep can nghien cuu
+### 2.1.1. Tiếp cận nghiên cứu
 
-De tai su dung thiet ke nghien cuu hon hop tuan tu giai thich (Sequential Explanatory Mixed-Methods Design) theo phan loai cua Creswell (2014) [⚠]. Day la thiet ke nghien cuu trong do pha dinh luong (QUANT) duoc thuc hien truoc, sau do pha dinh tinh (qual) duoc thuc hien de giai thich, lam sau va bo sung cho cac ket qua dinh luong. Cuoi cung, hai nguon du lieu duoc tich hop de dua ra ket luan toan dien.
+Đề tài sử dụng thiết kế nghiên cứu hỗn hợp tuần tự giải thích (Sequential Explanatory Mixed-Methods Design) theo phân loại của Creswell (2014) [⚠]. Đây là thiết kế nghiên cứu trong đó pha định lượng (QUANT) được thực hiện trước, sau đó pha định tính (qual) được thực hiện để giải thích, làm sâu và bổ sung cho các kết quả định lượng. Cuối cùng, hai nguồn dữ liệu được tích hợp để đưa ra kết luận toàn diện.
 
-Viec lua chon thiet ke hon hop tuan tu giai thich duoc ly giai boi ba ly do chinh. **Thu nhat,** de tai can ca du lieu so de kiem dinh cac gia thuyet thong ke (H1, H2, H3) lan du lieu mang tinh chieu sau de hieu cac co che tac dong va boi canh cu the. **Thu hai,** viec thuc hien pha dinh luong truoc cho phep xac dinh nhung van de can duoc lam sau hon thong qua phong van — vi du, neu ket qua khao sat cho thay khoang cach ky nang rat lon, phong van se giup hieu ro khoang cach cu the la gi va tai sao. **Thu ba,** thiet ke nay dap ung yeu cau thu hep khoang trong nghien cuu Gap 3 — thieu nghien cuu hon hop o cac nuoc dang phat trien.
+Việc lựa chọn thiết kế hỗn hợp tuần tự giải thích được lý giải bởi ba lý do chính. **Thứ nhất,** đề tài cần cả dữ liệu số để kiểm định các giả thuyết thống kê (H1, H2, H3) lẫn dữ liệu mang tính chiều sâu để hiểu các cơ chế tác động và bối cảnh cụ thể. **Thứ hai,** việc thực hiện pha định lượng trước cho phép xác định những vấn đề cần được làm sâu hơn thông qua phỏng vấn — ví dụ, nếu kết quả khảo sát cho thấy khoảng cách kỹ năng rất lớn, phỏng vấn sẽ giúp hiểu rõ khoảng cách cụ thể là gì và tại sao. **Thứ ba,** thiết kế này đáp ứng yêu cầu thu hẹp khoảng trống nghiên cứu Gap 3 — thiếu nghiên cứu hỗn hợp ở các nước đang phát triển.
 
-Quy trinh nghien cuu tong the duoc thuc hien theo ba giai doan:
+Quy trình nghiên cứu tổng thể được thực hiện theo ba giai đoạn:
 
 ```
-Giai doan 1                Giai doan 2                Giai doan 3
+Giai đoạn 1                Giai đoạn 2                Giai đoạn 3
 ┌──────────────┐          ┌──────────────┐          ┌──────────────┐
-│  DINH LUONG  │          │  DINH TINH   │          │  TICH HOP    │
+│  ĐỊNH LƯỢNG  │          │  ĐỊNH TÍNH   │          │  TÍCH HỢP    │
 │  (QUANT)     │────────> │  (qual)      │────────> │ (Integration)│
 │              │          │              │          │              │
-│ Khao sat     │          │ Phong van    │          │ Doi chieu    │
-│ n >= 200     │          │ sau 8-12     │          │ Giai thich   │
-│ Likert 5     │          │ nguoi        │          │ Tong hop     │
-│ SPSS         │          │ 3 nhom       │          │ De xuat      │
+│ Khảo sát     │          │ Phỏng vấn    │          │ Đối chiếu    │
+│ n >= 200     │          │ sâu 8-12     │          │ Giải thích   │
+│ Likert 5     │          │ người        │          │ Tổng hợp     │
+│ SPSS         │          │ 3 nhóm       │          │ Đề xuất      │
 └──────────────┘          └──────────────┘          └──────────────┘
       │                         │                         │
       ▼                         ▼                         ▼
-  Tra loi                  Lam sau                   Tra loi
+  Trả lời                  Làm sâu                   Trả lời
   RQ1, RQ2, RQ3           RQ1, RQ2, RQ3             RQ4
-  (phan dinh luong)        (giai thich)              (giai phap)
+  (phần định lượng)        (giải thích)              (giải pháp)
 ```
 
-### 2.1.2. Quy trinh nghien cuu
+### 2.1.2. Quy trình nghiên cứu
 
-Quy trinh nghien cuu duoc thuc hien theo sau buoc chinh:
+Quy trình nghiên cứu được thực hiện theo sáu bước chính:
 
-**Buoc 1 — Tong quan ly thuyet va xay dung khung nghien cuu:** Tong hop cac ly thuyet nen tang, phan tich cac nghien cuu truoc, xac dinh khoang trong nghien cuu va de xuat mo hinh nghien cuu (da trinh bay tai Chuong 1).
+**Bước 1 — Tổng quan lý thuyết và xây dựng khung nghiên cứu:** Tổng hợp các lý thuyết nền tảng, phân tích các nghiên cứu trước, xác định khoảng trống nghiên cứu và đề xuất mô hình nghiên cứu (đã trình bày tại Chương 1).
 
-**Buoc 2 — Xay dung cong cu nghien cuu:** Thiet ke bang hoi gom 32 items Likert 5 diem do luong 6 bien chinh (DIS, AUG, SKG, AIC, CRD, MUL), 6 items bo sung do luong 2 bien mo ta (ANX, LSE), ma tran ky nang AI (SK1-SK8), 4 cau tinh huong (SC1-SC4), va 13 cau nhan khau hoc; thiet ke bo cau hoi phong van ban cau truc cho 3 nhom doi tuong; GVHD duyet va gop y; pilot test voi 20-30 sinh vien de kiem tra su ro rang va do tin cay so bo.
+**Bước 2 — Xây dựng công cụ nghiên cứu:** Thiết kế bảng hỏi gồm 32 items Likert 5 điểm đo lường 6 biến chính (DIS, AUG, SKG, AIC, CRD, MUL), 6 items bổ sung đo lường 2 biến mô tả (ANX, LSE), ma trận kỹ năng AI (SK1-SK8), 4 câu tình huống (SC1-SC4), và 13 câu nhân khẩu học; thiết kế bộ câu hỏi phỏng vấn bán cấu trúc cho 3 nhóm đối tượng; GVHD duyệt và góp ý; pilot test với 20-30 sinh viên để kiểm tra sự rõ ràng và độ tin cậy sơ bộ.
 
-**Buoc 3 — Thu thap du lieu dinh luong:** Phat khao sat qua nhieu kenh (Google Forms, nhom lop, fanpage, email khoa); thoi gian 3-4 tuan; muc tieu n >= 200.
+**Bước 3 — Thu thập dữ liệu định lượng:** Phát khảo sát qua nhiều kênh (Google Forms, nhóm lớp, fanpage, email khoa); thời gian 3-4 tuần; mục tiêu n >= 200.
 
-**Buoc 4 — Phan tich dinh luong so bo:** Lam sach du lieu; chay thong ke mo ta; kiem tra do tin cay (Cronbach's Alpha); xac dinh cac van de can lam sau qua phong van.
+**Bước 4 — Phân tích định lượng sơ bộ:** Làm sạch dữ liệu; chạy thống kê mô tả; kiểm tra độ tin cậy (Cronbach's Alpha); xác định các vấn đề cần làm sâu qua phỏng vấn.
 
-**Buoc 5 — Thu thap du lieu dinh tinh:** Phong van sau 8-12 nguoi tu 3 nhom; thoi gian 2-3 tuan; ghi am va chep ban (transcription).
+**Bước 5 — Thu thập dữ liệu định tính:** Phỏng vấn sâu 8-12 người từ 3 nhóm; thời gian 2-3 tuần; ghi âm và chép bản (transcription).
 
-**Buoc 6 — Phan tich tong hop va viet bao cao:** Phan tich dinh luong day du (EFA, hoi quy); phan tich dinh tinh (thematic analysis); tich hop hai nguon du lieu; viet ket qua va thao luan.
+**Bước 6 — Phân tích tổng hợp và viết báo cáo:** Phân tích định lượng đầy đủ (EFA, hồi quy); phân tích định tính (thematic analysis); tích hợp hai nguồn dữ liệu; viết kết quả và thảo luận.
 
-### 2.1.3. Phuong phap chon mau
+### 2.1.3. Phương pháp chọn mẫu
 
-**Chon mau dinh luong (n >= 200):**
+**Chọn mẫu định lượng (n >= 200):**
 
-| Tieu chi | Noi dung |
+| Tiêu chí | Nội dung |
 |----------|---------|
-| Tong the | SV nam cuoi va cuu SV moi tot nghiep (0-2 nam) tai cac truong DH o TP.HCM va Ha Noi |
-| Phuong phap | Thuan tien ket hop phan tang (convenience + stratified sampling) theo truong va nganh hoc |
-| Co mau toi thieu | n >= 200, dam bao du cho EFA voi >= 5 bien (Hair & cong su, 2019 [⚠]: ti le 10:1 hoac toi thieu 200) |
-| Phan bo du kien | ~100 SV tai TP.HCM + ~100 SV tai Ha Noi; da nganh (CNTT, kinh te, ky thuat, xa hoi, y duoc) |
-| Tieu chi lua chon | Tuoi 20-27; dang hoc nam cuoi hoac tot nghiep trong vong 2 nam; da su dung AI it nhat 1 lan |
-| Kenh phat | Google Forms qua nhom lop, fanpage, email khoa, phat truc tiep tai lop |
+| Tổng thể | SV năm cuối và cựu SV mới tốt nghiệp (0-2 năm) tại các trường ĐH ở TP.HCM và Hà Nội |
+| Phương pháp | Thuận tiện kết hợp phân tầng (convenience + stratified sampling) theo trường và ngành học |
+| Cỡ mẫu tối thiểu | n >= 200, đảm bảo đủ cho EFA với >= 5 biến (Hair & cộng sự, 2019 [⚠]: tỉ lệ 10:1 hoặc tối thiểu 200) |
+| Phân bổ dự kiến | ~100 SV tại TP.HCM + ~100 SV tại Hà Nội; đa ngành (CNTT, kinh tế, kỹ thuật, xã hội, y dược) |
+| Tiêu chí lựa chọn | Tuổi 20-27; đang học năm cuối hoặc tốt nghiệp trong vòng 2 năm; đã sử dụng AI ít nhất 1 lần |
+| Kênh phát | Google Forms qua nhóm lớp, fanpage, email khoa, phát trực tiếp tại lớp |
 
-Phuong phap chon mau thuan tien (convenience sampling) duoc lua chon do tinh kha thi trong khuon kho nghien cuu cap truong voi thoi gian va nguon luc han che. Viec ket hop phan tang theo truong va nganh hoc giup dam bao su da dang cua mau nghien cuu, tang tinh dai dien tuong doi. Tuy nhien, han che cua phuong phap nay la kha nang tong quat hoa ket qua bi gioi han — dieu nay se duoc ghi nhan trong phan han che cua nghien cuu.
+Phương pháp chọn mẫu thuận tiện (convenience sampling) được lựa chọn do tính khả thi trong khuôn khổ nghiên cứu cấp trường với thời gian và nguồn lực hạn chế. Việc kết hợp phân tầng theo trường và ngành học giúp đảm bảo sự đa dạng của mẫu nghiên cứu, tăng tính đại diện tương đối. Tuy nhiên, hạn chế của phương pháp này là khả năng tổng quát hóa kết quả bị giới hạn — điều này sẽ được ghi nhận trong phần hạn chế của nghiên cứu.
 
-**Chon mau dinh tinh (8-12 nguoi):**
+**Chọn mẫu định tính (8-12 người):**
 
-| Nhom | So luong | Tieu chi | Phuong phap |
+| Nhóm | Số lượng | Tiêu chí | Phương pháp |
 |------|----------|----------|-------------|
-| SV/Cuu SV | 4-5 nguoi | Da nganh, da tinh trang viec lam, co va chua su dung AI thuong xuyen | Purposive sampling |
-| Nha tuyen dung/HR | 2-3 nguoi | HR managers tai DN da ung dung AI; da nganh/quy mo | Purposive + snowball sampling |
-| Chuyen gia/GV | 2-3 nguoi | Giang vien DH hoac chuyen gia CNTT/kinh te lao dong | Purposive sampling |
+| SV/Cựu SV | 4-5 người | Đa ngành, đa tình trạng việc làm, có và chưa sử dụng AI thường xuyên | Purposive sampling |
+| Nhà tuyển dụng/HR | 2-3 người | HR managers tại DN đã ứng dụng AI; đa ngành/quy mô | Purposive + snowball sampling |
+| Chuyên gia/GV | 2-3 người | Giảng viên ĐH hoặc chuyên gia CNTT/kinh tế lao động | Purposive sampling |
 
-Viec chon ba nhom doi tuong phong van giup tao ra su tam giac hoa du lieu (data triangulation), cho phep nhin nhan van de tu nhieu goc do khac nhau: goc nhin cua nguoi chiu tac dong truc tiep (SV), goc nhin cua "ben cau" lao dong (nha tuyen dung), va goc nhin chuyen mon tong hop (chuyen gia). Day la mot diem manh cua thiet ke nghien cuu.
+Việc chọn ba nhóm đối tượng phỏng vấn giúp tạo ra sự tam giác hóa dữ liệu (data triangulation), cho phép nhìn nhận vấn đề từ nhiều góc độ khác nhau: góc nhìn của người chịu tác động trực tiếp (SV), góc nhìn của "bên cầu" lao động (nhà tuyển dụng), và góc nhìn chuyên môn tổng hợp (chuyên gia). Đây là một điểm mạnh của thiết kế nghiên cứu.
 
-## 2.2. Thu thap du lieu
+## 2.2. Thu thập dữ liệu
 
-### 2.2.1. Du lieu so cap — Khao sat dinh luong
+### 2.2.1. Dữ liệu sơ cấp — Khảo sát định lượng
 
-**Cong cu:** Bang hoi tu dien (self-administered questionnaire) duoc thiet ke tren nen tang Google Forms hoac tuong duong. Bang hoi bao gom nhieu phan: (1) thong tin nhan khau hoc (13 cau hoi, D1-D13); (2) 32 items thang do Likert 5 diem do luong 6 bien chinh (tu 1 = "Hoan toan khong dong y" den 5 = "Hoan toan dong y"); (3) 6 items Likert bo sung do luong 2 bien mo ta (ANX — Lo au Nghe nghiep, LSE — Tu tin Hoc hoi); (4) Ma tran tu danh gia ky nang AI (SK1-SK8, moi ky nang danh gia 2 chieu: thanh thao va quan trong); (5) 4 cau hoi tinh huong (SC1-SC4); (6) 2 cau kiem tra su tap trung (attention check, AC1-AC2); va (7) 2 cau hoi mo. Tong cong khoang 75 items.
+**Công cụ:** Bảng hỏi tự điền (self-administered questionnaire) được thiết kế trên nền tảng Google Forms hoặc tương đương. Bảng hỏi bao gồm nhiều phần: (1) thông tin nhân khẩu học (13 câu hỏi, D1-D13); (2) 32 items thang đo Likert 5 điểm đo lường 6 biến chính (từ 1 = "Hoàn toàn không đồng ý" đến 5 = "Hoàn toàn đồng ý"); (3) 6 items Likert bổ sung đo lường 2 biến mô tả (ANX — Lo âu Nghề nghiệp, LSE — Tự tin Học hỏi); (4) Ma trận tự đánh giá kỹ năng AI (SK1-SK8, mỗi kỹ năng đánh giá 2 chiều: thành thạo và quan trọng); (5) 4 câu hỏi tình huống (SC1-SC4); (6) 2 câu kiểm tra sự tập trung (attention check, AC1-AC2); và (7) 2 câu hỏi mở. Tổng cộng khoảng 75 items.
 
-**Pilot test:** Truoc khi phat chinh thuc, bang hoi duoc kiem tra thu voi 20-30 sinh vien nham: (1) kiem tra su ro rang va de hieu cua cau hoi; (2) do thoi gian hoan thanh (muc tieu 15-20 phut); (3) chay Cronbach's Alpha so bo cho tung thang do; (4) dieu chinh cau chu hoac loai items khong phu hop. Viec pilot test la buoc bat buoc de dam bao chat luong cong cu nghien cuu.
+**Pilot test:** Trước khi phát chính thức, bảng hỏi được kiểm tra thử với 20-30 sinh viên nhằm: (1) kiểm tra sự rõ ràng và dễ hiểu của câu hỏi; (2) đo thời gian hoàn thành (mục tiêu 15-20 phút); (3) chạy Cronbach's Alpha sơ bộ cho từng thang đo; (4) điều chỉnh câu chữ hoặc loại items không phù hợp. Việc pilot test là bước bắt buộc để đảm bảo chất lượng công cụ nghiên cứu.
 
-**Quy trinh phat:** Bang hoi duoc phat qua toi thieu 5 kenh: (1) nhom lop tren Zalo/Facebook; (2) fanpage sinh vien cua cac truong; (3) email khoa gui cho sinh vien; (4) phat truc tiep giay tai lop (tang muc do nghiem tuc); (5) lien he phong cong tac sinh vien. Du lieu duoc thu thap trong 3-4 tuan, chia lam 3 dot de kiem soat tien do.
+**Quy trình phát:** Bảng hỏi được phát qua tối thiểu 5 kênh: (1) nhóm lớp trên Zalo/Facebook; (2) fanpage sinh viên của các trường; (3) email khoa gửi cho sinh viên; (4) phát trực tiếp giấy tại lớp (tăng mức độ nghiêm túc); (5) liên hệ phòng công tác sinh viên. Dữ liệu được thu thập trong 3-4 tuần, chia làm 3 đợt để kiểm soát tiến độ.
 
-**Kiem soat chat luong:** De dam bao chat luong du lieu, mot so bien phap duoc ap dung: (1) thiet ke 2 cau hoi kiem tra su tap trung (attention check): AC1 yeu cau chon dap an cu the, AC2 kiem tra viec doc ky cau hoi — phieu khong dat se bi loai; (2) su dung 2 items ma hoa nguoc (reverse-coded items): DIS6_R ("Toi khong nghi rang AI co the thay the duoc bat ky phan nao trong cong viec ma toi huong toi") va AUG6_R ("Toi khong thay AI mang lai loi ich gi dang ke cho cong viec cua sinh vien moi ra truong") de phat hien nguoi tra loi theo khuon mau (straight-lining) — khi nhap SPSS, diem cac items nay duoc dao nguoc (6 - diem tra loi); (3) loai phieu tra loi trong thoi gian qua ngan (duoi 3 phut); (4) thu them 20-30% du phong (muc tieu 240-260 phieu) de bu dap cho phieu khong hop le.
+**Kiểm soát chất lượng:** Để đảm bảo chất lượng dữ liệu, một số biện pháp được áp dụng: (1) thiết kế 2 câu hỏi kiểm tra sự tập trung (attention check): AC1 yêu cầu chọn đáp án cụ thể, AC2 kiểm tra việc đọc kỹ câu hỏi — phiếu không đạt sẽ bị loại; (2) sử dụng 2 items mã hóa ngược (reverse-coded items): DIS6_R ("Tôi không nghĩ rằng AI có thể thay thế được bất kỳ phần nào trong công việc mà tôi hướng tới") và AUG6_R ("Tôi không thấy AI mang lại lợi ích gì đáng kể cho công việc của sinh viên mới ra trường") để phát hiện người trả lời theo khuôn mẫu (straight-lining) — khi nhập SPSS, điểm các items này được đảo ngược (6 - điểm trả lời); (3) loại phiếu trả lời trong thời gian quá ngắn (dưới 3 phút); (4) thu thêm 20-30% dự phòng (mục tiêu 240-260 phiếu) để bù đắp cho phiếu không hợp lệ.
 
-### 2.2.2. Du lieu so cap — Phong van sau ban cau truc
+### 2.2.2. Dữ liệu sơ cấp — Phỏng vấn sâu bán cấu trúc
 
-**Cong cu:** Bo cau hoi phong van ban cau truc (semi-structured interview guide) duoc thiet ke rieng cho ba nhom doi tuong, voi 5-7 cau hoi cho moi nhom. Cac cau hoi duoc xay dung theo logic tu mo den chi tiet, bat dau bang nhung cau hoi chung ve trai nghiem voi AI, sau do di sau vao cac chu de cu the (displacement, augmentation, skill gap, career readiness, giai phap).
+**Công cụ:** Bộ câu hỏi phỏng vấn bán cấu trúc (semi-structured interview guide) được thiết kế riêng cho ba nhóm đối tượng, với 5-7 câu hỏi cho mỗi nhóm. Các câu hỏi được xây dựng theo logic từ mở đến chi tiết, bắt đầu bằng những câu hỏi chung về trải nghiệm với AI, sau đó đi sâu vào các chủ đề cụ thể (displacement, augmentation, skill gap, career readiness, giải pháp).
 
-**Quy trinh phong van:**
+**Quy trình phỏng vấn:**
 
-- *Buoc 1:* Lien he va xin phep phong van qua email hoac dien thoai.
-- *Buoc 2:* Gui truoc thong tin nghien cuu va phieu dong thuan tham gia (informed consent).
-- *Buoc 3:* Tien hanh phong van (truc tiep hoac truc tuyen qua Zoom/Google Meet). Thoi luong moi phong van: 30-45 phut.
-- *Buoc 4:* Ghi am (co su dong y cua nguoi tham gia) ket hop ghi chu.
-- *Buoc 5:* Chep ban (transcription) trong vong 24-48 gio sau phong van.
-- *Buoc 6:* Gui ban chep cho nguoi tham gia xac nhan (member checking) de dam bao tinh chinh xac.
+- *Bước 1:* Liên hệ và xin phép phỏng vấn qua email hoặc điện thoại.
+- *Bước 2:* Gửi trước thông tin nghiên cứu và phiếu đồng thuận tham gia (informed consent).
+- *Bước 3:* Tiến hành phỏng vấn (trực tiếp hoặc trực tuyến qua Zoom/Google Meet). Thời lượng mỗi phỏng vấn: 30-45 phút.
+- *Bước 4:* Ghi âm (có sự đồng ý của người tham gia) kết hợp ghi chú.
+- *Bước 5:* Chép bản (transcription) trong vòng 24-48 giờ sau phỏng vấn.
+- *Bước 6:* Gửi bản chép cho người tham gia xác nhận (member checking) để đảm bảo tính chính xác.
 
-**Phong van duoc thuc hien sau khi co ket qua dinh luong so bo** (theo thiet ke sequential explanatory), cho phep cac cau hoi phong van duoc dieu chinh de lam sau nhung phat hien tu khao sat. Vi du, neu ket qua khao sat cho thay diem trung binh khoang cach ky nang rat cao, phong van se tap trung hon vao viec tim hieu cu the khoang cach nao va tai sao.
+**Phỏng vấn được thực hiện sau khi có kết quả định lượng sơ bộ** (theo thiết kế sequential explanatory), cho phép các câu hỏi phỏng vấn được điều chỉnh để làm sâu những phát hiện từ khảo sát. Ví dụ, nếu kết quả khảo sát cho thấy điểm trung bình khoảng cách kỹ năng rất cao, phỏng vấn sẽ tập trung hơn vào việc tìm hiểu cụ thể khoảng cách nào và tại sao.
 
-### 2.2.3. Du lieu thu cap
+### 2.2.3. Dữ liệu thứ cấp
 
-Ngoai du lieu so cap, nghien cuu su dung cac nguon du lieu thu cap de phan tich thuc trang va lam phong phu cho phan thao luan:
+Ngoài dữ liệu sơ cấp, nghiên cứu sử dụng các nguồn dữ liệu thứ cấp để phân tích thực trạng và làm phong phú cho phần thảo luận:
 
-- Bao cao cua cac to chuc quoc te: ILO, WEF (World Economic Forum), IMF (International Monetary Fund), ADB (Asian Development Bank) ve thi truong lao dong va AI.
-- So lieu tu Tong cuc Thong ke Viet Nam ve luc luong lao dong, ty le that nghiep, trinh do hoc van.
-- Du lieu tu cac nen tang tuyen dung: VietnamWorks, TopCV ve xu huong tuyen dung, ky nang yeu cau.
-- Cac chinh sach lien quan: Chien luoc quoc gia ve phat trien tri tue nhan tao den nam 2030 cua Viet Nam.
-- 10 bai nghien cuu da duoc phan tich trong phan tong quan tai lieu (Chuong 1).
+- Báo cáo của các tổ chức quốc tế: ILO, WEF (World Economic Forum), IMF (International Monetary Fund), ADB (Asian Development Bank) về thị trường lao động và AI.
+- Số liệu từ Tổng cục Thống kê Việt Nam về lực lượng lao động, tỷ lệ thất nghiệp, trình độ học vấn.
+- Dữ liệu từ các nền tảng tuyển dụng: VietnamWorks, TopCV về xu hướng tuyển dụng, kỹ năng yêu cầu.
+- Các chính sách liên quan: Chiến lược quốc gia về phát triển trí tuệ nhân tạo đến năm 2030 của Việt Nam.
+- 10 bài nghiên cứu đã được phân tích trong phần tổng quan tài liệu (Chương 1).
 
-## 2.3. Phan tich du lieu
+## 2.3. Phân tích dữ liệu
 
-### 2.3.1. Phan tich du lieu dinh luong (SPSS)
+### 2.3.1. Phân tích dữ liệu định lượng (SPSS)
 
-Du lieu dinh luong duoc phan tich bang phan mem SPSS theo pipeline 7 buoc:
+Dữ liệu định lượng được phân tích bằng phần mềm SPSS theo pipeline 7 bước:
 
-**Buoc 1 — Lam sach du lieu (Data cleaning):** Loai cac phieu khong hop le (tra loi khong day du, thoi gian qua ngan, tra loi theo khuon mau); kiem tra va xu ly gia tri thieu (missing values); phat hien va xu ly gia tri ngoai lai (outliers) bang phuong phap Z-score hoac IQR.
+**Bước 1 — Làm sạch dữ liệu (Data cleaning):** Loại các phiếu không hợp lệ (trả lời không đầy đủ, thời gian quá ngắn, trả lời theo khuôn mẫu); kiểm tra và xử lý giá trị thiếu (missing values); phát hiện và xử lý giá trị ngoại lai (outliers) bằng phương pháp Z-score hoặc IQR.
 
-**Buoc 2 — Thong ke mo ta (Descriptive Statistics):** Tinh tan suat (frequency), trung binh (mean), do lech chuan (standard deviation) cho cac bien nhan khau hoc va cac bien nghien cuu. Ve bieu do histogram, bar chart de mo ta phan bo du lieu. Buoc nay tra loi phan mo ta cua RQ1 va RQ2 (muc do nhan thuc displacement, augmentation va khoang cach ky nang).
+**Bước 2 — Thống kê mô tả (Descriptive Statistics):** Tính tần suất (frequency), trung bình (mean), độ lệch chuẩn (standard deviation) cho các biến nhân khẩu học và các biến nghiên cứu. Vẽ biểu đồ histogram, bar chart để mô tả phân bố dữ liệu. Bước này trả lời phần mô tả của RQ1 và RQ2 (mức độ nhận thức displacement, augmentation và khoảng cách kỹ năng).
 
-**Buoc 3 — Kiem tra do tin cay (Reliability Analysis):** Tinh he so Cronbach's Alpha cho tung thang do. Nguong chap nhan: Alpha >= 0.6 (doi voi nghien cuu kham pha), ly tuong >= 0.7. Kiem tra he so tuong quan bien-tong hieu chinh (corrected item-total correlation) >= 0.3 cho tung item. Cac item khong dat nguong se duoc xem xet loai bo va chay lai de dam bao do tin cay cua thang do.
+**Bước 3 — Kiểm tra độ tin cậy (Reliability Analysis):** Tính hệ số Cronbach's Alpha cho từng thang đo. Ngưỡng chấp nhận: Alpha >= 0.6 (đối với nghiên cứu khám phá), lý tưởng >= 0.7. Kiểm tra hệ số tương quan biến-tổng hiệu chỉnh (corrected item-total correlation) >= 0.3 cho từng item. Các item không đạt ngưỡng sẽ được xem xét loại bỏ và chạy lại để đảm bảo độ tin cậy của thang đo.
 
-**Buoc 4 — Phan tich nhan to kham pha (Exploratory Factor Analysis — EFA):** Muc dich cua EFA la kiem tra cau truc cac bien nghien cuu co phu hop voi thiet ke ly thuyet hay khong. Cac chi so can dat:
+**Bước 4 — Phân tích nhân tố khám phá (Exploratory Factor Analysis — EFA):** Mục đích của EFA là kiểm tra cấu trúc các biến nghiên cứu có phù hợp với thiết kế lý thuyết hay không. Các chỉ số cần đạt:
 
-| Chi so | Nguong chap nhan | Y nghia |
+| Chỉ số | Ngưỡng chấp nhận | Ý nghĩa |
 |--------|------------------|---------|
-| KMO (Kaiser-Meyer-Olkin) | >= 0.5 (ly tuong >= 0.7) | Mau du lon cho EFA |
-| Bartlett's test of sphericity | p < 0.05 | Cac bien co tuong quan voi nhau |
-| Factor loading | >= 0.5 | Item tai len nhan to du manh |
-| Eigenvalue | > 1 | Nhan to co du giai thich |
-| Tong phuong sai trich (TVE) | >= 50% | Mo hinh giai thich du phuong sai |
+| KMO (Kaiser-Meyer-Olkin) | >= 0.5 (lý tưởng >= 0.7) | Mẫu đủ lớn cho EFA |
+| Bartlett's test of sphericity | p < 0.05 | Các biến có tương quan với nhau |
+| Factor loading | >= 0.5 | Item tải lên nhân tố đủ mạnh |
+| Eigenvalue | > 1 | Nhân tố có đủ giải thích |
+| Tổng phương sai trích (TVE) | >= 50% | Mô hình giải thích đủ phương sai |
 
-Phuong phap rut trich: Principal Axis Factoring. Phuong phap xoay: Promax (cho phep cac nhan to tuong quan voi nhau, phu hop voi ban chat cac bien nghien cuu trong de tai).
+Phương pháp rút trích: Principal Axis Factoring. Phương pháp xoay: Promax (cho phép các nhân tố tương quan với nhau, phù hợp với bản chất các biến nghiên cứu trong đề tài).
 
-**Buoc 5 — Hoi quy da bien (Multiple Linear Regression):** Kiem dinh gia thuyet H1 va H2 bang mo hinh hoi quy: DIS + AUG + SKG → CRD (co kiem soat cac bien nhan khau hoc). Cac gia dinh cua mo hinh hoi quy can duoc kiem tra:
+**Bước 5 — Hồi quy đa biến (Multiple Linear Regression):** Kiểm định giả thuyết H1 và H2 bằng mô hình hồi quy: DIS + AUG + SKG → CRD (có kiểm soát các biến nhân khẩu học). Các giả định của mô hình hồi quy cần được kiểm tra:
 
-- *Da cong tuyen (Multicollinearity):* VIF < 10 (ly tuong < 5). Neu VIF qua cao, can xem xet loai bien hoac ket hop bien.
-- *Tu tuong quan (Autocorrelation):* He so Durbin-Watson trong khoang 1.5-2.5.
-- *Phuong sai sai so thay doi (Heteroscedasticity):* Kiem tra bang bieu do scatter cua phan du (residuals) voi gia tri du doan (predicted values).
-- *Phan phoi chuan cua phan du:* Kiem tra bang bieu do histogram va P-P plot.
+- *Đa cộng tuyến (Multicollinearity):* VIF < 10 (lý tưởng < 5). Nếu VIF quá cao, cần xem xét loại biến hoặc kết hợp biến.
+- *Tự tương quan (Autocorrelation):* Hệ số Durbin-Watson trong khoảng 1.5-2.5.
+- *Phương sai sai số thay đổi (Heteroscedasticity):* Kiểm tra bằng biểu đồ scatter của phần dư (residuals) với giá trị dự đoán (predicted values).
+- *Phân phối chuẩn của phần dư:* Kiểm tra bằng biểu đồ histogram và P-P plot.
 
-Ket qua bao gom: he so hoi quy chuan hoa (Beta), he so xac dinh (R-squared va Adjusted R-squared), kiem dinh F (ANOVA), va gia tri p-value cho tung he so.
+Kết quả bao gồm: hệ số hồi quy chuẩn hóa (Beta), hệ số xác định (R-squared và Adjusted R-squared), kiểm định F (ANOVA), và giá trị p-value cho từng hệ số.
 
-**Buoc 6 — Hoi quy dieu tiet (Moderated Regression Analysis):** Kiem dinh gia thuyet H3 ve vai tro dieu tiet cua bien MUL doi voi moi quan he AIC → CRD. Quy trinh 3 buoc:
+**Bước 6 — Hồi quy điều tiết (Moderated Regression Analysis):** Kiểm định giả thuyết H3 về vai trò điều tiết của biến MUL đối với mối quan hệ AIC → CRD. Quy trình 3 bước:
 
-- *Buoc 1:* AIC → CRD (tac dong chinh). Tinh R² cua mo hinh co ban.
-- *Buoc 2:* AIC + MUL → CRD. Kiem tra su thay doi R² khi them MUL.
-- *Buoc 3:* AIC + MUL + (AIC x MUL) → CRD. Kiem tra su thay doi R² khi them bien tuong tac. Neu Delta R² o Buoc 3 co y nghia thong ke (p < 0.05), ket luan hieu ung dieu tiet ton tai.
+- *Bước 1:* AIC → CRD (tác động chính). Tính R² của mô hình cơ bản.
+- *Bước 2:* AIC + MUL → CRD. Kiểm tra sự thay đổi R² khi thêm MUL.
+- *Bước 3:* AIC + MUL + (AIC x MUL) → CRD. Kiểm tra sự thay đổi R² khi thêm biến tương tác. Nếu Delta R² ở Bước 3 có ý nghĩa thống kê (p < 0.05), kết luận hiệu ứng điều tiết tồn tại.
 
-**Buoc 7 — Kiem dinh bo sung va phan tich mo rong:**
+**Bước 7 — Kiểm định bổ sung và phân tích mở rộng:**
 
-- *t-test doc lap (Independent samples t-test):* So sanh diem trung binh career readiness giua nam va nu.
-- *ANOVA mot yeu to (One-way ANOVA):* So sanh diem trung binh career readiness theo nganh hoc. Neu F-test co y nghia (p < 0.05), thuc hien kiem dinh hau nghiem (post-hoc) Tukey hoac Bonferroni de xac dinh nhom nao khac biet.
-- So sanh theo tinh trang lam viec (da di lam vs. chua di lam) va theo muc do su dung AI.
-- *Phan tich Skills Gap (SK_gap):* Voi moi ky nang AI (SK1-SK8), tinh SK_gap_i = SK_i_B (quan trong) - SK_i_A (thanh thao). Tinh SK_gap_mean = trung binh cua 8 skill gap. Xep hang SK_gap tu cao den thap de xac dinh ky nang nao can duoc uu tien dao tao. So sanh SK_gap_mean theo nganh hoc (ANOVA) de xac dinh nhom sinh vien nao co khoang cach ky nang lon nhat. Ket qua nay bo sung cho thang do SKG (do khoang cach ky nang theo nhan thuc chung) bang du lieu chi tiet ve tung ky nang cu the, giup tra loi RQ2 mot cach cu the hon.
-- *Thong ke mo ta ANX va LSE:* Tinh trung binh, do lech chuan, phan bo diem cua ANX_mean va LSE_mean. Phan tich tuong quan Pearson giua ANX, LSE voi cac bien chinh (DIS, AUG, SKG, AIC, CRD, MUL). Luu y: ANX va LSE la bien mo ta bo sung, chi phan tich o muc thong ke mo ta va tuong quan, khong dua vao mo hinh hoi quy chinh.
-- *Phan tich cau hoi tinh huong (SC1-SC4):* Thong ke tan suat (frequency analysis) cho SC1 va SC2 de mo ta cac kieu ung pho (coping strategy) va hanh vi y dinh cua sinh vien. Phan tich SC3 (san sang dau tu thoi gian) va SC4 (trai nghiem gan gui) nhu bien kiem soat hoac bien nhom.
+- *t-test độc lập (Independent samples t-test):* So sánh điểm trung bình career readiness giữa nam và nữ.
+- *ANOVA một yếu tố (One-way ANOVA):* So sánh điểm trung bình career readiness theo ngành học. Nếu F-test có ý nghĩa (p < 0.05), thực hiện kiểm định hậu nghiệm (post-hoc) Tukey hoặc Bonferroni để xác định nhóm nào khác biệt.
+- So sánh theo tình trạng làm việc (đã đi làm vs. chưa đi làm) và theo mức độ sử dụng AI.
+- *Phân tích Skills Gap (SK_gap):* Với mỗi kỹ năng AI (SK1-SK8), tính SK_gap_i = SK_i_B (quan trọng) - SK_i_A (thành thạo). Tính SK_gap_mean = trung bình của 8 skill gap. Xếp hạng SK_gap từ cao đến thấp để xác định kỹ năng nào cần được ưu tiên đào tạo. So sánh SK_gap_mean theo ngành học (ANOVA) để xác định nhóm sinh viên nào có khoảng cách kỹ năng lớn nhất. Kết quả này bổ sung cho thang đo SKG (đo khoảng cách kỹ năng theo nhận thức chung) bằng dữ liệu chi tiết về từng kỹ năng cụ thể, giúp trả lời RQ2 một cách cụ thể hơn.
+- *Thống kê mô tả ANX và LSE:* Tính trung bình, độ lệch chuẩn, phân bố điểm của ANX_mean và LSE_mean. Phân tích tương quan Pearson giữa ANX, LSE với các biến chính (DIS, AUG, SKG, AIC, CRD, MUL). Lưu ý: ANX và LSE là biến mô tả bổ sung, chỉ phân tích ở mức thống kê mô tả và tương quan, không đưa vào mô hình hồi quy chính.
+- *Phân tích câu hỏi tình huống (SC1-SC4):* Thống kê tần suất (frequency analysis) cho SC1 và SC2 để mô tả các kiểu ứng phó (coping strategy) và hành vi ý định của sinh viên. Phân tích SC3 (sẵn sàng đầu tư thời gian) và SC4 (trải nghiệm gần gũi) như biến kiểm soát hoặc biến nhóm.
 
-### 2.3.2. Phan tich du lieu dinh tinh (Thematic Analysis)
+### 2.3.2. Phân tích dữ liệu định tính (Thematic Analysis)
 
-Du lieu dinh tinh tu phong van duoc phan tich bang phuong phap ma hoa chu de (thematic analysis) theo 6 buoc cua Braun va Clarke (2006) [⚠]:
+Dữ liệu định tính từ phỏng vấn được phân tích bằng phương pháp mã hóa chủ đề (thematic analysis) theo 6 bước của Braun và Clarke (2006) [⚠]:
 
-**Buoc 1 — Lam quen du lieu (Familiarization):** Doc di doc lai toan bo ban chep phong van nhieu lan; ghi chu (notes) ban dau ve nhung y tuong, cam nhan noi bat.
+**Bước 1 — Làm quen dữ liệu (Familiarization):** Đọc đi đọc lại toàn bộ bản chép phỏng vấn nhiều lần; ghi chú (notes) ban đầu về những ý tưởng, cảm nhận nổi bật.
 
-**Buoc 2 — Tao ma ban dau (Initial coding):** Gan ma (codes) cho tung doan van ban co y nghia (meaningful segments). Ma hoa co the la mo ta noi dung (descriptive), dien giai (interpretive) hoac theo khung ly thuyet (theory-driven). Su dung phan mem NVivo hoac ma hoa thu cong bang bang tinh.
+**Bước 2 — Tạo mã ban đầu (Initial coding):** Gán mã (codes) cho từng đoạn văn bản có ý nghĩa (meaningful segments). Mã hóa có thể là mô tả nội dung (descriptive), diễn giải (interpretive) hoặc theo khung lý thuyết (theory-driven). Sử dụng phần mềm NVivo hoặc mã hóa thủ công bằng bảng tính.
 
-**Buoc 3 — Tim kiem chu de (Searching for themes):** Nhom cac ma co lien quan thanh cac chu de lon hon (themes). Du kien cac chu de co the bao gom: (a) trai nghiem va lo ngai ve AI thay the cong viec; (b) cach su dung AI trong hoc tap va cong viec; (c) khoang cach giua dao tao va thuc te; (d) ky nang ma thi truong dang can; (e) chien luoc ung pho; (f) vai tro cua nha truong va doanh nghiep.
+**Bước 3 — Tìm kiếm chủ đề (Searching for themes):** Nhóm các mã có liên quan thành các chủ đề lớn hơn (themes). Dự kiến các chủ đề có thể bao gồm: (a) trải nghiệm và lo ngại về AI thay thế công việc; (b) cách sử dụng AI trong học tập và công việc; (c) khoảng cách giữa đào tạo và thực tế; (d) kỹ năng mà thị trường đang cần; (e) chiến lược ứng phó; (f) vai trò của nhà trường và doanh nghiệp.
 
-**Buoc 4 — Kiem tra chu de (Reviewing themes):** So sanh cac chu de voi du lieu goc (quay lai ban chep phong van) va voi ket qua dinh luong de dam bao tinh nhat quan va day du. Dieu chinh, gop hoac tach cac chu de neu can.
+**Bước 4 — Kiểm tra chủ đề (Reviewing themes):** So sánh các chủ đề với dữ liệu gốc (quay lại bản chép phỏng vấn) và với kết quả định lượng để đảm bảo tính nhất quán và đầy đủ. Điều chỉnh, gộp hoặc tách các chủ đề nếu cần.
 
-**Buoc 5 — Dinh nghia va dat ten chu de (Defining and naming themes):** Xac dinh ro rang noi dung va pham vi cua tung chu de; dat ten ngan gon, phan anh ban chat cua chu de.
+**Bước 5 — Định nghĩa và đặt tên chủ đề (Defining and naming themes):** Xác định rõ ràng nội dung và phạm vi của từng chủ đề; đặt tên ngắn gọn, phản ánh bản chất của chủ đề.
 
-**Buoc 6 — Viet bao cao (Producing the report):** Mo ta chi tiet tung chu de kem trich dan truc tiep (direct quotes) tu phong van. So sanh goc nhin giua 3 nhom doi tuong (SV, HR, chuyen gia) cho tung chu de.
+**Bước 6 — Viết báo cáo (Producing the report):** Mô tả chi tiết từng chủ đề kèm trích dẫn trực tiếp (direct quotes) từ phỏng vấn. So sánh góc nhìn giữa 3 nhóm đối tượng (SV, HR, chuyên gia) cho từng chủ đề.
 
-### 2.3.3. Tich hop du lieu (Data Integration)
+### 2.3.3. Tích hợp dữ liệu (Data Integration)
 
-Ket qua dinh luong va dinh tinh duoc tich hop theo phuong phap doi chieu (convergent design): (1) so sanh ket qua tu hai nguon du lieu — xac dinh diem tuong dong va khac biet; (2) su dung ket qua dinh tinh de giai thich cac moi quan he thong ke tu dinh luong; (3) tong hop de tra loi cac cau hoi nghien cuu mot cach toan dien, dac biet la RQ4 ve giai phap.
+Kết quả định lượng và định tính được tích hợp theo phương pháp đối chiếu (convergent design): (1) so sánh kết quả từ hai nguồn dữ liệu — xác định điểm tương đồng và khác biệt; (2) sử dụng kết quả định tính để giải thích các mối quan hệ thống kê từ định lượng; (3) tổng hợp để trả lời các câu hỏi nghiên cứu một cách toàn diện, đặc biệt là RQ4 về giải pháp.
 
-## 2.4. Thuc trang AI va thi truong lao dong
+## 2.4. Thực trạng AI và thị trường lao động
 
-### 2.4.1. Thuc trang toan cau
+### 2.4.1. Thực trạng toàn cầu
 
-Toc do phat trien cua tri tue nhan tao, dac biet la AI tao sinh, dang dien ra voi toc do chua tung co tien le. Ke tu khi ChatGPT cua OpenAI ra mat vao thang 11 nam 2022, AI tao sinh da nhanh chong duoc ung dung rong rai trong nhieu linh vuc tu viet noi dung, lap trinh, thiet ke, den phan tich du lieu va ho tro ra quyet dinh. Muc dau tu toan cau vao AI tang manh qua cac nam, voi hang tram ty USD duoc rot vao nghien cuu va phat trien AI.
+Tốc độ phát triển của trí tuệ nhân tạo, đặc biệt là AI tạo sinh, đang diễn ra với tốc độ chưa từng có tiền lệ. Kể từ khi ChatGPT của OpenAI ra mắt vào tháng 11 năm 2022, AI tạo sinh đã nhanh chóng được ứng dụng rộng rãi trong nhiều lĩnh vực từ viết nội dung, lập trình, thiết kế, đến phân tích dữ liệu và hỗ trợ ra quyết định. Mức đầu tư toàn cầu vào AI tăng mạnh qua các năm, với hàng trăm tỷ USD được rót vào nghiên cứu và phát triển AI.
 
-Ve tac dong den viec lam, cac nghien cuu quoc te cho thay mot buc tranh da chieu. Eloundou va cong su (2023) uoc tinh khoang 80% luc luong lao dong My co it nhat 10% nhiem vu bi anh huong boi LLMs. Khi ket hop LLM voi cac cong cu phan mem, ty le nhiem vu bi tac dong tang len 47-56%. Tuy nhien, "bi tac dong" khong dong nghia voi "bi thay the" — nhieu nhiem vu bi tac dong theo huong tang cuong nang suat (augmentation) chu khong phai tu dong hoa hoan toan.
+Về tác động đến việc làm, các nghiên cứu quốc tế cho thấy một bức tranh đa chiều. Eloundou và cộng sự (2023) ước tính khoảng 80% lực lượng lao động Mỹ có ít nhất 10% nhiệm vụ bị ảnh hưởng bởi LLMs. Khi kết hợp LLM với các công cụ phần mềm, tỷ lệ nhiệm vụ bị tác động tăng lên 47-56%. Tuy nhiên, "bị tác động" không đồng nghĩa với "bị thay thế" — nhiều nhiệm vụ bị tác động theo hướng tăng cường năng suất (augmentation) chứ không phải tự động hóa hoàn toàn.
 
-Brynjolfsson va cong su (2025) cung cap bang chung thuc nghiem dau tien ve tac dong thuc te (khong chi tiem nang) cua GenAI den viec lam, su dung du lieu bang luong hanh chinh tu hon 25 trieu nguoi lao dong. Ket qua cho thay: (1) lao dong tre 22-25 tuoi trong nghe co phoi nhiem AI cao giam 13% viec lam tuong doi; (2) lap trinh vien tre giam gan 20%; (3) lao dong tren 30 tuoi trong cung nganh van tang truong 6-12%; (4) tac dong tap trung vao nghe co tinh tu dong hoa, khong phai nghe mang tinh ho tro. Nhung phat hien nay xac nhan rang tac dong cua AI mang tinh bat doi xung manh me theo do tuoi va kinh nghiem.
+Brynjolfsson và cộng sự (2025) cung cấp bằng chứng thực nghiệm đầu tiên về tác động thực tế (không chỉ tiềm năng) của GenAI đến việc làm, sử dụng dữ liệu bảng lương hành chính từ hơn 25 triệu người lao động. Kết quả cho thấy: (1) lao động trẻ 22-25 tuổi trong nghề có phơi nhiễm AI cao giảm 13% việc làm tương đối; (2) lập trình viên trẻ giảm gần 20%; (3) lao động trên 30 tuổi trong cùng ngành vẫn tăng trưởng 6-12%; (4) tác động tập trung vào nghề có tính tự động hóa, không phải nghề mang tính hỗ trợ. Những phát hiện này xác nhận rằng tác động của AI mang tính bất đối xứng mạnh mẽ theo độ tuổi và kinh nghiệm.
 
-O goc nhin can bang hon, nghien cuu cua ILO (Gmyrek & cong su, 2023) ket luan rang phan lon cac nghe nghiep tren toan cau se trai nghiem tac dong mang tinh ho tro (augmentation) tu GenAI. Chi rieng nhom nghe thu ky va hanh chinh bi phoi nhiem cao o muc tu dong hoa. Dieu nay cho thay su can thiet phai phan tich tac dong cua AI theo ca hai chieu — thay the va ho tro — thay vi chi tap trung vao mat tieu cuc.
+Ở góc nhìn cân bằng hơn, nghiên cứu của ILO (Gmyrek & cộng sự, 2023) kết luận rằng phần lớn các nghề nghiệp trên toàn cầu sẽ trải nghiệm tác động mang tính hỗ trợ (augmentation) từ GenAI. Chỉ riêng nhóm nghề thư ký và hành chính bị phơi nhiễm cao ở mức tự động hóa. Điều này cho thấy sự cần thiết phải phân tích tác động của AI theo cả hai chiều — thay thế và hỗ trợ — thay vì chỉ tập trung vào mặt tiêu cực.
 
-Xu huong chung tren the gioi la su chuyen dich tu lo ngai "AI lay mat viec" sang cach tiep can "AI thay doi ban chat cong viec". Nguoi lao dong khong nhat thiet mat viec nhung can thay doi cach lam viec, phat trien ky nang moi, va hoc cach cong tac voi AI (human-AI collaboration).
+Xu hướng chung trên thế giới là sự chuyển dịch từ lo ngại "AI lấy mất việc" sang cách tiếp cận "AI thay đổi bản chất công việc". Người lao động không nhất thiết mất việc nhưng cần thay đổi cách làm việc, phát triển kỹ năng mới, và học cách cộng tác với AI (human-AI collaboration).
 
-### 2.4.2. Thuc trang khu vuc ASEAN va Viet Nam
+### 2.4.2. Thực trạng khu vực ASEAN và Việt Nam
 
-**Boi canh ASEAN:**
+**Bối cảnh ASEAN:**
 
-Khu vuc ASEAN dang dung truoc nhung thach thuc va co hoi lon tu AI. Bao cao cua Forbes va cong su (2025) uoc tinh khoang 164 trieu lao dong — hon 50% luc luong lao dong toan khoi — se bi gian doan (disrupted) boi AI tao sinh. Ky nang can thiet cho viec lam tai khu vuc du kien thay doi 72% trong giai doan 2016-2030, tang dang ke so voi muc 40% cua giai doan 2016-2025. Khoang 66% lanh dao doanh nghiep ASEAN tuyen bo se khong tuyen dung ung vien thieu ky nang AI. Mat khac, AI co the tang GDP khu vuc ASEAN tu 10 den 18% neu duoc ap dung bao trum (inclusive).
+Khu vực ASEAN đang đứng trước những thách thức và cơ hội lớn từ AI. Báo cáo của Forbes và cộng sự (2025) ước tính khoảng 164 triệu lao động — hơn 50% lực lượng lao động toàn khối — sẽ bị gián đoạn (disrupted) bởi AI tạo sinh. Kỹ năng cần thiết cho việc làm tại khu vực dự kiến thay đổi 72% trong giai đoạn 2016-2030, tăng đáng kể so với mức 40% của giai đoạn 2016-2025. Khoảng 66% lãnh đạo doanh nghiệp ASEAN tuyên bố sẽ không tuyển dụng ứng viên thiếu kỹ năng AI. Mặt khác, AI có thể tăng GDP khu vực ASEAN từ 10 đến 18% nếu được áp dụng bao trùm (inclusive).
 
-ASEAN la khu vuc co su da dang lon ve trinh do phat trien kinh te va cong nghe. Cac quoc gia nhu Singapore, Viet Nam va Thai Lan dang dan dau trong viec ung dung AI, trong khi cac quoc gia nhu Myanmar, Lao va Campuchia van o giai doan rat so khai. Su khac biet nay tao ra nhung thach thuc rieng cho tung quoc gia trong viec chuan bi luc luong lao dong cho ky nguyen AI.
+ASEAN là khu vực có sự đa dạng lớn về trình độ phát triển kinh tế và công nghệ. Các quốc gia như Singapore, Việt Nam và Thái Lan đang dẫn đầu trong việc ứng dụng AI, trong khi các quốc gia như Myanmar, Lào và Campuchia vẫn ở giai đoạn rất sơ khai. Sự khác biệt này tạo ra những thách thức riêng cho từng quốc gia trong việc chuẩn bị lực lượng lao động cho kỷ nguyên AI.
 
-**Boi canh Viet Nam:**
+**Bối cảnh Việt Nam:**
 
-Viet Nam la mot trong nhung quoc gia co toc do chuyen doi so nhanh nhat khu vuc ASEAN. Chinh phu da ban hanh Chien luoc quoc gia ve phat trien tri tue nhan tao den nam 2030 [⚠], the hien quyet tam day manh ung dung AI trong moi linh vuc. Tuy nhien, toc do phat trien cong nghe va toc do chuan bi luc luong lao dong dang co mot khoang cach dang ke.
+Việt Nam là một trong những quốc gia có tốc độ chuyển đổi số nhanh nhất khu vực ASEAN. Chính phủ đã ban hành Chiến lược quốc gia về phát triển trí tuệ nhân tạo đến năm 2030 [⚠], thể hiện quyết tâm đẩy mạnh ứng dụng AI trong mọi lĩnh vực. Tuy nhiên, tốc độ phát triển công nghệ và tốc độ chuẩn bị lực lượng lao động đang có một khoảng cách đáng kể.
 
-Pham Thi Hong Hanh va cong su (2025) cung cap nhieu so lieu quan trong ve thuc trang Viet Nam:
+Phạm Thị Hồng Hạnh và cộng sự (2025) cung cấp nhiều số liệu quan trọng về thực trạng Việt Nam:
 
-- Khoang 70% cong viec truyen thong tai Viet Nam se bi anh huong dang ke boi AI trong thap ky toi.
-- Google du bao AI co the mang lai 79,3 ty USD cho Viet Nam vao nam 2030, tuong duong khoang 12% GDP.
-- 76% lanh dao doanh nghiep Viet Nam khong tuyen dung ung vien thieu ky nang AI — cao hon muc trung binh toan cau (66%).
-- Hon 60% doanh nghiep gap kho khan trong viec tim kiem nhan su co ky nang so.
-- Thu nhap cua lao dong do thi trong linh vuc CNTT cao gap 3 lan lao dong nong thon, phan anh su phan hoa lon theo ky nang va khu vuc.
+- Khoảng 70% công việc truyền thống tại Việt Nam sẽ bị ảnh hưởng đáng kể bởi AI trong thập kỷ tới.
+- Google dự báo AI có thể mang lại 79,3 tỷ USD cho Việt Nam vào năm 2030, tương đương khoảng 12% GDP.
+- 76% lãnh đạo doanh nghiệp Việt Nam không tuyển dụng ứng viên thiếu kỹ năng AI — cao hơn mức trung bình toàn cầu (66%).
+- Hơn 60% doanh nghiệp gặp khó khăn trong việc tìm kiếm nhân sự có kỹ năng số.
+- Thu nhập của lao động đô thị trong lĩnh vực CNTT cao gấp 3 lần lao động nông thôn, phản ánh sự phân hóa lớn theo kỹ năng và khu vực.
 
-Carbonero va cong su (2023) qua phan tich du lieu tu khao sat STEP cua World Bank cho thay lao dong do thi Viet Nam tap trung nhieu hon o cac nghe nghiep bi anh huong boi AI so voi Lao. Tac dong nay mang tinh da dang (heterogeneous): nhieu nguoi lao dong co nguy co bi thay the cao, nhung cung co nhieu nguoi duoc huong loi tu su ho tro cua AI. Tuy nghien cuu nay su dung du lieu truoc thoi ky GenAI, no van cung cap hinh anh co ban ve cau truc lao dong Viet Nam doi mat voi AI.
+Carbonero và cộng sự (2023) qua phân tích dữ liệu từ khảo sát STEP của World Bank cho thấy lao động đô thị Việt Nam tập trung nhiều hơn ở các nghề nghiệp bị ảnh hưởng bởi AI so với Lào. Tác động này mang tính đa dạng (heterogeneous): nhiều người lao động có nguy cơ bị thay thế cao, nhưng cũng có nhiều người được hưởng lợi từ sự hỗ trợ của AI. Tuy nghiên cứu này sử dụng dữ liệu trước thời kỳ GenAI, nó vẫn cung cấp hình ảnh cơ bản về cấu trúc lao động Việt Nam đối mặt với AI.
 
-Mot so nganh kinh te chu luc cua Viet Nam dang chiu tac dong truc tiep tu AI:
+Một số ngành kinh tế chủ lực của Việt Nam đang chịu tác động trực tiếp từ AI:
 
-- **Cong nghe thong tin:** Nganh co muc do phoi nhiem AI cao nhat. Cac cong cu nhu GitHub Copilot, ChatGPT dang thay doi cach lap trinh vien lam viec. Nhu cau tuyen dung chuyen tu "biet code" sang "biet su dung AI de code hieu qua".
-- **Tai chinh — ngan hang:** AI duoc ung dung rong rai trong phan tich rui ro, giao dich tu dong, cham soc khach hang (chatbot). Nhieu vi tri phan tich so lieu dau vao dang bi thu hep.
-- **San xuat:** Tu dong hoa bang robot va AI trong quy trinh san xuat, kiem soat chat luong. Lao dong ky nang thap trong nha may chiu tac dong manh.
-- **Dich vu va ban le:** Chatbot, he thong goi y, quan ly ton kho tu dong dang thay the mot phan lao dong trong linh vuc nay.
+- **Công nghệ thông tin:** Ngành có mức độ phơi nhiễm AI cao nhất. Các công cụ như GitHub Copilot, ChatGPT đang thay đổi cách lập trình viên làm việc. Nhu cầu tuyển dụng chuyển từ "biết code" sang "biết sử dụng AI để code hiệu quả".
+- **Tài chính — ngân hàng:** AI được ứng dụng rộng rãi trong phân tích rủi ro, giao dịch tự động, chăm sóc khách hàng (chatbot). Nhiều vị trí phân tích số liệu đầu vào đang bị thu hẹp.
+- **Sản xuất:** Tự động hóa bằng robot và AI trong quy trình sản xuất, kiểm soát chất lượng. Lao động kỹ năng thấp trong nhà máy chịu tác động mạnh.
+- **Dịch vụ và bán lẻ:** Chatbot, hệ thống gợi ý, quản lý tồn kho tự động đang thay thế một phần lao động trong lĩnh vực này.
 
-### 2.4.3. Thuc trang sinh vien moi ra truong tai Viet Nam
+### 2.4.3. Thực trạng sinh viên mới ra trường tại Việt Nam
 
-Sinh vien moi ra truong tai Viet Nam dang doi mat voi mot thi truong lao dong thay doi nhanh chong. Theo so lieu tu Tong cuc Thong ke Viet Nam [⚠], ty le that nghiep trong nhom lao dong co trinh do dai hoc tro len van o muc dang chu y, phan anh su mat can doi giua cung va cau tren thi truong lao dong. Tinh trang "thua thay thieu tho" — nhieu cu nhan nhung thieu lao dong co ky nang thuc te — van la van de dai dang.
+Sinh viên mới ra trường tại Việt Nam đang đối mặt với một thị trường lao động thay đổi nhanh chóng. Theo số liệu từ Tổng cục Thống kê Việt Nam [⚠], tỷ lệ thất nghiệp trong nhóm lao động có trình độ đại học trở lên vẫn ở mức đáng chú ý, phản ánh sự mất cân đối giữa cung và cầu trên thị trường lao động. Tình trạng "thừa thầy thiếu thợ" — nhiều cử nhân nhưng thiếu lao động có kỹ năng thực tế — vẫn là vấn đề dai dẳng.
 
-Trong boi canh AI, sinh vien moi ra truong doi mat voi nhung thach thuc cu the:
+Trong bối cảnh AI, sinh viên mới ra trường đối mặt với những thách thức cụ thể:
 
-**Khoang cach ky nang:** Chuong trinh dao tao tai nhieu truong dai hoc Viet Nam chua cap nhat kip voi su phat trien cua AI. Trong khi thi truong lao dong yeu cau ky nang su dung cong cu AI, ky nang phan tich du lieu, va ky nang cong tac voi AI, nhieu sinh vien tot nghiep chi duoc trang bi ky nang truyen thong. Pham Thi Hong Hanh va cong su (2025) ghi nhan 76% doanh nghiep khong tuyen ung vien thieu ky nang AI, tao ra ap luc lon cho sinh vien.
+**Khoảng cách kỹ năng:** Chương trình đào tạo tại nhiều trường đại học Việt Nam chưa cập nhật kịp với sự phát triển của AI. Trong khi thị trường lao động yêu cầu kỹ năng sử dụng công cụ AI, kỹ năng phân tích dữ liệu, và kỹ năng cộng tác với AI, nhiều sinh viên tốt nghiệp chỉ được trang bị kỹ năng truyền thống. Phạm Thị Hồng Hạnh và cộng sự (2025) ghi nhận 76% doanh nghiệp không tuyển ứng viên thiếu kỹ năng AI, tạo ra áp lực lớn cho sinh viên.
 
-**Thay doi yeu cau tuyen dung:** Cac nha tuyen dung ngay cang doi hoi sinh vien khong chi co kien thuc chuyen mon ma con phai co kha nang su dung AI nhu mot cong cu ho tro cong viec. Du lieu tu cac nen tang tuyen dung nhu VietnamWorks va TopCV [⚠] cho thay xu huong tang manh cac tin tuyen dung yeu cau ky nang AI/so (digital skills) trong 2-3 nam gan day.
+**Thay đổi yêu cầu tuyển dụng:** Các nhà tuyển dụng ngày càng đòi hỏi sinh viên không chỉ có kiến thức chuyên môn mà còn phải có khả năng sử dụng AI như một công cụ hỗ trợ công việc. Dữ liệu từ các nền tảng tuyển dụng như VietnamWorks và TopCV [⚠] cho thấy xu hướng tăng mạnh các tin tuyển dụng yêu cầu kỹ năng AI/số (digital skills) trong 2-3 năm gần đây.
 
-**Tu hoc la chinh:** Tuong tu nhu phat hien cua Portocarrero Ramos va cong su (2025) tai Peru, nhieu sinh vien Viet Nam phat trien ky nang AI chu yeu thong qua tu hoc (khoa hoc online, thu nghiem cong cu AI, doc tai lieu) chu khong phai tu chuong trinh dao tao chinh khoa cua dai hoc. Dieu nay tao ra su bat binh dang ve co hoi giua nhung sinh vien co dieu kien tiep can thong tin va nhung sinh vien khong co.
+**Tự học là chính:** Tương tự như phát hiện của Portocarrero Ramos và cộng sự (2025) tại Peru, nhiều sinh viên Việt Nam phát triển kỹ năng AI chủ yếu thông qua tự học (khóa học online, thử nghiệm công cụ AI, đọc tài liệu) chứ không phải từ chương trình đào tạo chính khóa của đại học. Điều này tạo ra sự bất bình đẳng về cơ hội giữa những sinh viên có điều kiện tiếp cận thông tin và những sinh viên không có.
 
-**Lo ngai va co hoi:** Sinh vien vua lo ngai AI se thay the cong viec cua ho, vua nhan thuc duoc rang AI tao ra co hoi moi. Su mau thuan nay phan anh ban chat da chieu cua tac dong AI — cung la chu de trung tam cua de tai nghien cuu nay.
+**Lo ngại và cơ hội:** Sinh viên vừa lo ngại AI sẽ thay thế công việc của họ, vừa nhận thức được rằng AI tạo ra cơ hội mới. Sự mâu thuẫn này phản ánh bản chất đa chiều của tác động AI — cũng là chủ đề trung tâm của đề tài nghiên cứu này.
 
-### 2.4.4. Nhan dien van de
+### 2.4.4. Nhận diện vấn đề
 
-Tong hop tu phan tich thuc trang, co the nhan dien cac van de chinh can duoc giai quyet:
+Tổng hợp từ phân tích thực trạng, có thể nhận diện các vấn đề chính cần được giải quyết:
 
-1. Tac dong cua AI den thi truong lao dong la da chieu (displacement + augmentation) nhung nhan thuc cua sinh vien ve dieu nay con han che va thieu he thong.
-2. Khoang cach ky nang giua dao tao dai hoc va yeu cau thi truong dang ngay cang lon, dac biet trong cac ky nang lien quan den AI.
-3. Sinh vien moi ra truong — nhom lao dong tre o giai doan early career — la nhom chiu tac dong nang ne nhat nhung chua duoc nghien cuu day du tai Viet Nam.
-4. Cac giai phap phat trien ky nang hien tai con phan manh, thieu co so thuc nghiem va thieu su phoi hop giua nha truong, doanh nghiep va sinh vien.
+1. Tác động của AI đến thị trường lao động là đa chiều (displacement + augmentation) nhưng nhận thức của sinh viên về điều này còn hạn chế và thiếu hệ thống.
+2. Khoảng cách kỹ năng giữa đào tạo đại học và yêu cầu thị trường đang ngày càng lớn, đặc biệt trong các kỹ năng liên quan đến AI.
+3. Sinh viên mới ra trường — nhóm lao động trẻ ở giai đoạn early career — là nhóm chịu tác động nặng nề nhất nhưng chưa được nghiên cứu đầy đủ tại Việt Nam.
+4. Các giải pháp phát triển kỹ năng hiện tại còn phân mảnh, thiếu cơ sở thực nghiệm và thiếu sự phối hợp giữa nhà trường, doanh nghiệp và sinh viên.
 
-Nhung van de nay la co so de thiet ke cong cu nghien cuu (thang do va cau hoi phong van) va dinh huong cho viec thu thap va phan tich du lieu.
+Những vấn đề này là cơ sở để thiết kế công cụ nghiên cứu (thang đo và câu hỏi phỏng vấn) và định hướng cho việc thu thập và phân tích dữ liệu.
 
-## 2.5. Thang do va bien nghien cuu
+## 2.5. Thang đo và biến nghiên cứu
 
-### 2.5.1. Tong quan cac bien nghien cuu
+### 2.5.1. Tổng quan các biến nghiên cứu
 
-Nghien cuu su dung 6 bien chinh va 2 bien mo ta bo sung, duoc do luong boi tong cong 38 items thang do Likert 5 diem (1 = "Hoan toan khong dong y" den 5 = "Hoan toan dong y"). Ngoai ra, cong cu con bao gom ma tran ky nang AI (SK1-SK8), cau hoi tinh huong (SC1-SC4), va cau hoi kiem tra (AC1-AC2).
+Nghiên cứu sử dụng 6 biến chính và 2 biến mô tả bổ sung, được đo lường bởi tổng cộng 38 items thang đo Likert 5 điểm (1 = "Hoàn toàn không đồng ý" đến 5 = "Hoàn toàn đồng ý"). Ngoài ra, công cụ còn bao gồm ma trận kỹ năng AI (SK1-SK8), câu hỏi tình huống (SC1-SC4), và câu hỏi kiểm tra (AC1-AC2).
 
-**A. Cac bien chinh trong mo hinh (6 bien, 32 items Likert):**
+**A. Các biến chính trong mô hình (6 biến, 32 items Likert):**
 
-| Bien | Ky hieu | Loai | So items | Nguon tham khao chinh |
+| Biến | Ký hiệu | Loại | Số items | Nguồn tham khảo chính |
 |------|---------|------|----------|-----------------------|
-| Nhan thuc AI Displacement | DIS | Doc lap | 5 + 1R | Brynjolfsson va cong su (2025); Eloundou va cong su (2023) |
-| Nhan thuc AI Augmentation | AUG | Doc lap | 5 + 1R | ILO/Gmyrek va cong su (2023); Brynjolfsson va cong su (2025) |
-| Khoang cach Ky nang | SKG | Doc lap | 5 | Portocarrero Ramos va cong su (2025); Forbes va cong su (2025) |
-| Nang luc AI Ca nhan | AIC | Doc lap | 5 | Portocarrero Ramos va cong su (2025) |
-| San sang Nghe nghiep | CRD | Phu thuoc | 5 | Bankins va cong su (2024); Portocarrero Ramos va cong su (2025) |
-| Nhan thuc Da chieu | MUL | Dieu tiet | 5 | Task-based framework; ILO (2023) |
-| **TONG BIEN CHINH** | | | **32 items** (gom 2 reverse-coded) | |
+| Nhận thức AI Displacement | DIS | Độc lập | 5 + 1R | Brynjolfsson và cộng sự (2025); Eloundou và cộng sự (2023) |
+| Nhận thức AI Augmentation | AUG | Độc lập | 5 + 1R | ILO/Gmyrek và cộng sự (2023); Brynjolfsson và cộng sự (2025) |
+| Khoảng cách Kỹ năng | SKG | Độc lập | 5 | Portocarrero Ramos và cộng sự (2025); Forbes và cộng sự (2025) |
+| Năng lực AI Cá nhân | AIC | Độc lập | 5 | Portocarrero Ramos và cộng sự (2025) |
+| Sẵn sàng Nghề nghiệp | CRD | Phụ thuộc | 5 | Bankins và cộng sự (2024); Portocarrero Ramos và cộng sự (2025) |
+| Nhận thức Đa chiều | MUL | Điều tiết | 5 | Task-based framework; ILO (2023) |
+| **TỔNG BIẾN CHÍNH** | | | **32 items** (gồm 2 reverse-coded) | |
 
-*Ghi chu:* DIS va AUG moi thang do co 5 items chinh cong 1 item ma hoa nguoc (DIS6_R va AUG6_R). AIC tang tu 4 len 5 items (bo sung AIC5 — ket hop nhieu cong cu AI). MUL tang tu 4 len 5 items (bo sung MUL5 — hieu ca mat tich cuc lan tieu cuc).
+*Ghi chú:* DIS và AUG mỗi thang đo có 5 items chính cộng 1 item mã hóa ngược (DIS6_R và AUG6_R). AIC tăng từ 4 lên 5 items (bổ sung AIC5 — kết hợp nhiều công cụ AI). MUL tăng từ 4 lên 5 items (bổ sung MUL5 — hiểu cả mặt tích cực lẫn tiêu cực).
 
-**B. Cac bien mo ta bo sung (2 bien, 6 items Likert):**
+**B. Các biến mô tả bổ sung (2 biến, 6 items Likert):**
 
-| Bien | Ky hieu | Loai | So items | Nguon tham khao chinh |
+| Biến | Ký hiệu | Loại | Số items | Nguồn tham khảo chính |
 |------|---------|------|----------|-----------------------|
-| Lo au Nghe nghiep (AI Career Anxiety) | ANX | Mo ta bo sung | 3 | Career anxiety literature; bo sung chieu cam xuc |
-| Tu tin Hoc hoi (Learning Self-Efficacy) | LSE | Mo ta bo sung | 3 | Bandura (1977/1997) — Self-efficacy theory |
-| **TONG BIEN BO SUNG** | | | **6 items** | |
+| Lo âu Nghề nghiệp (AI Career Anxiety) | ANX | Mô tả bổ sung | 3 | Career anxiety literature; bổ sung chiều cảm xúc |
+| Tự tin Học hỏi (Learning Self-Efficacy) | LSE | Mô tả bổ sung | 3 | Bandura (1977/1997) — Self-efficacy theory |
+| **TỔNG BIẾN BỔ SUNG** | | | **6 items** | |
 
-Bien ANX do luong muc do lo au, bat an cua sinh vien ve tuong lai nghe nghiep do tac dong cua AI. Bien LSE do luong muc do tu tin cua sinh vien ve kha nang hoc va lam chu cac ky nang AI moi (khac voi AIC — do ky nang hien tai, LSE do niem tin ve kha nang hoc hoi). Hai bien nay duoc phan tich o muc thong ke mo ta va tuong quan, khong dua vao mo hinh hoi quy chinh (H1, H2, H3). Ket qua ANX va LSE giup lam phong phu buc tranh "tac dong da chieu" bao gom ca chieu cam xuc va chieu nang luc thich ung, bo sung cho cac ket qua dinh luong chinh.
+Biến ANX đo lường mức độ lo âu, bất an của sinh viên về tương lai nghề nghiệp do tác động của AI. Biến LSE đo lường mức độ tự tin của sinh viên về khả năng học và làm chủ các kỹ năng AI mới (khác với AIC — đo kỹ năng hiện tại, LSE đo niềm tin về khả năng học hỏi). Hai biến này được phân tích ở mức thống kê mô tả và tương quan, không đưa vào mô hình hồi quy chính (H1, H2, H3). Kết quả ANX và LSE giúp làm phong phú bức tranh "tác động đa chiều" bao gồm cả chiều cảm xúc và chiều năng lực thích ứng, bổ sung cho các kết quả định lượng chính.
 
-**TONG CONG:** 38 items Likert (32 chinh + 6 bo sung).
+**TỔNG CỘNG:** 38 items Likert (32 chính + 6 bổ sung).
 
-Tat ca cac thang do deu duoc tu phat trien dua tren cac nghien cuu tham khao, dieu chinh cho phu hop voi boi canh sinh vien Viet Nam. Day la thang do de xuat va can duoc kiem chung qua pilot test va phan tich do tin cay (Cronbach's Alpha) truoc khi su dung chinh thuc.
+Tất cả các thang đo đều được tự phát triển dựa trên các nghiên cứu tham khảo, điều chỉnh cho phù hợp với bối cảnh sinh viên Việt Nam. Đây là thang đo đề xuất và cần được kiểm chứng qua pilot test và phân tích độ tin cậy (Cronbach's Alpha) trước khi sử dụng chính thức.
 
-### 2.5.2. Chi tiet tung thang do
+### 2.5.2. Chi tiết từng thang đo
 
-**Bien 1 — Nhan thuc ve AI Displacement (DIS)**
+**Biến 1 — Nhận thức về AI Displacement (DIS)**
 
-Dinh nghia thao tac: Muc do sinh vien nhan thuc rang AI co kha nang thay the cac nhiem vu/cong viec entry-level ma ho se dam nhan sau tot nghiep.
+Định nghĩa thao tác: Mức độ sinh viên nhận thức rằng AI có khả năng thay thế các nhiệm vụ/công việc entry-level mà họ sẽ đảm nhận sau tốt nghiệp.
 
-Nguon tham khao: Brynjolfsson va cong su (2025) — khung automation vs. augmentation; Eloundou va cong su (2023) — khai niem task-level exposure.
+Nguồn tham khảo: Brynjolfsson và cộng sự (2025) — khung automation vs. augmentation; Eloundou và cộng sự (2023) — khái niệm task-level exposure.
 
-| Ma | Noi dung item |
+| Mã | Nội dung item |
 |----|--------------|
-| DIS1 | AI co the thay the nhieu nhiem vu don gian trong cong viec ma SV moi ra truong thuong lam |
-| DIS2 | Co hoi viec lam cho SV moi tot nghiep se giam di do AI |
-| DIS3 | Mot so vi tri tuyen dung dau vao (entry-level) da yeu cau it nhan su hon vi co AI |
-| DIS4 | Trong 5 nam toi, AI se thay the dang ke cac cong viec co tinh lap di lap lai ma SV moi ra truong thuong dam nhan |
-| DIS5 | Sinh vien cam thay ap luc canh tranh voi AI trong viec tim kiem viec lam phu hop |
-| DIS6_R | Khong nghi rang AI co the thay the duoc bat ky phan nao trong cong viec ma minh huong toi | *(Reverse-coded: khi nhap SPSS, dao nguoc diem = 6 - diem tra loi)* |
+| DIS1 | AI có thể thay thế nhiều nhiệm vụ đơn giản trong công việc mà SV mới ra trường thường làm |
+| DIS2 | Cơ hội việc làm cho SV mới tốt nghiệp sẽ giảm đi do AI |
+| DIS3 | Một số vị trí tuyển dụng đầu vào (entry-level) đã yêu cầu ít nhân sự hơn vì có AI |
+| DIS4 | Trong 5 năm tới, AI sẽ thay thế đáng kể các công việc có tính lặp đi lặp lại mà SV mới ra trường thường đảm nhận |
+| DIS5 | Sinh viên cảm thấy áp lực cạnh tranh với AI trong việc tìm kiếm việc làm phù hợp |
+| DIS6_R | Không nghĩ rằng AI có thể thay thế được bất kỳ phần nào trong công việc mà mình hướng tới | *(Reverse-coded: khi nhập SPSS, đảo ngược điểm = 6 - điểm trả lời)* |
 
-**Bien 2 — Nhan thuc ve AI Augmentation (AUG)**
+**Biến 2 — Nhận thức về AI Augmentation (AUG)**
 
-Dinh nghia thao tac: Muc do sinh vien nhan thuc rang AI co the ho tro, nang cao nang suat va tao ra co hoi moi trong cong viec.
+Định nghĩa thao tác: Mức độ sinh viên nhận thức rằng AI có thể hỗ trợ, nâng cao năng suất và tạo ra cơ hội mới trong công việc.
 
-Nguon tham khao: ILO/Gmyrek va cong su (2023) — khung augmentation; Brynjolfsson va cong su (2025) — nghe co tinh augmentation van tang truong.
+Nguồn tham khảo: ILO/Gmyrek và cộng sự (2023) — khung augmentation; Brynjolfsson và cộng sự (2025) — nghề có tính augmentation vẫn tăng trưởng.
 
-| Ma | Noi dung item |
+| Mã | Nội dung item |
 |----|--------------|
-| AUG1 | AI co the giup SV moi ra truong lam viec hieu qua hon trong cong viec hang ngay |
-| AUG2 | Viec su dung cac cong cu AI (ChatGPT, Copilot) giup hoan thanh cong viec nhanh hon va chat luong hon |
-| AUG3 | AI se tao ra nhieu loai hinh cong viec moi ma truoc day chua ton tai |
-| AUG4 | Nhung nguoi biet su dung AI co loi the canh tranh lon hon trong thi truong lao dong |
-| AUG5 | AI ho tro SV moi ra truong phat trien nhanh hon trong su nghiep nho tu dong hoa cac nhiem vu thu cong |
-| AUG6_R | Khong thay AI mang lai loi ich gi dang ke cho cong viec cua sinh vien moi ra truong | *(Reverse-coded: khi nhap SPSS, dao nguoc diem = 6 - diem tra loi)* |
+| AUG1 | AI có thể giúp SV mới ra trường làm việc hiệu quả hơn trong công việc hàng ngày |
+| AUG2 | Việc sử dụng các công cụ AI (ChatGPT, Copilot) giúp hoàn thành công việc nhanh hơn và chất lượng hơn |
+| AUG3 | AI sẽ tạo ra nhiều loại hình công việc mới mà trước đây chưa tồn tại |
+| AUG4 | Những người biết sử dụng AI có lợi thế cạnh tranh lớn hơn trong thị trường lao động |
+| AUG5 | AI hỗ trợ SV mới ra trường phát triển nhanh hơn trong sự nghiệp nhờ tự động hóa các nhiệm vụ thủ công |
+| AUG6_R | Không thấy AI mang lại lợi ích gì đáng kể cho công việc của sinh viên mới ra trường | *(Reverse-coded: khi nhập SPSS, đảo ngược điểm = 6 - điểm trả lời)* |
 
-**Bien 3 — Khoang cach Ky nang (Skill Gap - SKG)**
+**Biến 3 — Khoảng cách Kỹ năng (Skill Gap - SKG)**
 
-Dinh nghia thao tac: Muc do sinh vien cam nhan su chenh lech giua ky nang duoc dao tao tai dai hoc va ky nang AI/so ma thi truong lao dong dang yeu cau. Diem cang cao = khoang cach cang lon.
+Định nghĩa thao tác: Mức độ sinh viên cảm nhận sự chênh lệch giữa kỹ năng được đào tạo tại đại học và kỹ năng AI/số mà thị trường lao động đang yêu cầu. Điểm càng cao = khoảng cách càng lớn.
 
-Nguon tham khao: Portocarrero Ramos va cong su (2025) — khoang cach dao tao DH vs. thuc te; Forbes va cong su (2025) — 72% thay doi ky nang ASEAN; Pham Thi Hong Hanh va cong su (2025) — 76% DN yeu cau ky nang AI.
+Nguồn tham khảo: Portocarrero Ramos và cộng sự (2025) — khoảng cách đào tạo ĐH vs. thực tế; Forbes và cộng sự (2025) — 72% thay đổi kỹ năng ASEAN; Phạm Thị Hồng Hạnh và cộng sự (2025) — 76% DN yêu cầu kỹ năng AI.
 
-| Ma | Noi dung item |
+| Mã | Nội dung item |
 |----|--------------|
-| SKG1 | Chuong trinh dao tao DH chua trang bi du ky nang ve AI/cong nghe so ma thi truong lao dong dang can |
-| SKG2 | Co khoang cach lon giua nhung gi duoc hoc o truong va nhung gi nha tuyen dung yeu cau ve ky nang AI |
-| SKG3 | Sinh vien phai tu hoc them nhieu ky nang AI/so ngoai chuong trinh chinh khoa de dap ung yeu cau cong viec |
-| SKG4 | Nhieu ky nang AI ma nha tuyen dung yeu cau hien nay chua duoc day tai truong dai hoc |
-| SKG5 | Sinh vien cam thay chua san sang ve mat ky nang cong nghe/AI khi buoc vao thi truong lao dong |
+| SKG1 | Chương trình đào tạo ĐH chưa trang bị đủ kỹ năng về AI/công nghệ số mà thị trường lao động đang cần |
+| SKG2 | Có khoảng cách lớn giữa những gì được học ở trường và những gì nhà tuyển dụng yêu cầu về kỹ năng AI |
+| SKG3 | Sinh viên phải tự học thêm nhiều kỹ năng AI/số ngoài chương trình chính khóa để đáp ứng yêu cầu công việc |
+| SKG4 | Nhiều kỹ năng AI mà nhà tuyển dụng yêu cầu hiện nay chưa được dạy tại trường đại học |
+| SKG5 | Sinh viên cảm thấy chưa sẵn sàng về mặt kỹ năng công nghệ/AI khi bước vào thị trường lao động |
 
-**Bien 4 — Nang luc AI Ca nhan (AI Competency - AIC)**
+**Biến 4 — Năng lực AI Cá nhân (AI Competency - AIC)**
 
-Dinh nghia thao tac: Muc do sinh vien tu danh gia kha nang su dung cac cong cu va ung dung AI trong hoc tap va cong viec.
+Định nghĩa thao tác: Mức độ sinh viên tự đánh giá khả năng sử dụng các công cụ và ứng dụng AI trong học tập và công việc.
 
-Nguon tham khao: Portocarrero Ramos va cong su (2025) — AI skills va employability.
+Nguồn tham khảo: Portocarrero Ramos và cộng sự (2025) — AI skills và employability.
 
-| Ma | Noi dung item |
+| Mã | Nội dung item |
 |----|--------------|
-| AIC1 | Co the su dung thanh thao it nhat mot cong cu AI (ChatGPT, Gemini, Copilot, Midjourney, Claude) de ho tro hoc tap/cong viec |
-| AIC2 | Biet cach viet chi thi (prompt) hieu qua de lay ket qua tot tu cong cu AI |
-| AIC3 | Co kha nang danh gia va kiem tra tinh chinh xac cua thong tin do AI tao ra truoc khi su dung |
-| AIC4 | Thuong xuyen cap nhat kien thuc va ky nang moi ve AI thong qua tu hoc, khoa hoc, hoac thuc hanh |
-| AIC5 | Co the ket hop nhieu cong cu AI khac nhau de hoan thanh mot nhiem vu phuc tap (vi du: dung AI nghien cuu + AI viet + AI trinh bay) |
+| AIC1 | Có thể sử dụng thành thạo ít nhất một công cụ AI (ChatGPT, Gemini, Copilot, Midjourney, Claude) để hỗ trợ học tập/công việc |
+| AIC2 | Biết cách viết chỉ thị (prompt) hiệu quả để lấy kết quả tốt từ công cụ AI |
+| AIC3 | Có khả năng đánh giá và kiểm tra tính chính xác của thông tin do AI tạo ra trước khi sử dụng |
+| AIC4 | Thường xuyên cập nhật kiến thức và kỹ năng mới về AI thông qua tự học, khóa học, hoặc thực hành |
+| AIC5 | Có thể kết hợp nhiều công cụ AI khác nhau để hoàn thành một nhiệm vụ phức tạp (ví dụ: dùng AI nghiên cứu + AI viết + AI trình bày) |
 
-**Bien 5 — Muc do San sang Nghe nghiep (Career Readiness - CRD) — BIEN PHU THUOC**
+**Biến 5 — Mức độ Sẵn sàng Nghề nghiệp (Career Readiness - CRD) — BIẾN PHỤ THUỘC**
 
-Dinh nghia thao tac: Muc do sinh vien cam thay san sang va tu tin de buoc vao thi truong lao dong trong boi canh AI dang thay doi cau truc viec lam.
+Định nghĩa thao tác: Mức độ sinh viên cảm thấy sẵn sàng và tự tin để bước vào thị trường lao động trong bối cảnh AI đang thay đổi cấu trúc việc làm.
 
-Nguon tham khao: Bankins va cong su (2024) — career stage theory; Portocarrero Ramos va cong su (2025) — tu danh gia san sang cua SV.
+Nguồn tham khảo: Bankins và cộng sự (2024) — career stage theory; Portocarrero Ramos và cộng sự (2025) — tự đánh giá sẵn sàng của SV.
 
-| Ma | Noi dung item |
+| Mã | Nội dung item |
 |----|--------------|
-| CRD1 | Cam thay tu tin voi kha nang tim duoc viec lam phu hop sau tot nghiep, ke ca khi AI thay doi nhieu cong viec |
-| CRD2 | Bo ky nang hien tai du de canh tranh trong thi truong lao dong co AI |
-| CRD3 | Da co ke hoach ro rang de phat trien ky nang giup thich ung voi thay doi cua thi truong lao dong do AI |
-| CRD4 | San sang thay doi dinh huong nghe nghiep neu AI anh huong den linh vuc dang theo duoi |
-| CRD5 | Nhin chung, cam thay san sang buoc vao thi truong lao dong trong ky nguyen AI |
+| CRD1 | Cảm thấy tự tin với khả năng tìm được việc làm phù hợp sau tốt nghiệp, kể cả khi AI thay đổi nhiều công việc |
+| CRD2 | Bộ kỹ năng hiện tại đủ để cạnh tranh trong thị trường lao động có AI |
+| CRD3 | Đã có kế hoạch rõ ràng để phát triển kỹ năng giúp thích ứng với thay đổi của thị trường lao động do AI |
+| CRD4 | Sẵn sàng thay đổi định hướng nghề nghiệp nếu AI ảnh hưởng đến lĩnh vực đang theo đuổi |
+| CRD5 | Nhìn chung, cảm thấy sẵn sàng bước vào thị trường lao động trong kỷ nguyên AI |
 
-**Bien 6 — Nhan thuc Tac dong Da chieu (Multi-dimensional Awareness - MUL) — BIEN DIEU TIET**
+**Biến 6 — Nhận thức Tác động Đa chiều (Multi-dimensional Awareness - MUL) — BIẾN ĐIỀU TIẾT**
 
-Dinh nghia thao tac: Muc do sinh vien co nhan thuc toan dien ve ca mat tich cuc (augmentation) va tieu cuc (displacement) cua AI, dong thoi hieu rang tac dong cua AI khac nhau tuy theo nhiem vu, nganh nghe va boi canh.
+Định nghĩa thao tác: Mức độ sinh viên có nhận thức toàn diện về cả mặt tích cực (augmentation) và tiêu cực (displacement) của AI, đồng thời hiểu rằng tác động của AI khác nhau tùy theo nhiệm vụ, ngành nghề và bối cảnh.
 
-Nguon tham khao: Task-based framework (Autor, 2013 [⚠]); khung augmentation vs. automation (Brynjolfsson); phan tich da chieu cua ILO (Gmyrek & cong su, 2023).
+Nguồn tham khảo: Task-based framework (Autor, 2013 [⚠]); khung augmentation vs. automation (Brynjolfsson); phân tích đa chiều của ILO (Gmyrek & cộng sự, 2023).
 
-| Ma | Noi dung item |
+| Mã | Nội dung item |
 |----|--------------|
-| MUL1 | Hieu rang AI vua co the thay the mot so nhiem vu, vua co the ho tro va tao ra nhiem vu moi — khong chi don thuan la "mat viec" hay "co viec" |
-| MUL2 | Nhan thuc rang tac dong cua AI khac nhau tuy theo tung nganh nghe va tung nhiem vu cu the |
-| MUL3 | Thuong tim hieu thong tin tu nhieu nguon khac nhau de co cai nhin toan dien ve AI va viec lam |
-| MUL4 | Co the phan tich duoc trong cong viec minh huong toi, nhiem vu nao AI co the lam thay va nhiem vu nao can su sang tao cua con nguoi |
-| MUL5 | De thich ung voi AI, can phai hieu ro ca mat tich cuc lan tieu cuc cua no, chu khong chi tap trung vao mot phia |
+| MUL1 | Hiểu rằng AI vừa có thể thay thế một số nhiệm vụ, vừa có thể hỗ trợ và tạo ra nhiệm vụ mới — không chỉ đơn thuần là "mất việc" hay "có việc" |
+| MUL2 | Nhận thức rằng tác động của AI khác nhau tùy theo từng ngành nghề và từng nhiệm vụ cụ thể |
+| MUL3 | Thường tìm hiểu thông tin từ nhiều nguồn khác nhau để có cái nhìn toàn diện về AI và việc làm |
+| MUL4 | Có thể phân tích được trong công việc mình hướng tới, nhiệm vụ nào AI có thể làm thay và nhiệm vụ nào cần sự sáng tạo của con người |
+| MUL5 | Để thích ứng với AI, cần phải hiểu rõ cả mặt tích cực lẫn tiêu cực của nó, chứ không chỉ tập trung vào một phía |
 
-**Bien bo sung 1 — Lo au Nghe nghiep (AI Career Anxiety - ANX) — BIEN MO TA BO SUNG**
+**Biến bổ sung 1 — Lo âu Nghề nghiệp (AI Career Anxiety - ANX) — BIẾN MÔ TẢ BỔ SUNG**
 
-Dinh nghia thao tac: Muc do lo au, bat an cua sinh vien ve tuong lai nghe nghiep do tac dong cua AI gay ra.
+Định nghĩa thao tác: Mức độ lo âu, bất an của sinh viên về tương lai nghề nghiệp do tác động của AI gây ra.
 
-Co so ly thuyet: Career anxiety literature; bo sung chieu "cam xuc" (emotional dimension) trong khai niem "tac dong da chieu" ma de tai huong den. Ve mat ly thuyet, ANX co the dong vai tro trung gian: nhan thuc AI thay the (DIS) lam tang lo au (ANX), tu do lam giam su san sang nghe nghiep (CRD).
+Cơ sở lý thuyết: Career anxiety literature; bổ sung chiều "cảm xúc" (emotional dimension) trong khái niệm "tác động đa chiều" mà đề tài hướng đến. Về mặt lý thuyết, ANX có thể đóng vai trò trung gian: nhận thức AI thay thế (DIS) làm tăng lo âu (ANX), từ đó làm giảm sự sẵn sàng nghề nghiệp (CRD).
 
-*Luu y:* ANX la bien mo ta bo sung, khong phai bien chinh trong mo hinh. Phan tich ANX chi o muc thong ke mo ta va tuong quan, khong dua vao kiem dinh gia thuyet H1, H2, H3.
+*Lưu ý:* ANX là biến mô tả bổ sung, không phải biến chính trong mô hình. Phân tích ANX chỉ ở mức thống kê mô tả và tương quan, không đưa vào kiểm định giả thuyết H1, H2, H3.
 
-| Ma | Noi dung item |
+| Mã | Nội dung item |
 |----|--------------|
-| ANX1 | Thuong cam thay lo lang khi nghi ve tuong lai nghe nghiep cua minh trong boi canh AI phat trien manh me |
-| ANX2 | Viec doc tin tuc hoac nghe nguoi khac noi ve AI thay the con nguoi khien cam thay bat an ve con duong su nghiep |
-| ANX3 | Doi khi cam thay mat phuong huong ve viec nen hoc gi, lam gi de khong bi AI "vuot mat" trong cong viec |
+| ANX1 | Thường cảm thấy lo lắng khi nghĩ về tương lai nghề nghiệp của mình trong bối cảnh AI phát triển mạnh mẽ |
+| ANX2 | Việc đọc tin tức hoặc nghe người khác nói về AI thay thế con người khiến cảm thấy bất an về con đường sự nghiệp |
+| ANX3 | Đôi khi cảm thấy mất phương hướng về việc nên học gì, làm gì để không bị AI "vượt mặt" trong công việc |
 
-**Bien bo sung 2 — Tu tin Hoc hoi (Learning Self-Efficacy - LSE) — BIEN MO TA BO SUNG**
+**Biến bổ sung 2 — Tự tin Học hỏi (Learning Self-Efficacy - LSE) — BIẾN MÔ TẢ BỔ SUNG**
 
-Dinh nghia thao tac: Muc do tu tin cua sinh vien ve kha nang hoc va lam chu cac ky nang AI moi. LSE khac voi AIC: AIC do ky nang AI hien tai, con LSE do niem tin ve kha nang hoc hoi trong tuong lai.
+Định nghĩa thao tác: Mức độ tự tin của sinh viên về khả năng học và làm chủ các kỹ năng AI mới. LSE khác với AIC: AIC đo kỹ năng AI hiện tại, còn LSE đo niềm tin về khả năng học hỏi trong tương lai.
 
-Co so ly thuyet: Self-efficacy theory (Bandura, 1977/1997 [⚠]) — la predictor manh cua career adaptability va willingness to reskill.
+Cơ sở lý thuyết: Self-efficacy theory (Bandura, 1977/1997 [⚠]) — là predictor mạnh của career adaptability và willingness to reskill.
 
-*Luu y:* LSE la bien mo ta bo sung, khong phai bien chinh trong mo hinh. Phan tich LSE chi o muc thong ke mo ta va tuong quan, khong dua vao kiem dinh gia thuyet H1, H2, H3.
+*Lưu ý:* LSE là biến mô tả bổ sung, không phải biến chính trong mô hình. Phân tích LSE chỉ ở mức thống kê mô tả và tương quan, không đưa vào kiểm định giả thuyết H1, H2, H3.
 
-| Ma | Noi dung item |
+| Mã | Nội dung item |
 |----|--------------|
-| LSE1 | Tu tin rang minh co kha nang hoc bat ky cong cu AI moi nao trong vong vai tuan neu can |
-| LSE2 | Khi gap mot cong nghe AI moi va phuc tap, khong ngai kho khan ma san sang thu va hoc hoi |
-| LSE3 | Tin rang voi no luc, co the bat kip su thay doi cua cong nghe AI du hien tai chua gioi lam |
+| LSE1 | Tự tin rằng mình có khả năng học bất kỳ công cụ AI mới nào trong vòng vài tuần nếu cần |
+| LSE2 | Khi gặp một công nghệ AI mới và phức tạp, không ngại khó khăn mà sẵn sàng thử và học hỏi |
+| LSE3 | Tin rằng với nỗ lực, có thể bắt kịp sự thay đổi của công nghệ AI dù hiện tại chưa giỏi lắm |
 
-### 2.5.3. Ma tran Tu danh gia Ky nang AI (Skills Self-Assessment Matrix)
+### 2.5.3. Ma trận Tự đánh giá Kỹ năng AI (Skills Self-Assessment Matrix)
 
-Ngoai thang do SKG do khoang cach ky nang theo nhan thuc chung, nghien cuu bo sung ma tran tu danh gia ky nang AI (SK1-SK8) nham do luong skill gap cu the cho tung ky nang. Voi moi ky nang, nguoi tra loi danh gia theo 2 chieu: (A) Muc do thanh thao hien tai va (B) Muc do quan trong cua ky nang do cho cong viec huong toi, deu tren thang 5 diem (1 = Rat thap/Khong quan trong, 5 = Rat cao/Cuc ky quan trong).
+Ngoài thang đo SKG đo khoảng cách kỹ năng theo nhận thức chung, nghiên cứu bổ sung ma trận tự đánh giá kỹ năng AI (SK1-SK8) nhằm đo lường skill gap cụ thể cho từng kỹ năng. Với mỗi kỹ năng, người trả lời đánh giá theo 2 chiều: (A) Mức độ thành thạo hiện tại và (B) Mức độ quan trọng của kỹ năng đó cho công việc hướng tới, đều trên thang 5 điểm (1 = Rất thấp/Không quan trọng, 5 = Rất cao/Cực kỳ quan trọng).
 
-| Ma | Ky nang AI |
+| Mã | Kỹ năng AI |
 |----|-----------|
-| SK1 | Viet chi thi (prompt) cho AI hieu qua |
-| SK2 | Phan tich du lieu bang cong cu AI (vi du: dung AI de xu ly Excel, thong ke) |
-| SK3 | Tao noi dung / viet bai voi ho tro AI (content creation) |
-| SK4 | Lap trinh / viet code voi AI (GitHub Copilot, ChatGPT code) |
-| SK5 | Danh gia va kiem tra do chinh xac cua output AI (critical evaluation) |
-| SK6 | Su dung AI cho nghien cuu va hoc tap (tim tai lieu, tom tat, dich) |
-| SK7 | Lam viec ket hop con nguoi - AI hieu qua (human-AI collaboration) |
-| SK8 | Hieu biet ve dao duc AI, bien kien (bias), ban quyen, quyen rieng tu |
+| SK1 | Viết chỉ thị (prompt) cho AI hiệu quả |
+| SK2 | Phân tích dữ liệu bằng công cụ AI (ví dụ: dùng AI để xử lý Excel, thống kê) |
+| SK3 | Tạo nội dung / viết bài với hỗ trợ AI (content creation) |
+| SK4 | Lập trình / viết code với AI (GitHub Copilot, ChatGPT code) |
+| SK5 | Đánh giá và kiểm tra độ chính xác của output AI (critical evaluation) |
+| SK6 | Sử dụng AI cho nghiên cứu và học tập (tìm tài liệu, tóm tắt, dịch) |
+| SK7 | Làm việc kết hợp con người - AI hiệu quả (human-AI collaboration) |
+| SK8 | Hiểu biết về đạo đức AI, thiên kiến (bias), bản quyền, quyền riêng tư |
 
-**Cach tinh skill gap:** Voi moi ky nang i, SK_gap_i = SK_i_B (quan trong) - SK_i_A (thanh thao). Neu SK_gap > 0: ky nang do quan trong nhung sinh vien chua thanh thao, can dao tao. SK_gap_mean la trung binh cua 8 skill gap, do luong tong the muc do chenh lech ky nang. Ket qua nay bo sung truc tiep cho viec tra loi RQ2: "Khoang cach ky nang lon nhat nam o dau?" — xep hang SK_gap tu cao den thap cho danh sach ky nang can uu tien dao tao.
+**Cách tính skill gap:** Với mỗi kỹ năng i, SK_gap_i = SK_i_B (quan trọng) - SK_i_A (thành thạo). Nếu SK_gap > 0: kỹ năng đó quan trọng nhưng sinh viên chưa thành thạo, cần đào tạo. SK_gap_mean là trung bình của 8 skill gap, đo lường tổng thể mức độ chênh lệch kỹ năng. Kết quả này bổ sung trực tiếp cho việc trả lời RQ2: "Khoảng cách kỹ năng lớn nhất nằm ở đâu?" — xếp hạng SK_gap từ cao đến thấp cho danh sách kỹ năng cần ưu tiên đào tạo.
 
-### 2.5.4. Cau hoi Tinh huong va Hanh vi Y dinh (Scenario — SC1-SC4)
+### 2.5.4. Câu hỏi Tình huống và Hành vi Ý định (Scenario — SC1-SC4)
 
-Phan nay gom 4 cau hoi tinh huong, yeu cau nguoi tra loi tuong tuong minh trong cac tinh huong cu the va chon phuong an phan ung gan nhat. Muc dich la thu thap du lieu hanh vi y dinh (behavioral intention) bo sung cho du lieu nhan thuc tu cac thang do Likert.
+Phần này gồm 4 câu hỏi tình huống, yêu cầu người trả lời tưởng tượng mình trong các tình huống cụ thể và chọn phương án phản ứng gần nhất. Mục đích là thu thập dữ liệu hành vi ý định (behavioral intention) bổ sung cho dữ liệu nhận thức từ các thang đo Likert.
 
-| Ma | Noi dung | Muc dich do luong |
+| Mã | Nội dung | Mục đích đo lường |
 |----|---------|-------------------|
-| SC1 | Gia su AI co the thuc hien 70% nhiem vu trong cong viec ban huong toi. Ban se phan ung nhu the nao? (5 lua chon) | Coping strategy (thich ung / chuyen doi / tran / phu nhan) |
-| SC2 | Neu cong ty thong bao cat giam 30% vi tri entry-level do ung dung AI, ban se lam gi truoc tien? (5 lua chon) | Behavioral intention khi doi mat tu dong hoa |
-| SC3 | San sang danh bao nhieu gio moi tuan de hoc them ky nang AI (ngoai gio hoc/lam viec)? (5 muc) | Willingness to invest (thoi gian) |
-| SC4 | Co biet ai trong gia dinh, ban be, dong nghiep da bi mat viec/giam luong/doi cong viec vi AI khong? (4 lua chon) | Vicarious experience (trai nghiem gan gui) — phan biet nhom lo ngai tu thuc te vs. tu truyen thong |
+| SC1 | Giả sử AI có thể thực hiện 70% nhiệm vụ trong công việc bạn hướng tới. Bạn sẽ phản ứng như thế nào? (5 lựa chọn) | Coping strategy (thích ứng / chuyển đổi / trấn / phủ nhận) |
+| SC2 | Nếu công ty thông báo cắt giảm 30% vị trí entry-level do ứng dụng AI, bạn sẽ làm gì trước tiên? (5 lựa chọn) | Behavioral intention khi đối mặt tự động hóa |
+| SC3 | Sẵn sàng dành bao nhiêu giờ mỗi tuần để học thêm kỹ năng AI (ngoài giờ học/làm việc)? (5 mức) | Willingness to invest (thời gian) |
+| SC4 | Có biết ai trong gia đình, bạn bè, đồng nghiệp đã bị mất việc/giảm lương/đổi công việc vì AI không? (4 lựa chọn) | Vicarious experience (trải nghiệm gần gũi) — phân biệt nhóm lo ngại từ thực tế vs. từ truyền thông |
 
-Du lieu SC1-SC2 duoc phan tich bang thong ke tan suat (frequency analysis). SC3 va SC4 co the duoc su dung lam bien kiem soat hoac bien nhom (grouping variable) trong phan tich bo sung.
+Dữ liệu SC1-SC2 được phân tích bằng thống kê tần suất (frequency analysis). SC3 và SC4 có thể được sử dụng làm biến kiểm soát hoặc biến nhóm (grouping variable) trong phân tích bổ sung.
 
-### 2.5.5. Phieu thong tin nhan khau hoc
+### 2.5.5. Phiếu thông tin nhân khẩu học
 
-Ngoai cac thang do Likert, bang hoi con bao gom 13 cau hoi nhan khau hoc (D1-D13) thu thap thong tin ve gioi tinh, tuoi, truong dai hoc, nganh hoc, tinh trang hoc tap/cong viec, thoi gian da lam viec, muc do su dung AI, thu nhap, khu vuc, nguon hoc ve AI, xep loai hoc luc/GPA (D11), so gio su dung AI moi tuan (D12), va checklist cong cu AI da su dung (D13). Ba cau D11-D13 duoc bo sung nham: (1) D11 la proxy cho nang luc hoc thuat, giam omitted variable bias trong mo hinh hoi quy; (2) D12 do thoi gian su dung AI cu the (behavioral proxy khach quan hon so voi D7 chi do "muc do thuong xuyen"); (3) D13 do "breadth of AI usage" — so luong cong cu AI da su dung, tinh bien D13_count. Cac bien nhan khau hoc nay dong vai tro la bien kiem soat (control variables) trong mo hinh hoi quy va duoc su dung de phan tich bo sung (so sanh nhom).
+Ngoài các thang đo Likert, bảng hỏi còn bao gồm 13 câu hỏi nhân khẩu học (D1-D13) thu thập thông tin về giới tính, tuổi, trường đại học, ngành học, tình trạng học tập/công việc, thời gian đã làm việc, mức độ sử dụng AI, thu nhập, khu vực, nguồn học về AI, xếp loại học lực/GPA (D11), số giờ sử dụng AI mỗi tuần (D12), và checklist công cụ AI đã sử dụng (D13). Ba câu D11-D13 được bổ sung nhằm: (1) D11 là proxy cho năng lực học thuật, giảm omitted variable bias trong mô hình hồi quy; (2) D12 đo thời gian sử dụng AI cụ thể (behavioral proxy khách quan hơn so với D7 chỉ đo "mức độ thường xuyên"); (3) D13 đo "breadth of AI usage" — số lượng công cụ AI đã sử dụng, tính biến D13_count. Các biến nhân khẩu học này đóng vai trò là biến kiểm soát (control variables) trong mô hình hồi quy và được sử dụng để phân tích bổ sung (so sánh nhóm).
 
-### 2.5.6. Luu y ve thang do
+### 2.5.6. Lưu ý về thang đo
 
-Can nhan manh rang tat ca 8 thang do (6 bien chinh: DIS, AUG, SKG, AIC, CRD, MUL va 2 bien bo sung: ANX, LSE) deu la thang do tu phat trien (self-developed scales) dua tren cac nghien cuu truoc, chua phai la thang do da duoc validate quoc te. Do do, viec pilot test va kiem tra do tin cay (Cronbach's Alpha), do gia tri (EFA) la dac biet quan trong truoc khi su dung chinh thuc. Ket qua cua qua trinh kiem dinh thang do se duoc bao cao chi tiet trong Chuong 3. Day la mot han che can duoc ghi nhan, va cac nghien cuu tiep theo co the kiem chung va hoan thien cac thang do nay.
+Cần nhấn mạnh rằng tất cả 8 thang đo (6 biến chính: DIS, AUG, SKG, AIC, CRD, MUL và 2 biến bổ sung: ANX, LSE) đều là thang đo tự phát triển (self-developed scales) dựa trên các nghiên cứu trước, chưa phải là thang đo đã được validate quốc tế. Do đó, việc pilot test và kiểm tra độ tin cậy (Cronbach's Alpha), độ giá trị (EFA) là đặc biệt quan trọng trước khi sử dụng chính thức. Kết quả của quá trình kiểm định thang đo sẽ được báo cáo chi tiết trong Chương 3. Đây là một hạn chế cần được ghi nhận, và các nghiên cứu tiếp theo có thể kiểm chứng và hoàn thiện các thang đo này.
 
-## 2.6. Dao duc nghien cuu (Research Ethics)
+## 2.6. Đạo đức nghiên cứu (Research Ethics)
 
-Nghien cuu nay tuan thu cac nguyen tac dao duc nghien cuu co ban, dam bao quyen loi va su an toan cua nguoi tham gia:
+Nghiên cứu này tuân thủ các nguyên tắc đạo đức nghiên cứu cơ bản, đảm bảo quyền lợi và sự an toàn của người tham gia:
 
-**Dong thuan tham gia (Informed Consent):** Truoc khi tham gia khao sat, nguoi tra loi duoc cung cap day du thong tin ve muc dich nghien cuu, thoi gian du kien, quyen tu choi tham gia, va cam ket bao mat. Trang dau cua Google Form trinh bay ro cac thong tin nay va yeu cau nguoi tra loi xac nhan dong y truoc khi tiep tuc. Doi voi phong van sau, phieu dong thuan (informed consent form) duoc gui truoc it nhat 3 ngay va duoc ky truoc khi bat dau phong van. Ghi am chi duoc thuc hien khi co su dong y bang loi cua nguoi tham gia.
+**Đồng thuận tham gia (Informed Consent):** Trước khi tham gia khảo sát, người trả lời được cung cấp đầy đủ thông tin về mục đích nghiên cứu, thời gian dự kiến, quyền từ chối tham gia, và cam kết bảo mật. Trang đầu của Google Form trình bày rõ các thông tin này và yêu cầu người trả lời xác nhận đồng ý trước khi tiếp tục. Đối với phỏng vấn sâu, phiếu đồng thuận (informed consent form) được gửi trước ít nhất 3 ngày và được ký trước khi bắt đầu phỏng vấn. Ghi âm chỉ được thực hiện khi có sự đồng ý bằng lời của người tham gia.
 
-**An danh va Bao mat (Anonymity and Confidentiality):** Khao sat hoan toan an danh — khong thu thap email, ho ten, hoac bat ky thong tin dinh danh ca nhan nao. Du lieu phong van duoc ma hoa (vi du: "Nguoi tham gia SV03", "PV-HR01") va ten, truong, cong ty duoc thay the bang ky hieu khi trinh bay ket qua. File ghi am va ban chep phong van duoc luu tru bao mat, chi nghien cuu vien va giang vien huong dan co quyen truy cap.
+**Ẩn danh và Bảo mật (Anonymity and Confidentiality):** Khảo sát hoàn toàn ẩn danh — không thu thập email, họ tên, hoặc bất kỳ thông tin định danh cá nhân nào. Dữ liệu phỏng vấn được mã hóa (ví dụ: "Người tham gia SV03", "PV-HR01") và tên, trường, công ty được thay thế bằng ký hiệu khi trình bày kết quả. File ghi âm và bản chép phỏng vấn được lưu trữ bảo mật, chỉ nghiên cứu viên và giảng viên hướng dẫn có quyền truy cập.
 
-**Quyen tu choi va Rut lui (Right to Withdraw):** Nguoi tham gia co quyen dung tra loi bat cu luc nao ma khong can giai thich ly do va khong chiu bat ky hau qua nao. Dieu nay duoc ghi ro trong phan gioi thieu khao sat va trong phieu dong thuan phong van.
+**Quyền từ chối và Rút lui (Right to Withdraw):** Người tham gia có quyền dừng trả lời bất cứ lúc nào mà không cần giải thích lý do và không chịu bất kỳ hậu quả nào. Điều này được ghi rõ trong phần giới thiệu khảo sát và trong phiếu đồng thuận phỏng vấn.
 
-**Su dung du lieu:** Du lieu thu thap chi duoc su dung cho muc dich nghien cuu khoa hoc trong khuon kho de tai nay. Ket qua duoc trinh bay o dang tong hop (thong ke nhom), khong cong bo thong tin ca nhan cua bat ky nguoi tham gia nao.
+**Sử dụng dữ liệu:** Dữ liệu thu thập chỉ được sử dụng cho mục đích nghiên cứu khoa học trong khuôn khổ đề tài này. Kết quả được trình bày ở dạng tổng hợp (thống kê nhóm), không công bố thông tin cá nhân của bất kỳ người tham gia nào.
 
-**Giam thieu rui ro:** Cac cau hoi trong bang hoi va phong van khong lien quan den thong tin nhay cam. Tuy nhien, mot so cau hoi ve lo au nghe nghiep (ANX) co the gay khong thoai mai cho nguoi tra loi. De giam thieu, nghien cuu su dung huong dan nhe nhang ("Khong co cau tra loi dung hay sai — ban hay tra loi theo suy nghi that cua minh") va nhac lai quyen tu choi tra loi bat ky cau hoi nao.
+**Giảm thiểu rủi ro:** Các câu hỏi trong bảng hỏi và phỏng vấn không liên quan đến thông tin nhạy cảm. Tuy nhiên, một số câu hỏi về lo âu nghề nghiệp (ANX) có thể gây không thoải mái cho người trả lời. Để giảm thiểu, nghiên cứu sử dụng hướng dẫn nhẹ nhàng ("Không có câu trả lời đúng hay sai — bạn hãy trả lời theo suy nghĩ thật của mình") và nhắc lại quyền từ chối trả lời bất kỳ câu hỏi nào.
 
 ---
 
-*Tom tat Chuong 2: Chuong nay da trinh bay chi tiet thiet ke nghien cuu hon hop tuan tu giai thich, quy trinh thu thap du lieu (khao sat n >= 200 va phong van 8-12 nguoi), pipeline phan tich du lieu (SPSS 7 buoc va thematic analysis 6 buoc), thuc trang AI va thi truong lao dong (tu toan cau den Viet Nam den sinh vien moi ra truong), 6 thang do chinh voi 32 items va 2 thang do bo sung (ANX, LSE) voi 6 items, ma tran ky nang AI (SK1-SK8), 4 cau tinh huong (SC1-SC4), va cac bien phap dam bao dao duc nghien cuu. Tong cong khoang 75 items, thoi gian hoan thanh 15-20 phut. Chuong 3 tiep theo se trinh bay ket qua phan tich du lieu va thao luan.*
+*Tóm tắt Chương 2: Chương này đã trình bày chi tiết thiết kế nghiên cứu hỗn hợp tuần tự giải thích, quy trình thu thập dữ liệu (khảo sát n >= 200 và phỏng vấn 8-12 người), pipeline phân tích dữ liệu (SPSS 7 bước và thematic analysis 6 bước), thực trạng AI và thị trường lao động (từ toàn cầu đến Việt Nam đến sinh viên mới ra trường), 6 thang đo chính với 32 items và 2 thang đo bổ sung (ANX, LSE) với 6 items, ma trận kỹ năng AI (SK1-SK8), 4 câu tình huống (SC1-SC4), và các biện pháp đảm bảo đạo đức nghiên cứu. Tổng cộng khoảng 75 items, thời gian hoàn thành 15-20 phút. Chương 3 tiếp theo sẽ trình bày kết quả phân tích dữ liệu và thảo luận.*

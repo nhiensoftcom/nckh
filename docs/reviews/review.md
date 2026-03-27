@@ -6,278 +6,278 @@ overall_score: 7.2/10
 high_priority_issues: 6
 ---
 
-# BAO CAO PHAN BIEN HOC THUAT — NCKH Cap Truong
+# BÁO CÁO PHẢN BIỆN HỌC THUẬT — NCKH Cấp Trường
 
-> **De tai:** "Nghien cuu tac dong da chieu cua tri tue nhan tao den thi truong lao dong: Phan tich cac co che bien doi viec lam, phat trien ky nang cho sinh vien moi ra truong"
+> **Đề tài:** "Nghiên cứu tác động đa chiều của trí tuệ nhân tạo đến thị trường lao động: Phân tích các cơ chế biến đổi việc làm, phát triển kỹ năng cho sinh viên mới ra trường"
 
 ---
 
-## NHIEM VU 1: DANH GIA TONG THE (RUBRIC)
+## NHIỆM VỤ 1: ĐÁNH GIÁ TỔNG THỂ (RUBRIC)
 
-| # | Tieu chi | Diem (1-10) | Nhan xet |
+| # | Tiêu chí | Điểm (1-10) | Nhận xét |
 |---|----------|-------------|----------|
-| 1 | **Tinh moi va cap thiet** | 8.5 | De tai co tinh thoi su cao, tap trung vao AI tao sinh (GenAI) — chu de nong nhat hien nay. So lieu minh hoa thuyet phuc (Brynjolfsson et al. 2025: lao dong tre 22-25 giam 13% viec lam; 76% DN VN yeu cau ky nang AI). Tinh moi nam o viec tich hop khung da chieu (displacement + augmentation + skill gap) cho doi tuong SV moi ra truong tai VN — chua co nghien cuu tuong tu. Tru diem nho: ten de tai kha dai va tham vong so voi quy mo NCKH cap truong. |
-| 2 | **Tong quan tai lieu tham khao** | 7.5 | Tong quan 10+ bai nghien cuu co uy tin (Science, ILO, IMF, J. Vocational Behavior, Frontiers in AI). Bang tong hop nghien cuu (Bang 1.3.4) rat huu ich. 5 research gaps duoc xac dinh ro rang va co bang chung. Tuy nhien: (a) thieu nghien cuu tu goc do giao duc / dao tao nghe nghiep (vocational education literature); (b) thieu tong quan ve cac mo hinh do luong employability da co san (vi du: CareerEDGE model cua Pool & Sewell); (c) mot so nguon la bao cao chinh sach (Forbes et al., 2025) chua ro tinh peer-reviewed. |
-| 3 | **Khung ly thuyet** | 8.0 | Tich hop 5 ly thuyet (Task-based, SBTC, Human Capital, Career Stage, Augmentation vs. Automation) tao khung phan tich da chieu vung chac. Moi ly thuyet co lien ket ro rang voi gia thuyet cu the. Bang tong hop khung ly thuyet (Muc 1.2.6) minh hoa tot. Tuy nhien: 5 ly thuyet cho 1 de tai SV cap truong co the qua nhieu — hoi dong co the hoi tai sao khong chon loc 2-3 ly thuyet chinh. Career Stage Theory chua duoc khai thac sau trong phan tich (chi dung lam boi canh). |
-| 4 | **Phuong phap nghien cuu** | 7.5 | Thiet ke mixed-methods sequential explanatory duoc ly giai ro rang va bai ban. Pipeline phan tich dinh luong 7 buoc va thematic analysis 6 buoc chi tiet. Tuy nhien: (a) thang do hoan toan tu phat trien — day la rui ro lon nhat ve mat phuong phap; (b) mau thuan tien han che kha nang tong quat hoa; (c) thiet ke cat ngang khong cho phep ket luan nhan qua nhung de tai van dung tu "tac dong" trong ten de tai; (d) chua ban ve van de dao duc nghien cuu (ethical considerations) mot cach chinh thuc. |
-| 5 | **Cau truc va logic** | 7.5 | Cau truc 3 chuong + mo dau + ket luan ro rang, tuan thu chuan NCKH cap truong. Logic lien ket giua cac chuong tot: Mo dau → Ch1 (ly thuyet) → Ch2 (phuong phap) → Ch3 (ket qua) → Ket luan. Ma tran lien ket RQ-Gap-Hypothesis-Method la diem manh. Tuy nhien: (a) phan thuc trang (2.4) dat trong chuong Phuong phap gay lech trong; (b) Chuong 3 con nhieu placeholder — chua the danh gia logic ket qua-thao luan day du. |
-| 6 | **Giong van hoc thuat** | 7.0 | Giong van nhin chung khach quan, su dung thuat ngu chinh xac va co ghi kem tieng Anh. Tuy nhien: (a) mot so cho con mang tinh mo ta hon la phan tich (dac biet phan thuc trang 2.4); (b) su dung tu "tac dong" (impact) nhieu cho trong khi thiet ke cat ngang chi cho phep noi "moi lien he" (association); (c) phan de xuat giai phap (3.4) co giong van khuyen nghi chinh sach hon la giong van hoc thuat nghien cuu. |
-| 7 | **Trich dan va TLTK** | 6.5 | Trich dan in-text nhat quan. Tuy nhien: (a) rat nhieu nguon danh dau [⚠] (can verify) — cho thay chua xac minh duoc tat ca nguon; (b) chua co danh muc tai lieu tham khao (reference list) chinh thuc cuoi bai; (c) mot so nguon nhu "bai VN KT&DB" qua mo ho; (d) can doi chieu xem cac so lieu duoc trich co chinh xac so voi nguon goc khong (vi du: "80% luc luong lao dong" tu Eloundou et al.). |
-| 8 | **Tinh kha thi** | 7.0 | Timeline 16 tuan co milestones ro, lich gap GVHD 8 lan. Tuy nhien: (a) 4 RQ + 3 gia thuyet + mixed-methods trong 16 tuan la tham vong; (b) phong van 8-12 nguoi tu 3 nhom (dac biet nhom HR va chuyen gia) kho tiep can; (c) dat n >= 200 voi mau thuan tien can phat di phat lai nhieu dot; (d) viec su dung 6 thang do tu phat trien can pilot test ky luong, ton thoi gian. |
-| 9 | **Dong gop** | 7.5 | Dong gop ly luan: khung tich hop da chieu cho boi canh nuoc dang phat trien la moi va co gia tri. Dong gop thuc tien: de xuat giai phap cho 4 nhom doi tuong la toan dien. Tuy nhien: (a) dong gop bi han che boi thang do chua validate va mau thuan tien; (b) giai phap (muc 3.4) kha chung chung, tuong tu nhieu bao cao chinh sach da co (Pham Thi Hong Hanh et al., 2025; Forbes et al., 2025); (c) chua co skill taxonomy cu the nhu da hua o phan dong gop. |
-| 10 | **Trinh bay** | 7.0 | Su dung bang bieu, so do ASCII, flow chart tot. Format markdown nhat quan. Tuy nhien: (a) thieu bieu do minh hoa (histogram, pie chart chi duoc de cap nhung chua co); (b) cac bang placeholder trong Ch3 lam giam chat luong trinh bay; (c) mot so bang qua dai (bang thang do 2.5.2) co the rut gon; (d) chua co phu luc (bang hoi, PVS guide, output SPSS). |
+| 1 | **Tính mới và cấp thiết** | 8.5 | Đề tài có tính thời sự cao, tập trung vào AI tạo sinh (GenAI) — chủ đề nóng nhất hiện nay. Số liệu minh họa thuyết phục (Brynjolfsson et al. 2025: lao động trẻ 22-25 giảm 13% việc làm; 76% DN VN yêu cầu kỹ năng AI). Tính mới nằm ở việc tích hợp khung đa chiều (displacement + augmentation + skill gap) cho đối tượng SV mới ra trường tại VN — chưa có nghiên cứu tương tự. Trừ điểm nhỏ: tên đề tài khá dài và tham vọng so với quy mô NCKH cấp trường. |
+| 2 | **Tổng quan tài liệu tham khảo** | 7.5 | Tổng quan 10+ bài nghiên cứu có uy tín (Science, ILO, IMF, J. Vocational Behavior, Frontiers in AI). Bảng tổng hợp nghiên cứu (Bảng 1.3.4) rất hữu ích. 5 research gaps được xác định rõ ràng và có bằng chứng. Tuy nhiên: (a) thiếu nghiên cứu từ góc độ giáo dục / đào tạo nghề nghiệp (vocational education literature); (b) thiếu tổng quan về các mô hình đo lường employability đã có sẵn (ví dụ: CareerEDGE model của Pool & Sewell); (c) một số nguồn là báo cáo chính sách (Forbes et al., 2025) chưa rõ tính peer-reviewed. |
+| 3 | **Khung lý thuyết** | 8.0 | Tích hợp 5 lý thuyết (Task-based, SBTC, Human Capital, Career Stage, Augmentation vs. Automation) tạo khung phân tích đa chiều vững chắc. Mỗi lý thuyết có liên kết rõ ràng với giả thuyết cụ thể. Bảng tổng hợp khung lý thuyết (Mục 1.2.6) minh họa tốt. Tuy nhiên: 5 lý thuyết cho 1 đề tài SV cấp trường có thể quá nhiều — hội đồng có thể hỏi tại sao không chọn lọc 2-3 lý thuyết chính. Career Stage Theory chưa được khai thác sâu trong phân tích (chỉ dùng làm bối cảnh). |
+| 4 | **Phương pháp nghiên cứu** | 7.5 | Thiết kế mixed-methods sequential explanatory được lý giải rõ ràng và bài bản. Pipeline phân tích định lượng 7 bước và thematic analysis 6 bước chi tiết. Tuy nhiên: (a) thang đo hoàn toàn tự phát triển — đây là rủi ro lớn nhất về mặt phương pháp; (b) mẫu thuận tiện hạn chế khả năng tổng quát hóa; (c) thiết kế cắt ngang không cho phép kết luận nhân quả nhưng đề tài vẫn dùng từ "tác động" trong tên đề tài; (d) chưa bàn về vấn đề đạo đức nghiên cứu (ethical considerations) một cách chính thức. |
+| 5 | **Cấu trúc và logic** | 7.5 | Cấu trúc 3 chương + mở đầu + kết luận rõ ràng, tuân thủ chuẩn NCKH cấp trường. Logic liên kết giữa các chương tốt: Mở đầu → Ch1 (lý thuyết) → Ch2 (phương pháp) → Ch3 (kết quả) → Kết luận. Ma trận liên kết RQ-Gap-Hypothesis-Method là điểm mạnh. Tuy nhiên: (a) phần thực trạng (2.4) đặt trong chương Phương pháp gây lệch trọng; (b) Chương 3 còn nhiều placeholder — chưa thể đánh giá logic kết quả-thảo luận đầy đủ. |
+| 6 | **Giọng văn học thuật** | 7.0 | Giọng văn nhìn chung khách quan, sử dụng thuật ngữ chính xác và có ghi kèm tiếng Anh. Tuy nhiên: (a) một số chỗ còn mang tính mô tả hơn là phân tích (đặc biệt phần thực trạng 2.4); (b) sử dụng từ "tác động" (impact) nhiều chỗ trong khi thiết kế cắt ngang chỉ cho phép nói "mối liên hệ" (association); (c) phần đề xuất giải pháp (3.4) có giọng văn khuyến nghị chính sách hơn là giọng văn học thuật nghiên cứu. |
+| 7 | **Trích dẫn và TLTK** | 6.5 | Trích dẫn in-text nhất quán. Tuy nhiên: (a) rất nhiều nguồn đánh dấu [⚠] (cần verify) — cho thấy chưa xác minh được tất cả nguồn; (b) chưa có danh mục tài liệu tham khảo (reference list) chính thức cuối bài; (c) một số nguồn như "bài VN KT&DB" quá mơ hồ; (d) cần đối chiếu xem các số liệu được trích có chính xác so với nguồn gốc không (ví dụ: "80% lực lượng lao động" từ Eloundou et al.). |
+| 8 | **Tính khả thi** | 7.0 | Timeline 16 tuần có milestones rõ, lịch gặp GVHD 8 lần. Tuy nhiên: (a) 4 RQ + 3 giả thuyết + mixed-methods trong 16 tuần là tham vọng; (b) phỏng vấn 8-12 người từ 3 nhóm (đặc biệt nhóm HR và chuyên gia) khó tiếp cận; (c) đạt n >= 200 với mẫu thuận tiện cần phát đi phát lại nhiều đợt; (d) việc sử dụng 6 thang đo tự phát triển cần pilot test kỹ lưỡng, tốn thời gian. |
+| 9 | **Đóng góp** | 7.5 | Đóng góp lý luận: khung tích hợp đa chiều cho bối cảnh nước đang phát triển là mới và có giá trị. Đóng góp thực tiễn: đề xuất giải pháp cho 4 nhóm đối tượng là toàn diện. Tuy nhiên: (a) đóng góp bị hạn chế bởi thang đo chưa validate và mẫu thuận tiện; (b) giải pháp (mục 3.4) khá chung chung, tương tự nhiều báo cáo chính sách đã có (Pham Thi Hong Hanh et al., 2025; Forbes et al., 2025); (c) chưa có skill taxonomy cụ thể như đã hứa ở phần đóng góp. |
+| 10 | **Trình bày** | 7.0 | Sử dụng bảng biểu, sơ đồ ASCII, flow chart tốt. Format markdown nhất quán. Tuy nhiên: (a) thiếu biểu đồ minh họa (histogram, pie chart chỉ được đề cập nhưng chưa có); (b) các bảng placeholder trong Ch3 làm giảm chất lượng trình bày; (c) một số bảng quá dài (bảng thang đo 2.5.2) có thể rút gọn; (d) chưa có phụ lục (bảng hỏi, PVS guide, output SPSS). |
 
-### Tong ket diem
+### Tổng kết điểm
 
-| Tieu chi | Diem |
+| Tiêu chí | Điểm |
 |----------|------|
-| Tinh moi va cap thiet | 8.5 |
-| Tong quan tai lieu | 7.5 |
-| Khung ly thuyet | 8.0 |
-| Phuong phap nghien cuu | 7.5 |
-| Cau truc va logic | 7.5 |
-| Giong van hoc thuat | 7.0 |
-| Trich dan va TLTK | 6.5 |
-| Tinh kha thi | 7.0 |
-| Dong gop | 7.5 |
-| Trinh bay | 7.0 |
-| **DIEM TRUNG BINH** | **7.2 / 10** |
+| Tính mới và cấp thiết | 8.5 |
+| Tổng quan tài liệu | 7.5 |
+| Khung lý thuyết | 8.0 |
+| Phương pháp nghiên cứu | 7.5 |
+| Cấu trúc và logic | 7.5 |
+| Giọng văn học thuật | 7.0 |
+| Trích dẫn và TLTK | 6.5 |
+| Tính khả thi | 7.0 |
+| Đóng góp | 7.5 |
+| Trình bày | 7.0 |
+| **ĐIỂM TRUNG BÌNH** | **7.2 / 10** |
 
-**Xep loai:** Kha — Can chinh sua mot so diem truoc khi nop chinh thuc.
-
----
-
-## NHIEM VU 2: PHAN BIEN CHI TIET THEO CHUONG
-
-### Phan Mo dau
-
-**Diem manh:**
-
-1. Ly do chon de tai duoc xay dung logic va thuyet phuc, di tu boi canh quoc te → khu vuc → Viet Nam → doi tuong cu the (SV moi ra truong), voi cac so lieu minh hoa cu the tu cac nguon uy tin.
-2. 4 muc tieu cu the duoc trinh bay ro rang, lien ket chat voi 4 cau hoi nghien cuu va cac research gaps. Ma tran lien ket RQ-Gap o cuoi muc 3 the hien su tu duy co he thong.
-3. Phan dong gop moi phan biet ro giua dong gop ly luan va dong gop thuc tien, dung voi nhung gi de tai co the thuc hien.
-
-**Diem yeu:**
-
-1. Phan phuong phap (muc 5) qua dai cho mot phan mo dau — nen tom tat ngan gon hon (hien tai gan nhu lap lai nhung gi se viet o Chuong 2).
-2. Ten de tai dung tu "tac dong" (impact) nhung thiet ke nghien cuu cat ngang chi cho phep xac dinh "moi lien he" (association). Day la mau thuan co ban can duoc giai quyet hoac giai trinh.
-3. Thieu ban ve van de dao duc nghien cuu (ethical considerations): su dong thuan tham gia, bao mat thong tin, quyen rut lui — dac biet quan trong khi phong van sinh vien va nha tuyen dung.
-
-**Cau hoi phan bien:**
-
-1. "Ten de tai dung tu 'tac dong' nhung thiet ke cat ngang chi xac dinh 'tuong quan'. Ban giai thich nhu the nao ve su mau thuan nay?"
-2. "Voi 4 RQ, 3 gia thuyet, va thiet ke mixed-methods, ban da can nhac phuong an thu hep pham vi chua? Neu GVHD yeu cau chi giu 2 RQ, ban se giu nhung cau nao va tai sao?"
-3. "Ban cho rang day la 'nghien cuu dau tien tai VN' ve de tai nay. Lam sao ban chac chan chua co ai nghien cuu van de nay? Ban da search o nhung co so du lieu nao?"
-
-**De xuat cu the:**
-
-1. **Muc 5 (Phuong phap)** — Qua dai va trung lap voi Ch2 — Rut gon xuong 1 doan van, chi giu thong tin cot loi (thiet ke, co mau, cong cu chinh), de chi tiet cho Ch2.
-2. **Muc 7.2 (Dong gop thuc tien)** — Chua ro "skill taxonomy" cu the la gi — Bo sung 1-2 cau mo ta cu the hon ve bo ky nang se xac dinh, hoac dieu chinh tuyen bo cho phu hop voi nhung gi de tai thuc su lam.
-3. **Toan phan Mo dau** — Thieu ethical considerations — Them 1 muc ngan (Muc 4b hoac ghep vao Muc 4) ve cac bien phap dao duc nghien cuu (informed consent, bao mat, IRB neu co).
+**Xếp loại:** Khá — Cần chỉnh sửa một số điểm trước khi nộp chính thức.
 
 ---
 
-### Chuong 1: Co so Ly luan va Tong quan Nghien cuu
+## NHIỆM VỤ 2: PHẢN BIỆN CHI TIẾT THEO CHƯƠNG
 
-**Diem manh:**
+### Phần Mở đầu
 
-1. Cac khai niem co ban (1.1) duoc trinh bay he thong va ro rang, co phan loai cu the (vi du: 3 cap do AI, 4 nhom ky nang nghe nghiep). Viec lien ket moi khai niem voi nghien cuu cu the (Eloundou et al., Brynjolfsson et al., Portocarrero Ramos et al.) tang tinh thuyet phuc.
-2. Phan tong quan nghien cuu (1.3) duoc to chuc thanh 3 nhom ro rang (displacement, augmentation, ky nang), voi bang tong hop 10 nghien cuu rut gon (1.3.4) rat huu ich cho doc gia va hoi dong.
-3. 5 khoang trong nghien cuu (research gaps) duoc xac dinh sac net, moi gap co bang chung cu the tu cac NC truoc va lien ket truc tiep voi cau hoi nghien cuu. Day la diem thuyet phuc nhat cua chuong.
+**Điểm mạnh:**
 
-**Diem yeu:**
+1. Lý do chọn đề tài được xây dựng logic và thuyết phục, đi từ bối cảnh quốc tế → khu vực → Việt Nam → đối tượng cụ thể (SV mới ra trường), với các số liệu minh họa cụ thể từ các nguồn uy tín.
+2. 4 mục tiêu cụ thể được trình bày rõ ràng, liên kết chặt với 4 câu hỏi nghiên cứu và các research gaps. Ma trận liên kết RQ-Gap ở cuối mục 3 thể hiện sự tư duy có hệ thống.
+3. Phần đóng góp mới phân biệt rõ giữa đóng góp lý luận và đóng góp thực tiễn, đúng với những gì đề tài có thể thực hiện.
 
-1. Tong quan tai lieu chi bao gom 10 nghien cuu chinh — con han che cho mot de tai co 5 ly thuyet nen tang. Thieu cac nghien cuu ve: (a) employability models da co (vi du: CareerEDGE cua Pool & Sewell, USEM cua Yorke & Knight); (b) nghien cuu ve ky nang so (digital skills) o VN; (c) nghien cuu ve ung dung TAM trong boi canh AI va viec lam (chi de cap thoang qua o doan cuoi 1.3.2).
-2. Career Stage Theory (1.2.4) duoc trinh bay chu yeu tu 1 nguon (Bankins et al., 2024) va chi co vai tro "boi canh chung" trong bang tong hop (1.2.6). Neu chi de lam boi canh, co the khong can xep ngang hang voi 4 ly thuyet kia. Can lam ro vai tro chinh xac hoac rut xuong thanh ly thuyet bo tro.
-3. Phan mo hinh nghien cuu (1.4) lap lai nhieu noi dung tu proposal va research_design ma chua co phan tich sauHon. Cac dinh nghia thao tac (operational definitions) cua 6 bien chua du cu the — chi noi "dua tren" nguon nao, chua chi ro viec adapt nhu the nao cho boi canh VN.
+**Điểm yếu:**
 
-**Cau hoi phan bien:**
+1. Phần phương pháp (mục 5) quá dài cho một phần mở đầu — nên tóm tắt ngắn gọn hơn (hiện tại gần như lặp lại những gì sẽ viết ở Chương 2).
+2. Tên đề tài dùng từ "tác động" (impact) nhưng thiết kế nghiên cứu cắt ngang chỉ cho phép xác định "mối liên hệ" (association). Đây là mâu thuẫn cơ bản cần được giải quyết hoặc giải trình.
+3. Thiếu bàn về vấn đề đạo đức nghiên cứu (ethical considerations): sự đồng thuận tham gia, bảo mật thông tin, quyền rút lui — đặc biệt quan trọng khi phỏng vấn sinh viên và nhà tuyển dụng.
 
-1. "Ban su dung 5 ly thuyet nen tang. Lieu co the chon loc xuong 2-3 ly thuyet chinh de tang tinh tap trung khong? Ly thuyet nao la thieu nhat va tai sao?"
-2. "Gia thuyet H1 cho rang nhan thuc ve displacement co tuong quan thuan voi career readiness. Lieu nhan thuc ve mat tieu cuc (mat viec) co thuc su lam tang muc do san sang? Hay no se lam tang su lo ngai va giam san sang? Ban giai thich co che (mechanism) nhu the nao?"
-3. "Tong quan tai lieu chu yeu la cac nghien cuu tu 2023-2025. Vay cac nghien cuu nen tang truoc do (vi du: Frey & Osborne 2013 ve tu dong hoa va mat viec lam) co duoc xem xet khong? Tai sao khong/co?"
+**Câu hỏi phản biện:**
 
-**De xuat cu the:**
+1. "Tên đề tài dùng từ 'tác động' nhưng thiết kế cắt ngang chỉ xác định 'tương quan'. Bạn giải thích như thế nào về sự mâu thuẫn này?"
+2. "Với 4 RQ, 3 giả thuyết, và thiết kế mixed-methods, bạn đã cân nhắc phương án thu hẹp phạm vi chưa? Nếu GVHD yêu cầu chỉ giữ 2 RQ, bạn sẽ giữ những câu nào và tại sao?"
+3. "Bạn cho rằng đây là 'nghiên cứu đầu tiên tại VN' về đề tài này. Làm sao bạn chắc chắn chưa có ai nghiên cứu vấn đề này? Bạn đã search ở những cơ sở dữ liệu nào?"
 
-1. **Muc 1.3** — Thieu so luong TLTK — Bo sung them 5-8 nghien cuu lien quan: (a) 2-3 nghien cuu ve employability models (Pool & Sewell 2007, Yorke & Knight 2006); (b) 1-2 nghien cuu ve digital skills o VN hoac ASEAN; (c) Frey & Osborne (2013) nhu nguon goc cua cuoc tranh luan ve AI va mat viec lam; (d) 1-2 nghien cuu ve higher education va AI curriculum.
-2. **Muc 1.2.4 (Career Stage Theory)** — Vai tro trong mo hinh chua ro — Hoac nang cap thanh ly thuyet chinh (lien ket truc tiep voi 1 gia thuyet) hoac ha cap thanh "khung boi canh" va chi giu 4 ly thuyet chinh.
-3. **Muc 1.4.1 (Mo ta mo hinh)** — Dinh nghia thao tac chua du cu the — Bo sung mo ta quy trinh adapt thang do: nguon goc item (bai nao, thang do nao), cach dich va dieu chinh cho VN, va ly do them/bot item.
+**Đề xuất cụ thể:**
 
----
-
-### Chuong 2: Phuong phap Nghien cuu va Thuc trang
-
-**Diem manh:**
-
-1. Thiet ke mixed-methods duoc ly giai bang 3 ly do cu the va minh hoa bang so do quy trinh ro rang. Pipeline phan tich dinh luong 7 buoc va thematic analysis 6 buoc chi tiet, chuyen nghiep, dung chuan phan tich SPSS.
-2. Bien phap kiem soat chat luong du lieu (2.2.1) rat tot: attention check items, reverse-coded items, loai phieu < 3 phut, du phong 20-30%. Day la diem manh cho thay tu duy phuong phap nghiem tuc.
-3. Phan thang do va bien nghien cuu (2.5) trinh bay day du 28 items cua 6 bien, giup hoi dong va GVHD danh gia truc tiep chat luong cong cu do luong.
-
-**Diem yeu:**
-
-1. Phan thuc trang (2.4) chiem dung luong lon nhung dat o vi tri khong hop ly — trong chuong Phuong phap. Noi dung nay mang tinh mo ta/phan tich hien trang, phu hop hon voi Ch1 (Co so ly luan) hoac tach thanh muc rieng. Viec dat o day lam chuong Phuong phap mat tap trung va lech trong ve dung luong.
-2. Chua co muc ve dao duc nghien cuu (research ethics): khong trinh bay ve su dong thuan tham gia (informed consent), cam ket bao mat, quyen rut lui, va co che bao ve doi tuong nghien cuu. Day la thieu sot dang ke, dac biet khi phong van sinh vien va nha tuyen dung.
-3. Viec ket hop convenience sampling voi stratified sampling chua duoc giai thich ro co che: "thuan tien ket hop phan tang" cu the la lam nhu the nao? Lam sao dam bao phan bo deu giua cac nganh khi su dung mau thuan tien? Day la mau thuan logic can duoc giai trinh.
-
-**Cau hoi phan bien:**
-
-1. "Ban goi phuong phap chon mau la 'thuan tien ket hop phan tang'. Cu the, ban kiem soat phan tang (theo truong va nganh) nhu the nao khi su dung mau thuan tien? Hai phuong phap nay co mau thuan khong?"
-2. "Tat ca 6 thang do deu tu phat trien. Ban da can nhac su dung thang do da validate san (vi du: cac thang do employability cua Pool & Sewell, thang do digital literacy da chuan hoa) va adapt cho boi canh VN chua? Tai sao chon tu phat trien?"
-3. "Phan thuc trang (2.4) chu yeu trich dan so lieu tu cac bao cao va bai bao. Lieu nhung so lieu nay (vi du: '70% cong viec truyen thong se bi anh huong') da duoc kiem chung doc lap chua? Nguon goc chinh xac cua so lieu '76% DN VN khong tuyen ung vien thieu ky nang AI' la gi?"
-
-**De xuat cu the:**
-
-1. **Muc 2.4 (Thuc trang)** — Vi tri khong phu hop — Chuyen phan thuc trang sang Chuong 1 (vi du: thanh muc 1.3.5 hoac 1.4), hoac dat thanh phan rieng truoc Ch1, de Ch2 chi tap trung vao phuong phap luan.
-2. **Chuong 2 tong the** — Thieu dao duc nghien cuu — Them muc 2.1.4 "Dao duc nghien cuu" (Research Ethics) trinh bay: mau phieu dong thuan, cam ket bao mat, phe duyet tu truong (neu co), quyen rut lui, cach xu ly du lieu ca nhan.
-3. **Muc 2.1.3 (Chon mau)** — Giai thich mau thuan — Lam ro co che: (a) neu "phan tang" o day chi co nghia la co gang phan bo da nganh, nen goi la "quota sampling" thay vi "stratified"; (b) hoac giai thich cu the cach thiet ke quota cho moi nganh/truong.
+1. **Mục 5 (Phương pháp)** — Quá dài và trùng lặp với Ch2 — Rút gọn xuống 1 đoạn văn, chỉ giữ thông tin cốt lõi (thiết kế, cỡ mẫu, công cụ chính), để chi tiết cho Ch2.
+2. **Mục 7.2 (Đóng góp thực tiễn)** — Chưa rõ "skill taxonomy" cụ thể là gì — Bổ sung 1-2 câu mô tả cụ thể hơn về bộ kỹ năng sẽ xác định, hoặc điều chỉnh tuyên bố cho phù hợp với những gì đề tài thực sự làm.
+3. **Toàn phần Mở đầu** — Thiếu ethical considerations — Thêm 1 mục ngắn (Mục 4b hoặc ghép vào Mục 4) về các biện pháp đạo đức nghiên cứu (informed consent, bảo mật, IRB nếu có).
 
 ---
 
-### Chuong 3: Ket qua Nghien cuu va Thao luan
+### Chương 1: Cơ sở Lý luận và Tổng quan Nghiên cứu
 
-**Diem manh:**
+**Điểm mạnh:**
 
-1. Cau truc du kien cua ket qua dinh luong (3.1) rat chi tiet va chuyen nghiep: cac bang mau (Bang 3.1 den Bang 3.9) giup hinh dung ro cach trinh bay ket qua. Huong dan dien giai (quy uoc diem trung binh Likert) huu ich.
-2. Phan thao luan (3.3) co chieu sau: khong chi dien giai ket qua ma con doi chieu voi tung nghien cuu quoc te cu the, lien ket voi tung ly thuyet nen tang, va phan tich 3 co che tac dong da chieu. Dac biet, viec du phong ca tinh huong ket qua tuong dong va mau thuan voi TLTK (muc 3.3.4) the hien su chuan bi ky luong.
-3. De xuat giai phap (3.4) chia cho 4 nhom doi tuong cu the (SV, truong DH, DN, chinh sach), moi nhom co 3-4 giai phap, co lien ket voi ket qua nghien cuu va ly thuyet.
+1. Các khái niệm cơ bản (1.1) được trình bày hệ thống và rõ ràng, có phân loại cụ thể (ví dụ: 3 cấp độ AI, 4 nhóm kỹ năng nghề nghiệp). Việc liên kết mỗi khái niệm với nghiên cứu cụ thể (Eloundou et al., Brynjolfsson et al., Portocarrero Ramos et al.) tăng tính thuyết phục.
+2. Phần tổng quan nghiên cứu (1.3) được tổ chức thành 3 nhóm rõ ràng (displacement, augmentation, kỹ năng), với bảng tổng hợp 10 nghiên cứu rút gọn (1.3.4) rất hữu ích cho độc giả và hội đồng.
+3. 5 khoảng trống nghiên cứu (research gaps) được xác định sắc nét, mỗi gap có bằng chứng cụ thể từ các NC trước và liên kết trực tiếp với câu hỏi nghiên cứu. Đây là điểm thuyết phục nhất của chương.
 
-**Diem yeu:**
+**Điểm yếu:**
 
-1. Phan lon chuong la PLACEHOLDER — ket qua dinh luong (3.1) va dinh tinh (3.2) chua co du lieu thuc te. Dieu nay la dang hieu vi de tai dang o giai doan thiet ke, nhung lam cho viec danh gia chat luong ket qua va thao luan bi han che nghiem trong.
-2. Phan thao luan (3.3) duoc viet dua tren "ket qua ky vong" — dieu nay co rui ro lon: neu ket qua thuc te khac voi ky vong (vi du: H1 bi bac bo, hoac DIS khong tuong quan thuan voi CRD), toan bo phan thao luan se phai viet lai. Can co ke hoach B cho tinh huong gia thuyet bi bac bo.
-3. De xuat giai phap (3.4) kha chung chung va tuong tu nhu cac bao cao chinh sach da co (Pham Thi Hong Hanh et al., 2025; Forbes et al., 2025). Thieu tinh "evidence-based" tu chinh ket qua nghien cuu (vi chua co ket qua). Can lam ro phan nao la de xuat tu ket qua de tai, phan nao la tong hop tu TLTK.
+1. Tổng quan tài liệu chỉ bao gồm 10 nghiên cứu chính — còn hạn chế cho một đề tài có 5 lý thuyết nền tảng. Thiếu các nghiên cứu về: (a) employability models đã có (ví dụ: CareerEDGE của Pool & Sewell, USEM của Yorke & Knight); (b) nghiên cứu về kỹ năng số (digital skills) ở VN; (c) nghiên cứu về ứng dụng TAM trong bối cảnh AI và việc làm (chỉ đề cập thoáng qua ở đoạn cuối 1.3.2).
+2. Career Stage Theory (1.2.4) được trình bày chủ yếu từ 1 nguồn (Bankins et al., 2024) và chỉ có vai trò "bối cảnh chung" trong bảng tổng hợp (1.2.6). Nếu chỉ để làm bối cảnh, có thể không cần xếp ngang hàng với 4 lý thuyết kia. Cần làm rõ vai trò chính xác hoặc rút xuống thành lý thuyết bổ trợ.
+3. Phần mô hình nghiên cứu (1.4) lặp lại nhiều nội dung từ proposal và research_design mà chưa có phân tích sâu hơn. Các định nghĩa thao tác (operational definitions) của 6 biến chưa đủ cụ thể — chỉ nói "dựa trên" nguồn nào, chưa chỉ rõ việc adapt như thế nào cho bối cảnh VN.
 
-**Cau hoi phan bien:**
+**Câu hỏi phản biện:**
 
-1. "Neu gia thuyet H1 bi bac bo — tuc la nhan thuc ve AI displacement khong co tuong quan thuan ma co tuong quan nghich voi career readiness — ban se giai thich nhu the nao? Ban co ke hoach B cho phan thao luan khong?"
-2. "Cac giai phap ban de xuat (3.4) co gi khac biet so voi nhung gi da duoc de xuat trong bao cao cua ILO (2023), Forbes et al. (2025), va Pham Thi Hong Hanh et al. (2025)? Dong gop rieng cua de tai la gi?"
-3. "Viec trich dan tieu bieu trong phan dinh tinh (3.2) hien la 'mau'. Lieu ban da co ke hoach cu the de dam bao tinh chinh xac va trung thuc khi trich dan thuc te chua? Lam sao tranh viec chon trich dan theo huong xac nhan (confirmation bias)?"
+1. "Bạn sử dụng 5 lý thuyết nền tảng. Liệu có thể chọn lọc xuống 2-3 lý thuyết chính để tăng tính tập trung không? Lý thuyết nào là thiếu nhất và tại sao?"
+2. "Giả thuyết H1 cho rằng nhận thức về displacement có tương quan thuận với career readiness. Liệu nhận thức về mặt tiêu cực (mất việc) có thực sự làm tăng mức độ sẵn sàng? Hay nó sẽ làm tăng sự lo ngại và giảm sẵn sàng? Bạn giải thích cơ chế (mechanism) như thế nào?"
+3. "Tổng quan tài liệu chủ yếu là các nghiên cứu từ 2023-2025. Vậy các nghiên cứu nền tảng trước đó (ví dụ: Frey & Osborne 2013 về tự động hóa và mất việc làm) có được xem xét không? Tại sao không/có?"
 
-**De xuat cu the:**
+**Đề xuất cụ thể:**
 
-1. **Muc 3.3 (Thao luan)** — Chua co ke hoach B — Them 1 doan o dau muc 3.3 trinh bay ke hoach xu ly khi gia thuyet bi bac bo: giai thich cac kich ban co the (H1 bac bo, H2 bac bo, H3 khong co hieu ung dieu tiet), cach dien giai va doi chieu voi TLTK trong moi kich ban.
-2. **Muc 3.4 (De xuat giai phap)** — Qua chung chung — Sau khi co ket qua thuc te, can viet lai de lien ket chat voi phat hien cu the (vi du: "Ket qua cho thay SKG o muc 3.8/5, trong do ky nang X va Y thieu hut nhat, do do khuyen nghi truong DH uu tien dao tao ky nang X, Y").
-3. **Muc 3.1 (Ket qua dinh luong)** — Can bo sung phan tich gia dinh hoi quy — Trong cau truc du kien, them bang/bieu do kiem tra multicollinearity (ma tran tuong quan giua cac bien doc lap), normality (histogram phan du), va heteroscedasticity (scatter plot) de dam bao tinh vung chac cua mo hinh.
-
----
-
-### Ket luan va Kien nghi
-
-**Diem manh:**
-
-1. Tom tat ket qua theo tung RQ va tung gia thuyet ro rang, co he thong. Doc gia co the nam bat nhanh cac phat hien chinh ma khong can doc lai toan bai.
-2. 5 han che duoc nhan dien trung thuc va cu the (mau thuan tien, thiet ke cat ngang, thang do tu phat trien, self-reported data, pham vi tham vong). Day la diem duoc hoi dong danh gia cao vi the hien su trung thuc hoc thuat.
-3. 5 kien nghi NC tuong lai co kha nang thuc hien va lien ket truc tiep voi cac han che da nhan dien. Dac biet, de xuat ve longitudinal study va behavioral data la phu hop va co gia tri.
-
-**Diem yeu:**
-
-1. Phan ket luan van dung ngon ngu "tac dong" (impact) du han che thu hai da chi ra chi co the noi "moi lien he" (association). Can nhat quan giua nhan dien han che va ngon ngu su dung.
-2. Thieu phan phan tich muc do hoan thanh muc tieu: 4 muc tieu cu the da dat duoc o muc nao? RQ nao duoc tra loi day du, RQ nao chi tra loi mot phan? Diem nay giup hoi dong danh gia muc do hoan thanh cua de tai.
-3. Kien nghi thuc tien (2.1) kha chung chung, lap lai nhieu noi dung tu muc 3.4 (de xuat giai phap). Can rut gon va chi giu nhung kien nghi moi hoac cu the hoa hon so voi 3.4.
-
-**Cau hoi phan bien:**
-
-1. "Ban noi de tai 'gop phan cung cap khung phan tich da chieu va bang chung thuc nghiem ban dau'. Tu 'ban dau' o day co nghia la gi? Lieu ket qua co du vung chac de dua ra cac kien nghi chinh sach khong?"
-2. "Han che thu hai noi khong the khang dinh quan he nhan qua, nhung ten de tai va nhieu cho trong bai van dung tu 'tac dong'. Ban co de xuat dieu chinh ten de tai khong?"
-
-**De xuat cu the:**
-
-1. **Muc 1.1 (Tom tat ket qua)** — Dung "tac dong" khong nhat quan voi han che — Thay the cac tu "tac dong" bang "moi lien he" hoac "tuong quan" trong phan ket luan, dong bo voi phan han che da trinh bay.
-2. **Muc 1.2 (Dong gop)** — Thieu phan tu danh gia muc do hoan thanh — Them 1 doan sau 1.1 tieu de "Muc do hoan thanh muc tieu" danh gia ngan gon viec hoan thanh tung muc tieu cu the.
-3. **Muc 2.1 (Kien nghi thuc tien)** — Trung lap voi 3.4 — Rut gon, chi giu nhung kien nghi chot nhat (1 cho moi nhom doi tuong, moi kien nghi 1-2 cau), va them cau dan "Chi tiet giai phap da duoc trinh bay tai muc 3.4".
+1. **Mục 1.3** — Thiếu số lượng TLTK — Bổ sung thêm 5-8 nghiên cứu liên quan: (a) 2-3 nghiên cứu về employability models (Pool & Sewell 2007, Yorke & Knight 2006); (b) 1-2 nghiên cứu về digital skills ở VN hoặc ASEAN; (c) Frey & Osborne (2013) như nguồn gốc của cuộc tranh luận về AI và mất việc làm; (d) 1-2 nghiên cứu về higher education và AI curriculum.
+2. **Mục 1.2.4 (Career Stage Theory)** — Vai trò trong mô hình chưa rõ — Hoặc nâng cấp thành lý thuyết chính (liên kết trực tiếp với 1 giả thuyết) hoặc hạ cấp thành "khung bối cảnh" và chỉ giữ 4 lý thuyết chính.
+3. **Mục 1.4.1 (Mô tả mô hình)** — Định nghĩa thao tác chưa đủ cụ thể — Bổ sung mô tả quy trình adapt thang đo: nguồn gốc item (bài nào, thang đo nào), cách dịch và điều chỉnh cho VN, và lý do thêm/bớt item.
 
 ---
 
-## NHIEM VU 3: KIEM TRA LOGIC NGHIEN CUU
+### Chương 2: Phương pháp Nghiên cứu và Thực trạng
 
-### 3.1. RQ → Phuong phap → Ket qua
+**Điểm mạnh:**
 
-| RQ | Phuong phap da dung | Ket qua tra loi RQ? | Nhan xet |
+1. Thiết kế mixed-methods được lý giải bằng 3 lý do cụ thể và minh họa bằng sơ đồ quy trình rõ ràng. Pipeline phân tích định lượng 7 bước và thematic analysis 6 bước chi tiết, chuyên nghiệp, đúng chuẩn phân tích SPSS.
+2. Biện pháp kiểm soát chất lượng dữ liệu (2.2.1) rất tốt: attention check items, reverse-coded items, loại phiếu < 3 phút, dự phòng 20-30%. Đây là điểm mạnh cho thấy tư duy phương pháp nghiêm túc.
+3. Phần thang đo và biến nghiên cứu (2.5) trình bày đầy đủ 28 items của 6 biến, giúp hội đồng và GVHD đánh giá trực tiếp chất lượng công cụ đo lường.
+
+**Điểm yếu:**
+
+1. Phần thực trạng (2.4) chiếm dung lượng lớn nhưng đặt ở vị trí không hợp lý — trong chương Phương pháp. Nội dung này mang tính mô tả/phân tích hiện trạng, phù hợp hơn với Ch1 (Cơ sở lý luận) hoặc tách thành mục riêng. Việc đặt ở đây làm chương Phương pháp mất tập trung và lệch trọng về dung lượng.
+2. Chưa có mục về đạo đức nghiên cứu (research ethics): không trình bày về sự đồng thuận tham gia (informed consent), cam kết bảo mật, quyền rút lui, và cơ chế bảo vệ đối tượng nghiên cứu. Đây là thiếu sót đáng kể, đặc biệt khi phỏng vấn sinh viên và nhà tuyển dụng.
+3. Việc kết hợp convenience sampling với stratified sampling chưa được giải thích rõ cơ chế: "thuận tiện kết hợp phân tầng" cụ thể là làm như thế nào? Làm sao đảm bảo phân bổ đều giữa các ngành khi sử dụng mẫu thuận tiện? Đây là mâu thuẫn logic cần được giải trình.
+
+**Câu hỏi phản biện:**
+
+1. "Bạn gọi phương pháp chọn mẫu là 'thuận tiện kết hợp phân tầng'. Cụ thể, bạn kiểm soát phân tầng (theo trường và ngành) như thế nào khi sử dụng mẫu thuận tiện? Hai phương pháp này có mâu thuẫn không?"
+2. "Tất cả 6 thang đo đều tự phát triển. Bạn đã cân nhắc sử dụng thang đo đã validate sẵn (ví dụ: các thang đo employability của Pool & Sewell, thang đo digital literacy đã chuẩn hóa) và adapt cho bối cảnh VN chưa? Tại sao chọn tự phát triển?"
+3. "Phần thực trạng (2.4) chủ yếu trích dẫn số liệu từ các báo cáo và bài báo. Liệu những số liệu này (ví dụ: '70% công việc truyền thống sẽ bị ảnh hưởng') đã được kiểm chứng độc lập chưa? Nguồn gốc chính xác của số liệu '76% DN VN không tuyển ứng viên thiếu kỹ năng AI' là gì?"
+
+**Đề xuất cụ thể:**
+
+1. **Mục 2.4 (Thực trạng)** — Vị trí không phù hợp — Chuyển phần thực trạng sang Chương 1 (ví dụ: thành mục 1.3.5 hoặc 1.4), hoặc đặt thành phần riêng trước Ch1, để Ch2 chỉ tập trung vào phương pháp luận.
+2. **Chương 2 tổng thể** — Thiếu đạo đức nghiên cứu — Thêm mục 2.1.4 "Đạo đức nghiên cứu" (Research Ethics) trình bày: mẫu phiếu đồng thuận, cam kết bảo mật, phê duyệt từ trường (nếu có), quyền rút lui, cách xử lý dữ liệu cá nhân.
+3. **Mục 2.1.3 (Chọn mẫu)** — Giải thích mâu thuẫn — Làm rõ cơ chế: (a) nếu "phân tầng" ở đây chỉ có nghĩa là cố gắng phân bổ đa ngành, nên gọi là "quota sampling" thay vì "stratified"; (b) hoặc giải thích cụ thể cách thiết kế quota cho mỗi ngành/trường.
+
+---
+
+### Chương 3: Kết quả Nghiên cứu và Thảo luận
+
+**Điểm mạnh:**
+
+1. Cấu trúc dự kiến của kết quả định lượng (3.1) rất chi tiết và chuyên nghiệp: các bảng mẫu (Bảng 3.1 đến Bảng 3.9) giúp hình dung rõ cách trình bày kết quả. Hướng dẫn diễn giải (quy ước điểm trung bình Likert) hữu ích.
+2. Phần thảo luận (3.3) có chiều sâu: không chỉ diễn giải kết quả mà còn đối chiếu với từng nghiên cứu quốc tế cụ thể, liên kết với từng lý thuyết nền tảng, và phân tích 3 cơ chế tác động đa chiều. Đặc biệt, việc dự phòng cả tình huống kết quả tương đồng và mâu thuẫn với TLTK (mục 3.3.4) thể hiện sự chuẩn bị kỹ lưỡng.
+3. Đề xuất giải pháp (3.4) chia cho 4 nhóm đối tượng cụ thể (SV, trường ĐH, DN, chính sách), mỗi nhóm có 3-4 giải pháp, có liên kết với kết quả nghiên cứu và lý thuyết.
+
+**Điểm yếu:**
+
+1. Phần lớn chương là PLACEHOLDER — kết quả định lượng (3.1) và định tính (3.2) chưa có dữ liệu thực tế. Điều này là dễ hiểu vì đề tài đang ở giai đoạn thiết kế, nhưng làm cho việc đánh giá chất lượng kết quả và thảo luận bị hạn chế nghiêm trọng.
+2. Phần thảo luận (3.3) được viết dựa trên "kết quả kỳ vọng" — điều này có rủi ro lớn: nếu kết quả thực tế khác với kỳ vọng (ví dụ: H1 bị bác bỏ, hoặc DIS không tương quan thuận với CRD), toàn bộ phần thảo luận sẽ phải viết lại. Cần có kế hoạch B cho tình huống giả thuyết bị bác bỏ.
+3. Đề xuất giải pháp (3.4) khá chung chung và tương tự như các báo cáo chính sách đã có (Pham Thi Hong Hanh et al., 2025; Forbes et al., 2025). Thiếu tính "evidence-based" từ chính kết quả nghiên cứu (vì chưa có kết quả). Cần làm rõ phần nào là đề xuất từ kết quả đề tài, phần nào là tổng hợp từ TLTK.
+
+**Câu hỏi phản biện:**
+
+1. "Nếu giả thuyết H1 bị bác bỏ — tức là nhận thức về AI displacement không có tương quan thuận mà có tương quan nghịch với career readiness — bạn sẽ giải thích như thế nào? Bạn có kế hoạch B cho phần thảo luận không?"
+2. "Các giải pháp bạn đề xuất (3.4) có gì khác biệt so với những gì đã được đề xuất trong báo cáo của ILO (2023), Forbes et al. (2025), và Pham Thi Hong Hanh et al. (2025)? Đóng góp riêng của đề tài là gì?"
+3. "Việc trích dẫn tiêu biểu trong phần định tính (3.2) hiện là 'mẫu'. Liệu bạn đã có kế hoạch cụ thể để đảm bảo tính chính xác và trung thực khi trích dẫn thực tế chưa? Làm sao tránh việc chọn trích dẫn theo hướng xác nhận (confirmation bias)?"
+
+**Đề xuất cụ thể:**
+
+1. **Mục 3.3 (Thảo luận)** — Chưa có kế hoạch B — Thêm 1 đoạn ở đầu mục 3.3 trình bày kế hoạch xử lý khi giả thuyết bị bác bỏ: giải thích các kịch bản có thể (H1 bác bỏ, H2 bác bỏ, H3 không có hiệu ứng điều tiết), cách diễn giải và đối chiếu với TLTK trong mỗi kịch bản.
+2. **Mục 3.4 (Đề xuất giải pháp)** — Quá chung chung — Sau khi có kết quả thực tế, cần viết lại để liên kết chặt với phát hiện cụ thể (ví dụ: "Kết quả cho thấy SKG ở mức 3.8/5, trong đó kỹ năng X và Y thiếu hụt nhất, do đó khuyến nghị trường ĐH ưu tiên đào tạo kỹ năng X, Y").
+3. **Mục 3.1 (Kết quả định lượng)** — Cần bổ sung phân tích giả định hồi quy — Trong cấu trúc dự kiến, thêm bảng/biểu đồ kiểm tra multicollinearity (ma trận tương quan giữa các biến độc lập), normality (histogram phần dư), và heteroscedasticity (scatter plot) để đảm bảo tính vững chắc của mô hình.
+
+---
+
+### Kết luận và Kiến nghị
+
+**Điểm mạnh:**
+
+1. Tóm tắt kết quả theo từng RQ và từng giả thuyết rõ ràng, có hệ thống. Độc giả có thể nắm bắt nhanh các phát hiện chính mà không cần đọc lại toàn bài.
+2. 5 hạn chế được nhận diện trung thực và cụ thể (mẫu thuận tiện, thiết kế cắt ngang, thang đo tự phát triển, self-reported data, phạm vi tham vọng). Đây là điểm được hội đồng đánh giá cao vì thể hiện sự trung thực học thuật.
+3. 5 kiến nghị NC tương lai có khả năng thực hiện và liên kết trực tiếp với các hạn chế đã nhận diện. Đặc biệt, đề xuất về longitudinal study và behavioral data là phù hợp và có giá trị.
+
+**Điểm yếu:**
+
+1. Phần kết luận vẫn dùng ngôn ngữ "tác động" (impact) dù hạn chế thứ hai đã chỉ ra chỉ có thể nói "mối liên hệ" (association). Cần nhất quán giữa nhận diện hạn chế và ngôn ngữ sử dụng.
+2. Thiếu phần phân tích mức độ hoàn thành mục tiêu: 4 mục tiêu cụ thể đã đạt được ở mức nào? RQ nào được trả lời đầy đủ, RQ nào chỉ trả lời một phần? Điểm này giúp hội đồng đánh giá mức độ hoàn thành của đề tài.
+3. Kiến nghị thực tiễn (2.1) khá chung chung, lặp lại nhiều nội dung từ mục 3.4 (đề xuất giải pháp). Cần rút gọn và chỉ giữ những kiến nghị mới hoặc cụ thể hóa hơn so với 3.4.
+
+**Câu hỏi phản biện:**
+
+1. "Bạn nói đề tài 'góp phần cung cấp khung phân tích đa chiều và bằng chứng thực nghiệm ban đầu'. Từ 'ban đầu' ở đây có nghĩa là gì? Liệu kết quả có đủ vững chắc để đưa ra các kiến nghị chính sách không?"
+2. "Hạn chế thứ hai nói không thể khẳng định quan hệ nhân quả, nhưng tên đề tài và nhiều chỗ trong bài vẫn dùng từ 'tác động'. Bạn có đề xuất điều chỉnh tên đề tài không?"
+
+**Đề xuất cụ thể:**
+
+1. **Mục 1.1 (Tóm tắt kết quả)** — Dùng "tác động" không nhất quán với hạn chế — Thay thế các từ "tác động" bằng "mối liên hệ" hoặc "tương quan" trong phần kết luận, đồng bộ với phần hạn chế đã trình bày.
+2. **Mục 1.2 (Đóng góp)** — Thiếu phần tự đánh giá mức độ hoàn thành — Thêm 1 đoạn sau 1.1 tiêu đề "Mức độ hoàn thành mục tiêu" đánh giá ngắn gọn việc hoàn thành từng mục tiêu cụ thể.
+3. **Mục 2.1 (Kiến nghị thực tiễn)** — Trùng lặp với 3.4 — Rút gọn, chỉ giữ những kiến nghị chốt nhất (1 cho mỗi nhóm đối tượng, mỗi kiến nghị 1-2 câu), và thêm câu dẫn "Chi tiết giải pháp đã được trình bày tại mục 3.4".
+
+---
+
+## NHIỆM VỤ 3: KIỂM TRA LOGIC NGHIÊN CỨU
+
+### 3.1. RQ → Phương pháp → Kết quả
+
+| RQ | Phương pháp đã dùng | Kết quả trả lời RQ? | Nhận xét |
 |----|---------------------|---------------------|----------|
-| **RQ1:** AI tac dong nhu the nao den co hoi viec lam cua SV (displacement + augmentation)? | Dinh luong: thang do DIS (5 items) + AUG (5 items), thong ke mo ta, t-test, ANOVA. Dinh tinh: PVS voi 3 nhom (chu de 1 + 2). | Mot phan | Phan dinh luong chi do luong nhan thuc ve displacement/augmentation, khong phai tac dong thuc te den co hoi viec lam. Cau hoi hoi "tac dong nhu the nao" nhung phuong phap chi do "nhan thuc nhu the nao". Can dieu chinh ten RQ hoac bo sung phuong phap (vi du: du lieu tuyen dung thuc te). |
-| **RQ2:** Khoang cach ky nang lon den muc nao? | Dinh luong: thang do SKG (5 items), thong ke mo ta. Dinh tinh: PVS so sanh 3 nhom (chu de 3). | Mot phan | Do luong "cam nhan" ve khoang cach ky nang (self-perceived skill gap), khong phai khoang cach thuc te. De tra loi day du, can them: (a) danh sach ky nang cu the thi truong yeu cau vs. ky nang duoc dao tao; (b) du lieu tu nha tuyen dung ve ky nang thieu hut cu the. Phong van co the bu dap phan nao nhung phu thuoc vao chat luong cau hoi. |
-| **RQ3:** Nhung yeu to nao anh huong den career readiness? | Dinh luong: hoi quy da bien (DIS + AUG + SKG → CRD) + hoi quy dieu tiet (AIC x MUL → CRD). Dinh tinh: PVS (chu de 4, 5, 6). | Co | Phuong phap phu hop voi cau hoi. Hoi quy da bien va dieu tiet cho phep xac dinh cac yeu to anh huong va muc do anh huong. Diem can luu y: chi xac dinh "tuong quan" chu khong phai "tac dong" (do thiet ke cat ngang). |
-| **RQ4:** Giai phap nao giup SV phat trien ky nang? | Dinh tinh: thematic analysis tu 3 nhom PVS (chu de 4, 5, 6). Tong hop tu ket qua dinh luong. | Mot phan | Phuong phap phu hop (dinh tinh la chinh cho cau hoi ung dung). Tuy nhien, giai phap hien tai (3.4) kha chung chung va tuong tu bao cao chinh sach da co. Can dam bao giai phap xuat phat tu du lieu thuc te cua de tai, khong phai tu TLTK. |
+| **RQ1:** AI tác động như thế nào đến cơ hội việc làm của SV (displacement + augmentation)? | Định lượng: thang đo DIS (5 items) + AUG (5 items), thống kê mô tả, t-test, ANOVA. Định tính: PVS với 3 nhóm (chủ đề 1 + 2). | Một phần | Phần định lượng chỉ đo lường nhận thức về displacement/augmentation, không phải tác động thực tế đến cơ hội việc làm. Câu hỏi hỏi "tác động như thế nào" nhưng phương pháp chỉ đo "nhận thức như thế nào". Cần điều chỉnh tên RQ hoặc bổ sung phương pháp (ví dụ: dữ liệu tuyển dụng thực tế). |
+| **RQ2:** Khoảng cách kỹ năng lớn đến mức nào? | Định lượng: thang đo SKG (5 items), thống kê mô tả. Định tính: PVS so sánh 3 nhóm (chủ đề 3). | Một phần | Đo lường "cảm nhận" về khoảng cách kỹ năng (self-perceived skill gap), không phải khoảng cách thực tế. Để trả lời đầy đủ, cần thêm: (a) danh sách kỹ năng cụ thể thị trường yêu cầu vs. kỹ năng được đào tạo; (b) dữ liệu từ nhà tuyển dụng về kỹ năng thiếu hụt cụ thể. Phỏng vấn có thể bù đắp phần nào nhưng phụ thuộc vào chất lượng câu hỏi. |
+| **RQ3:** Những yếu tố nào ảnh hưởng đến career readiness? | Định lượng: hồi quy đa biến (DIS + AUG + SKG → CRD) + hồi quy điều tiết (AIC x MUL → CRD). Định tính: PVS (chủ đề 4, 5, 6). | Có | Phương pháp phù hợp với câu hỏi. Hồi quy đa biến và điều tiết cho phép xác định các yếu tố ảnh hưởng và mức độ ảnh hưởng. Điểm cần lưu ý: chỉ xác định "tương quan" chứ không phải "tác động" (do thiết kế cắt ngang). |
+| **RQ4:** Giải pháp nào giúp SV phát triển kỹ năng? | Định tính: thematic analysis từ 3 nhóm PVS (chủ đề 4, 5, 6). Tổng hợp từ kết quả định lượng. | Một phần | Phương pháp phù hợp (định tính là chính cho câu hỏi ứng dụng). Tuy nhiên, giải pháp hiện tại (3.4) khá chung chung và tương tự báo cáo chính sách đã có. Cần đảm bảo giải pháp xuất phát từ dữ liệu thực tế của đề tài, không phải từ TLTK. |
 
-**Nhan xet tong the:** RQ3 duoc phuong phap ho tro tot nhat. RQ1 va RQ2 co khoang cach giua "hoi gi" (tac dong thuc te, khoang cach thuc te) va "do gi" (nhan thuc tu bao cao). Can dieu chinh cach dat cau hoi hoac bo sung phuong phap.
+**Nhận xét tổng thể:** RQ3 được phương pháp hỗ trợ tốt nhất. RQ1 và RQ2 có khoảng cách giữa "hỏi gì" (tác động thực tế, khoảng cách thực tế) và "đo gì" (nhận thức tự báo cáo). Cần điều chỉnh cách đặt câu hỏi hoặc bổ sung phương pháp.
 
-### 3.2. Gia thuyet → Kiem dinh → Ket luan
+### 3.2. Giả thuyết → Kiểm định → Kết luận
 
-| Gia thuyet | Kiem dinh | Ket luan hop ly? | Ghi chu |
+| Giả thuyết | Kiểm định | Kết luận hợp lý? | Ghi chú |
 |------------|-----------|------------------|---------|
-| **H1:** DIS + AUG → CRD (+) | Hoi quy da bien, Beta chuan hoa, p < 0.05 | Can xem xet | Logic cua H1 can lam ro: viec nhan thuc rang AI "thay the" cong viec (DIS) co thuc su lam tang san sang nghe nghiep? Co the lap luan rang: nhan thuc ve moi de doa → dong luc chuẩn bi → san sang hon. Nhung cung co the: nhan thuc de doa → lo ngai → giam san sang. Ky vong Beta(DIS) > 0 can co so ly thuyet vung chac hon. |
-| **H2:** SKG → CRD (-) | Hoi quy da bien, Beta chuan hoa, p < 0.05 | Co | Logic hop ly va ro rang: khoang cach ky nang lon → cam thay thieu san sang. SBTC ho tro truc tiep. Day la gia thuyet co co so ly thuyet vung nhat. |
-| **H3:** AIC → CRD (+), dieu tiet boi MUL | Hoi quy dieu tiet 3 buoc, Delta R², p < 0.05 | Co, can luu y | Logic hop ly: nang luc AI cao → san sang hon, va dieu nay manh hon khi hieu biet da chieu. Tuy nhien: (a) can dam bao AIC va MUL khong co multicollinearity qua cao (nguoi hieu da chieu thuong cung co nang luc AI cao); (b) cach do MUL (4 items) co phan biet duoc voi DIS + AUG khong? (van de discriminant validity). |
+| **H1:** DIS + AUG → CRD (+) | Hồi quy đa biến, Beta chuẩn hóa, p < 0.05 | Cần xem xét | Logic của H1 cần làm rõ: việc nhận thức rằng AI "thay thế" công việc (DIS) có thực sự làm tăng sẵn sàng nghề nghiệp? Có thể lập luận rằng: nhận thức về mối đe dọa → động lực chuẩn bị → sẵn sàng hơn. Nhưng cũng có thể: nhận thức đe dọa → lo ngại → giảm sẵn sàng. Kỳ vọng Beta(DIS) > 0 cần cơ sở lý thuyết vững chắc hơn. |
+| **H2:** SKG → CRD (-) | Hồi quy đa biến, Beta chuẩn hóa, p < 0.05 | Có | Logic hợp lý và rõ ràng: khoảng cách kỹ năng lớn → cảm thấy thiếu sẵn sàng. SBTC hỗ trợ trực tiếp. Đây là giả thuyết có cơ sở lý thuyết vững nhất. |
+| **H3:** AIC → CRD (+), điều tiết bởi MUL | Hồi quy điều tiết 3 bước, Delta R², p < 0.05 | Có, cần lưu ý | Logic hợp lý: năng lực AI cao → sẵn sàng hơn, và điều này mạnh hơn khi hiểu biết đa chiều. Tuy nhiên: (a) cần đảm bảo AIC và MUL không có multicollinearity quá cao (người hiểu đa chiều thường cũng có năng lực AI cao); (b) cách đo MUL (4 items) có phân biệt được với DIS + AUG không? (vấn đề discriminant validity). |
 
-### 3.3. Tinh nhat quan
+### 3.3. Tính nhất quán
 
-- [x] **Mo dau khop voi ket luan?** — Co. Muc tieu, RQ, gia thuyet duoc tom tat day du o Ket luan. Dong gop duoc nhac lai nhat quan. Tuy nhien, ngon ngu chua nhat quan ("tac dong" vs. "moi lien he").
+- [x] **Mở đầu khớp với kết luận?** — Có. Mục tiêu, RQ, giả thuyết được tóm tắt đầy đủ ở Kết luận. Đóng góp được nhắc lại nhất quán. Tuy nhiên, ngôn ngữ chưa nhất quán ("tác động" vs. "mối liên hệ").
 
-- [x] **Muc tieu → RQ → Ket qua co tuyen tinh?** — Co, voi bao luu. 4 muc tieu → 4 RQ → ket qua Ch3. Tuy nhien, muc tieu 1 va RQ1 hoi "tac dong" nhung ket qua chi do "nhan thuc" — can dieu chinh cho nhat quan.
+- [x] **Mục tiêu → RQ → Kết quả có tuyến tính?** — Có, với bảo lưu. 4 mục tiêu → 4 RQ → kết quả Ch3. Tuy nhiên, mục tiêu 1 và RQ1 hỏi "tác động" nhưng kết quả chỉ đo "nhận thức" — cần điều chỉnh cho nhất quán.
 
-- [x] **Phuong phap mo ta o Ch2 khop voi ket qua Ch3?** — Co. Pipeline 7 buoc SPSS o Ch2 tuong ung voi cac bang ket qua o Ch3 (Alpha, EFA, hoi quy). Thematic analysis 6 buoc tuong ung voi cac chu de o 3.2. Nhat quan tot.
+- [x] **Phương pháp mô tả ở Ch2 khớp với kết quả Ch3?** — Có. Pipeline 7 bước SPSS ở Ch2 tương ứng với các bảng kết quả ở Ch3 (Alpha, EFA, hồi quy). Thematic analysis 6 bước tương ứng với các chủ đề ở 3.2. Nhất quán tốt.
 
-- [ ] **Thang do khop voi bien trong mo hinh?** — Can kiem tra. 6 bien trong mo hinh (DIS, AUG, SKG, AIC, CRD, MUL) khop voi 6 thang do da thiet ke (28 items). Tuy nhien, bien MUL (4 items) do "nhan thuc toan dien" co kha nang trung lap voi DIS + AUG (vi nguoi nhan thuc da chieu la nguoi hieu ca DIS va AUG). Can kiem tra discriminant validity bang EFA.
+- [ ] **Thang đo khớp với biến trong mô hình?** — Cần kiểm tra. 6 biến trong mô hình (DIS, AUG, SKG, AIC, CRD, MUL) khớp với 6 thang đo đã thiết kế (28 items). Tuy nhiên, biến MUL (4 items) đo "nhận thức toàn diện" có khả năng trùng lặp với DIS + AUG (vì người nhận thức đa chiều là người hiểu cả DIS và AUG). Cần kiểm tra discriminant validity bằng EFA.
 
-- [ ] **De xuat giai phap dua tren ket qua (khong "roi tu troi")?** — Chua dam bao. Hien tai giai phap (3.4) duoc viet dua tren "ket qua ky vong" va TLTK, chua dua tren du lieu thuc te. Sau khi co ket qua, can viet lai de lien ket chat voi phat hien cu the.
-
----
-
-## NHIEM VU 5: MO PHONG 10 CAU HOI HOI DONG
-
-### Cau hoi ve ly thuyet (3 cau)
-
-**Cau 1:** "De tai su dung 5 ly thuyet nen tang — so luong nay co qua nhieu cho mot de tai NCKH cap truong khong? Neu hoi dong yeu cau ban chi giu 2 ly thuyet chinh, ban se chon nhung ly thuyet nao va tai sao?"
-
-*Goi y tra loi:* Thua hoi dong, 5 ly thuyet duoc tich hop de tao khung phan tich da chieu — day la dong gop ly luan cua de tai. Tuy nhien, neu can chon 2 ly thuyet chinh, em se giu: (1) Task-based Framework — vi no la nen tang cho viec phan tich tac dong AI o cap do nhiem vu, truc tiep phuc vu khung da chieu; (2) SBTC — vi no giai thich truc tiep moi quan he giua khoang cach ky nang va co hoi viec lam, lien ket voi H2. Cac ly thuyet con lai (Human Capital, Career Stage, Augmentation vs. Automation) dong vai tro bo tro va boi canh hoa.
-
-**Cau 2:** "Gia thuyet H1 cho rang nhan thuc ve AI displacement (mat viec) co tuong quan thuan voi career readiness. Dieu nay co hoi phan truc giac (counter-intuitive) khong? Tai sao nhan biet rang minh co the mat viec lai lam tang muc do san sang?"
-
-*Goi y tra loi:* Thua hoi dong, day la cau hoi rat hay. Co che ly giai la: theo Human Capital Theory, nhan thuc ve de doa (threat awareness) la buoc dau cua dong luc dau tu. Khi sinh vien nhan thuc ro AI co the thay the nhiem vu, ho se chu dong chuan bi (hoc ky nang moi, tim hieu thi truong). Tuong tu viec biet co bao thi chuan bi dam tot hon. Tuy nhien, em cung thua nhan: co kha nang DIS co tac dong phi tuyen (U-nguoc) — muc do nhan thuc trung binh thi dong luc cao nhat, muc do qua cao thi lo ngai ap dao dong luc. Neu H1-phan DIS bi bac bo, em se giai thich theo huong nay.
-
-**Cau 3:** "Bien MUL (nhan thuc da chieu) do luong 'hieu rang AI vua thay the vua ho tro'. Dieu nay co trung lap (overlap) voi viec da do DIS va AUG rieng biet khong? Lam sao phan biet MUL voi DIS + AUG?"
-
-*Goi y tra loi:* Thua hoi dong, DIS va AUG do luong muc do nhan thuc ve tung chieu rieng le (ban tin rang AI thay the; ban tin rang AI ho tro). MUL do luong kha nang tich hop — khong phai "ban tin bao nhieu" ma la "ban co the nhin nhan dong thoi va phan tich theo tinh huong cu the khong." Vi du: MUL4 hoi "co the phan tich duoc nhiem vu nao AI lam thay, nhiem vu nao can con nguoi" — day la ky nang phan tich, khong chi la nhan thuc. Tuy nhien, em thua nhan day la rui ro ve discriminant validity va se kiem tra bang EFA — neu MUL tai len cung nhan to voi DIS hoac AUG, se can xem xet lai thang do.
+- [ ] **Đề xuất giải pháp dựa trên kết quả (không "rơi từ trời")?** — Chưa đảm bảo. Hiện tại giải pháp (3.4) được viết dựa trên "kết quả kỳ vọng" và TLTK, chưa dựa trên dữ liệu thực tế. Sau khi có kết quả, cần viết lại để liên kết chặt với phát hiện cụ thể.
 
 ---
 
-### Cau hoi ve phuong phap (3 cau)
+## NHIỆM VỤ 5: MÔ PHỎNG 10 CÂU HỎI HỘI ĐỒNG
 
-**Cau 4:** "Tat ca 6 thang do deu tu phat trien, chua duoc validate quoc te. Day co phai la diem yeu lon nhat cua phuong phap nghien cuu khong? Tai sao ban khong su dung thang do da co san va adapt?"
+### Câu hỏi về lý thuyết (3 câu)
 
-*Goi y tra loi:* Thua hoi dong, em thua nhan day la han che lon nhat ve mat phuong phap. Ly do chinh la: hien chua co thang do nao da validate do luong chinh xac cac bien trong boi canh "tac dong da chieu cua AI den SV moi ra truong" — mot goc nhin nghien cuu moi. Cac thang do co san (vi du: Career Readiness cua NACE, employability cua Pool & Sewell) duoc thiet ke cho boi canh khac, khong tap trung vao AI. Tuy nhien, em da: (1) dua tren cac nguon co so chac chan (Brynjolfsson, ILO, Portocarrero Ramos); (2) pilot test 20-30 nguoi; (3) kiem tra Cronbach's Alpha va EFA. Em cung ghi nhan day la thang do de xuat can kiem chung tiep — khong tuyen bo la thang do chuan hoa.
+**Câu 1:** "Đề tài sử dụng 5 lý thuyết nền tảng — số lượng này có quá nhiều cho một đề tài NCKH cấp trường không? Nếu hội đồng yêu cầu bạn chỉ giữ 2 lý thuyết chính, bạn sẽ chọn những lý thuyết nào và tại sao?"
 
-**Cau 5:** "Mau thuan tien n = 200 tai 2 thanh pho lon. Ket qua co dai dien cho sinh vien Viet Nam khong? Ban giai quyet van de generalizability nhu the nao?"
+*Gợi ý trả lời:* Thưa hội đồng, 5 lý thuyết được tích hợp để tạo khung phân tích đa chiều — đây là đóng góp lý luận của đề tài. Tuy nhiên, nếu cần chọn 2 lý thuyết chính, em sẽ giữ: (1) Task-based Framework — vì nó là nền tảng cho việc phân tích tác động AI ở cấp độ nhiệm vụ, trực tiếp phục vụ khung đa chiều; (2) SBTC — vì nó giải thích trực tiếp mối quan hệ giữa khoảng cách kỹ năng và cơ hội việc làm, liên kết với H2. Các lý thuyết còn lại (Human Capital, Career Stage, Augmentation vs. Automation) đóng vai trò bổ trợ và bối cảnh hóa.
 
-*Goi y tra loi:* Thua hoi dong, em thua nhan mau thuan tien khong dai dien cho toan bo SV VN — dac biet thieu SV mien Trung, nong thon, truong tu thuc nho. Tuy nhien: (1) voi nguon luc NCKH cap truong (1 hoc ky, part-time), mau thuan tien la phuong phap kha thi nhat; (2) em ket hop phan tang (da nganh, da truong) de tang tinh da dang; (3) co mau n >= 200 du cho phan tich EFA va hoi quy (Hair et al., 2019); (4) han che nay duoc ghi nhan ro va la co so cho kien nghi NC tuong lai (mo rong dia ly, mau lon hon). De tai nay cung cap ket qua "kham pha ban dau" chu khong phai ket qua "tong quat hoa".
+**Câu 2:** "Giả thuyết H1 cho rằng nhận thức về AI displacement (mất việc) có tương quan thuận với career readiness. Điều này có hơi phản trực giác (counter-intuitive) không? Tại sao nhận biết rằng mình có thể mất việc lại làm tăng mức độ sẵn sàng?"
 
-**Cau 6:** "Thiet ke cat ngang nhung de tai dung tu 'tac dong' (impact) trong ten. Ban co the dieu chinh ten de tai de phu hop voi thiet ke nghien cuu khong?"
+*Gợi ý trả lời:* Thưa hội đồng, đây là câu hỏi rất hay. Cơ chế lý giải là: theo Human Capital Theory, nhận thức về đe dọa (threat awareness) là bước đầu của động lực đầu tư. Khi sinh viên nhận thức rõ AI có thể thay thế nhiệm vụ, họ sẽ chủ động chuẩn bị (học kỹ năng mới, tìm hiểu thị trường). Tương tự việc biết có bão thì chuẩn bị đầm tốt hơn. Tuy nhiên, em cũng thừa nhận: có khả năng DIS có tác động phi tuyến (U-ngược) — mức độ nhận thức trung bình thì động lực cao nhất, mức độ quá cao thì lo ngại áp đảo động lực. Nếu H1-phần DIS bị bác bỏ, em sẽ giải thích theo hướng này.
 
-*Goi y tra loi:* Thua hoi dong, cam on gop y. Dung la thiet ke cat ngang chi cho phep xac dinh moi lien he (association), khong phai nhan qua. Em co the dieu chinh ten de tai thanh: "Nghien cuu moi lien he da chieu giua tri tue nhan tao va thi truong lao dong: Phan tich nhan thuc va muc do san sang nghe nghiep cua sinh vien moi ra truong" — phan anh chinh xac hon nhung gi de tai thuc su lam. Tuy nhien, em cung xin luu y rang trong tai lieu hoc thuat, tu "tac dong" thuong duoc su dung theo nghia rong (khong nhat thiet la nhan qua), va phan han che da ghi nhan dieu nay.
+**Câu 3:** "Biến MUL (nhận thức đa chiều) đo lường 'hiểu rằng AI vừa thay thế vừa hỗ trợ'. Điều này có trùng lặp (overlap) với việc đã đo DIS và AUG riêng biệt không? Làm sao phân biệt MUL với DIS + AUG?"
 
----
-
-### Cau hoi ve ket qua va ung dung (2 cau)
-
-**Cau 7:** "Giai phap de xuat (muc 3.4) co gi moi so voi nhung gi cac bao cao ILO (2023), Forbes et al. (2025), va Pham Thi Hong Hanh et al. (2025) da de xuat? Gia tri gia tang cua de tai la gi?"
-
-*Goi y tra loi:* Thua hoi dong, em thua nhan cac giai phap o muc tong quan co tuong dong voi cac bao cao da co. Tuy nhien, gia tri gia tang cua de tai nam o: (1) giai phap duoc de xuat dua tren du lieu thuc nghiem tu chinh SV VN (khong chi tu du lieu quoc te); (2) giai phap duoc lien ket cu the voi ket qua nghien cuu — vi du, neu ket qua cho thay SKG o muc 3.8 va ky nang prompt engineering la thieu hut nhat, giai phap se uu tien ky nang nay; (3) goc nhin tam giac hoa tu 3 nhom (SV, HR, chuyen gia) cho giai phap toan dien hon 1 nhom. Em se viet lai phan giai phap sau khi co du lieu thuc te de dam bao tinh evidence-based.
-
-**Cau 8:** "Neu ket qua cho thay H3 bi bac bo (MUL khong co vai tro dieu tiet), dieu nay co anh huong den dong gop chinh cua de tai — khung phan tich 'da chieu' — khong?"
-
-*Goi y tra loi:* Thua hoi dong, ngay ca khi H3 bi bac bo, dong gop da chieu cua de tai van duoc bao toan o 2 cap do: (1) viec do luong dong thoi DIS va AUG (H1) da la phan tich da chieu — khac voi cac NC chi tap trung 1 chieu; (2) phan dinh tinh (PVS) van phan tich ca 3 co che (displacement, augmentation, skill transformation) bat ke ket qua dinh luong nhu the nao. Viec H3 bi bac bo co the cho thay: nhan thuc da chieu khong phai la yeu to dieu tiet ma co the la yeu to doc lap truc tiep (tac dong thang len CRD) — khi do em se chay them mo hinh thay the de kiem tra.
+*Gợi ý trả lời:* Thưa hội đồng, DIS và AUG đo lường mức độ nhận thức về từng chiều riêng lẻ (bạn tin rằng AI thay thế; bạn tin rằng AI hỗ trợ). MUL đo lường khả năng tích hợp — không phải "bạn tin bao nhiêu" mà là "bạn có thể nhìn nhận đồng thời và phân tích theo tình huống cụ thể không." Ví dụ: MUL4 hỏi "có thể phân tích được nhiệm vụ nào AI làm thay, nhiệm vụ nào cần con người" — đây là kỹ năng phân tích, không chỉ là nhận thức. Tuy nhiên, em thừa nhận đây là rủi ro về discriminant validity và sẽ kiểm tra bằng EFA — nếu MUL tải lên cùng nhân tố với DIS hoặc AUG, sẽ cần xem xét lại thang đo.
 
 ---
 
-### Cau hoi ve han che va huong phat trien (2 cau)
+### Câu hỏi về phương pháp (3 câu)
 
-**Cau 9:** "De tai dua hoan toan vao du lieu tu bao cao (self-reported data). Lieu thien lech tu bao cao (self-report bias) co the lam sai lech ket qua khong? Vi du: sinh vien co xu huong tra loi 'san sang' de khong nhin yeu?"
+**Câu 4:** "Tất cả 6 thang đo đều tự phát triển, chưa được validate quốc tế. Đây có phải là điểm yếu lớn nhất của phương pháp nghiên cứu không? Tại sao bạn không sử dụng thang đo đã có sẵn và adapt?"
 
-*Goi y tra loi:* Thua hoi dong, day la han che co ban cua moi nghien cuu su dung khao sat tu dien. Self-report bias co the xay ra o nhieu dang: (1) social desirability bias — tra loi theo huong "dep"; (2) acquiescence bias — xu huong dong y; (3) khoang cach nhan thuc-hanh vi — tin rang minh san sang nhung thuc te chua san sang. Em da co bien phap giam thieu: (a) reverse-coded items de phat hien straight-lining; (b) attention check items; (c) su dung phong van de doi chieu voi nhan thuc tu khao sat. Tuy nhien, giai phap triet de la ket hop behavioral data (ket qua xin viec thuc te) — dieu em de xuat cho NC tuong lai.
+*Gợi ý trả lời:* Thưa hội đồng, em thừa nhận đây là hạn chế lớn nhất về mặt phương pháp. Lý do chính là: hiện chưa có thang đo nào đã validate đo lường chính xác các biến trong bối cảnh "tác động đa chiều của AI đến SV mới ra trường" — một góc nhìn nghiên cứu mới. Các thang đo có sẵn (ví dụ: Career Readiness của NACE, employability của Pool & Sewell) được thiết kế cho bối cảnh khác, không tập trung vào AI. Tuy nhiên, em đã: (1) dựa trên các nguồn cơ sở chắc chắn (Brynjolfsson, ILO, Portocarrero Ramos); (2) pilot test 20-30 người; (3) kiểm tra Cronbach's Alpha và EFA. Em cũng ghi nhận đây là thang đo đề xuất cần kiểm chứng tiếp — không tuyên bố là thang đo chuẩn hóa.
 
-**Cau 10:** "Neu duoc lam lai tu dau voi nguon luc gap doi, ban se thay doi dieu gi trong thiet ke nghien cuu?"
+**Câu 5:** "Mẫu thuận tiện n = 200 tại 2 thành phố lớn. Kết quả có đại diện cho sinh viên Việt Nam không? Bạn giải quyết vấn đề generalizability như thế nào?"
 
-*Goi y tra loi:* Thua hoi dong, em se thay doi 3 dieu chinh: (1) Su dung it nhat 1-2 thang do da validate quoc te (vi du: adapt thang do employability cua NACE hoac Pool & Sewell cho boi canh VN, du chi cho bien CRD), ket hop voi thang do tu phat trien cho cac bien moi (DIS, AUG, MUL); (2) Mo rong mau va dung probability sampling — chon mau ngau nhien phan tang tu 5-6 truong DH dai dien cho 3 mien (Bac, Trung, Nam), n = 500-600, de tang kha nang tong quat hoa; (3) Bo sung du lieu hanh vi: hop tac voi 2-3 doanh nghiep de thu thap du lieu tuyen dung thuc te (so luong ung tuyen, ty le trung tuyen, feedback tu nha tuyen dung) lam nguon du lieu thu 3 ben canh khao sat va phong van.
+*Gợi ý trả lời:* Thưa hội đồng, em thừa nhận mẫu thuận tiện không đại diện cho toàn bộ SV VN — đặc biệt thiếu SV miền Trung, nông thôn, trường tư thục nhỏ. Tuy nhiên: (1) với nguồn lực NCKH cấp trường (1 học kỳ, part-time), mẫu thuận tiện là phương pháp khả thi nhất; (2) em kết hợp phân tầng (đa ngành, đa trường) để tăng tính đa dạng; (3) cỡ mẫu n >= 200 đủ cho phân tích EFA và hồi quy (Hair et al., 2019); (4) hạn chế này được ghi nhận rõ và là cơ sở cho kiến nghị NC tương lai (mở rộng địa lý, mẫu lớn hơn). Đề tài này cung cấp kết quả "khám phá ban đầu" chứ không phải kết quả "tổng quát hóa".
+
+**Câu 6:** "Thiết kế cắt ngang nhưng đề tài dùng từ 'tác động' (impact) trong tên. Bạn có thể điều chỉnh tên đề tài để phù hợp với thiết kế nghiên cứu không?"
+
+*Gợi ý trả lời:* Thưa hội đồng, cảm ơn góp ý. Đúng là thiết kế cắt ngang chỉ cho phép xác định mối liên hệ (association), không phải nhân quả. Em có thể điều chỉnh tên đề tài thành: "Nghiên cứu mối liên hệ đa chiều giữa trí tuệ nhân tạo và thị trường lao động: Phân tích nhận thức và mức độ sẵn sàng nghề nghiệp của sinh viên mới ra trường" — phản ánh chính xác hơn những gì đề tài thực sự làm. Tuy nhiên, em cũng xin lưu ý rằng trong tài liệu học thuật, từ "tác động" thường được sử dụng theo nghĩa rộng (không nhất thiết là nhân quả), và phần hạn chế đã ghi nhận điều này.
+
+---
+
+### Câu hỏi về kết quả và ứng dụng (2 câu)
+
+**Câu 7:** "Giải pháp đề xuất (mục 3.4) có gì mới so với những gì các báo cáo ILO (2023), Forbes et al. (2025), và Pham Thi Hong Hanh et al. (2025) đã đề xuất? Giá trị gia tăng của đề tài là gì?"
+
+*Gợi ý trả lời:* Thưa hội đồng, em thừa nhận các giải pháp ở mức tổng quan có tương đồng với các báo cáo đã có. Tuy nhiên, giá trị gia tăng của đề tài nằm ở: (1) giải pháp được đề xuất dựa trên dữ liệu thực nghiệm từ chính SV VN (không chỉ từ dữ liệu quốc tế); (2) giải pháp được liên kết cụ thể với kết quả nghiên cứu — ví dụ, nếu kết quả cho thấy SKG ở mức 3.8 và kỹ năng prompt engineering là thiếu hụt nhất, giải pháp sẽ ưu tiên kỹ năng này; (3) góc nhìn tam giác hóa từ 3 nhóm (SV, HR, chuyên gia) cho giải pháp toàn diện hơn 1 nhóm. Em sẽ viết lại phần giải pháp sau khi có dữ liệu thực tế để đảm bảo tính evidence-based.
+
+**Câu 8:** "Nếu kết quả cho thấy H3 bị bác bỏ (MUL không có vai trò điều tiết), điều này có ảnh hưởng đến đóng góp chính của đề tài — khung phân tích 'đa chiều' — không?"
+
+*Gợi ý trả lời:* Thưa hội đồng, ngay cả khi H3 bị bác bỏ, đóng góp đa chiều của đề tài vẫn được bảo toàn ở 2 cấp độ: (1) việc đo lường đồng thời DIS và AUG (H1) đã là phân tích đa chiều — khác với các NC chỉ tập trung 1 chiều; (2) phần định tính (PVS) vẫn phân tích cả 3 cơ chế (displacement, augmentation, skill transformation) bất kể kết quả định lượng như thế nào. Việc H3 bị bác bỏ có thể cho thấy: nhận thức đa chiều không phải là yếu tố điều tiết mà có thể là yếu tố độc lập trực tiếp (tác động thẳng lên CRD) — khi đó em sẽ chạy thêm mô hình thay thế để kiểm tra.
+
+---
+
+### Câu hỏi về hạn chế và hướng phát triển (2 câu)
+
+**Câu 9:** "Đề tài dựa hoàn toàn vào dữ liệu tự báo cáo (self-reported data). Liệu thiên lệch tự báo cáo (self-report bias) có thể làm sai lệch kết quả không? Ví dụ: sinh viên có xu hướng trả lời 'sẵn sàng' để không nhìn yếu?"
+
+*Gợi ý trả lời:* Thưa hội đồng, đây là hạn chế cơ bản của mọi nghiên cứu sử dụng khảo sát tự điền. Self-report bias có thể xảy ra ở nhiều dạng: (1) social desirability bias — trả lời theo hướng "đẹp"; (2) acquiescence bias — xu hướng đồng ý; (3) khoảng cách nhận thức-hành vi — tin rằng mình sẵn sàng nhưng thực tế chưa sẵn sàng. Em đã có biện pháp giảm thiểu: (a) reverse-coded items để phát hiện straight-lining; (b) attention check items; (c) sử dụng phỏng vấn để đối chiếu với nhận thức từ khảo sát. Tuy nhiên, giải pháp triệt để là kết hợp behavioral data (kết quả xin việc thực tế) — điều em đề xuất cho NC tương lai.
+
+**Câu 10:** "Nếu được làm lại từ đầu với nguồn lực gấp đôi, bạn sẽ thay đổi điều gì trong thiết kế nghiên cứu?"
+
+*Gợi ý trả lời:* Thưa hội đồng, em sẽ thay đổi 3 điều chính: (1) Sử dụng ít nhất 1-2 thang đo đã validate quốc tế (ví dụ: adapt thang đo employability của NACE hoặc Pool & Sewell cho bối cảnh VN, dù chỉ cho biến CRD), kết hợp với thang đo tự phát triển cho các biến mới (DIS, AUG, MUL); (2) Mở rộng mẫu và dùng probability sampling — chọn mẫu ngẫu nhiên phân tầng từ 5-6 trường ĐH đại diện cho 3 miền (Bắc, Trung, Nam), n = 500-600, để tăng khả năng tổng quát hóa; (3) Bổ sung dữ liệu hành vi: hợp tác với 2-3 doanh nghiệp để thu thập dữ liệu tuyển dụng thực tế (số lượng ứng tuyển, tỷ lệ trúng tuyển, feedback từ nhà tuyển dụng) làm nguồn dữ liệu thứ 3 bên cạnh khảo sát và phỏng vấn.
 
 ---
 
