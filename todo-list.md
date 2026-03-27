@@ -19,6 +19,33 @@
 
 ---
 
+## TRƯỚC KHI BẮT ĐẦU (Bắt buộc)
+
+### Thông tin hành chính
+- [ ] Ghi rõ **tên sinh viên chủ nhiệm**, MSSV, lớp, ngành học
+- [ ] Ghi rõ **tên Giáo viên hướng dẫn**, học vị, đơn vị công tác
+- [ ] Liên hệ khoa để được cấp **mã số đề tài**
+- [ ] Xác định **ngày bắt đầu và kết thúc cụ thể** (VD: 01/04/2026 — 31/07/2026)
+- [ ] Hỏi khoa: yêu cầu bao nhiêu lần báo cáo tiến độ? Deadline cụ thể?
+
+### Nộp Đề xuất đề tài (Mẫu 01)
+- [ ] Đọc Mẫu 01 trong `resource/Mẫu 01_ĐỀ XUẤT ĐỀ TÀI NGHIÊN CỨU KHOA HỌC CỦA SINH VIÊN.docx`
+- [ ] Điền thông tin vào file `docs/de_xuat_de_tai.md` (đã tạo sẵn nội dung)
+- [ ] Chuyển sang Word, format đúng mẫu trường
+- [ ] In, ký (SV + GVHD), nộp khoa để phê duyệt
+- [ ] **Lưu bản đã duyệt** — đây là cơ sở cho Báo cáo tiến độ (Mẫu 02)
+
+### Format trích dẫn theo trường
+- [ ] Đọc 2 file hướng dẫn trích dẫn trong `resource/`
+- [ ] **LƯU Ý:** Trường KHÔNG dùng APA 7 mà dùng format riêng (gần Harvard)
+  - Dấu phẩy sau năm: `(2025),` không phải `(2025).`
+  - Tên bài báo trong ngoặc đơn: `'tên bài'`
+  - URL trong ngoặc nhọn + ngày truy cập
+  - 3+ tác giả: dùng `và cộng sự` (không dùng `et al.`)
+- [ ] Kiểm tra toàn bộ trích dẫn trong bài đúng format trường
+
+---
+
 ## GIAI ĐOẠN A: Chuẩn bị & Đề cương (Tuần 1-3) | ~59 giờ
 
 ### Tuần 1 — Đọc tài liệu & Xác định hướng
@@ -36,6 +63,15 @@
   - [ ] Carbonero et al. (2023) — J. Evolutionary Economics
   - [ ] Forbes et al. (2025) — AI Asia Pacific Institute
   - [ ] Bài VN (2024-2025) — Tạp chí KT&DB
+- [ ] Đọc **hướng dẫn trình bày Tổng quan nghiên cứu** trong `resource/NCKH2026.Kte_ Hướng dẫn trình bày Tổng quan nghiên cứu.pdf`
+- [ ] Đọc **hướng dẫn trích dẫn** trong `resource/` (2 file PDF)
+- [ ] Nắm rõ 6 bước trình bày tổng quan theo yêu cầu trường:
+  1. Khái niệm, định nghĩa
+  2. Cách thức đo lường
+  3. Mô hình lý thuyết
+  4. Mô hình ứng dụng
+  5. Đánh giá NC trước (ưu/hạn chế từng bài)
+  6. Bài học kinh nghiệm và khe hổng
 - [ ] Lưu tất cả bài vào Zotero, gắn tag + viết tóm tắt 1-2 đoạn mỗi bài
 - [ ] Tìm thêm 5-10 bài tiếng Việt từ:
   - [ ] Tạp chí Kinh tế & Phát triển (NEU)
@@ -198,6 +234,12 @@
     - [ ] 2-3 Chuyên gia/Giảng viên (CNTT, Kinh tế lao động)
   - [ ] Gửi email/tin nhắn giới thiệu + phiếu đồng thuận
   - [ ] Xác nhận lịch hẹn phỏng vấn
+- [ ] **Báo cáo tiến độ (Mẫu 02):** Điền theo mẫu `resource/Mẫu 02_Báo cáo tiến độ.docx`
+  - Đối chiếu nội dung đã thực hiện với Thuyết minh (Mẫu 01 đã duyệt)
+  - Liệt kê sản phẩm đã đạt (KH / Ứng dụng / Khác)
+  - Kế hoạch triển khai tiếp theo
+  - Kiến nghị (nếu có)
+  - In, ký, nộp khoa
 - [ ] **Gặp GVHD lần 4 (tuần 8) — MILESTONE 2:**
   - Chuẩn bị: Tiến độ khảo sát + báo cáo pilot + lịch PVS
 
@@ -472,3 +514,15 @@
 - [ ] Bổ sung TLTK tiếng Việt (hiện 18.8% → cần lên 30%+)
 - [ ] Mô tả rõ quy trình adaptation thang đo (tự phát triển → pilot → chỉnh sửa)
 - [ ] Verify 22 trích dẫn đánh dấu [⚠] trong `docs/reviews/citations.md`
+
+---
+
+## Sửa theo yêu cầu trường (từ review tài liệu resource/)
+
+- [x] Tạo file Đề xuất đề tài (Mẫu 01) — `docs/de_xuat_de_tai.md`
+- [x] Chuyển đổi TLTK từ APA 7 sang format trường HOU
+- [x] Sửa trích dẫn in-text: `et al.` → `và cộng sự`, rút gọn 3+ tác giả
+- [x] Bổ sung Chương 1: cách đo lường, mô hình ứng dụng, ưu/hạn chế từng bài, kết tổng quan theo mẫu
+- [ ] Điền thông tin cá nhân (SV, GVHD) vào Đề xuất đề tài
+- [ ] Nộp Mẫu 01 cho khoa phê duyệt
+- [ ] Đổi thuật ngữ: "Lý do chọn đề tài" → "Tính cấp thiết của đề tài"

@@ -63,7 +63,7 @@ Quy trinh nghien cuu duoc thuc hien theo sau buoc chinh:
 |----------|---------|
 | Tong the | SV nam cuoi va cuu SV moi tot nghiep (0-2 nam) tai cac truong DH o TP.HCM va Ha Noi |
 | Phuong phap | Thuan tien ket hop phan tang (convenience + stratified sampling) theo truong va nganh hoc |
-| Co mau toi thieu | n >= 200, dam bao du cho EFA voi >= 5 bien (Hair et al., 2019 [⚠]: ti le 10:1 hoac toi thieu 200) |
+| Co mau toi thieu | n >= 200, dam bao du cho EFA voi >= 5 bien (Hair & cong su, 2019 [⚠]: ti le 10:1 hoac toi thieu 200) |
 | Phan bo du kien | ~100 SV tai TP.HCM + ~100 SV tai Ha Noi; da nganh (CNTT, kinh te, ky thuat, xa hoi, y duoc) |
 | Tieu chi lua chon | Tuoi 20-27; dang hoc nam cuoi hoac tot nghiep trong vong 2 nam; da su dung AI it nhat 1 lan |
 | Kenh phat | Google Forms qua nhom lop, fanpage, email khoa, phat truc tiep tai lop |
@@ -195,7 +195,7 @@ Ve tac dong den viec lam, cac nghien cuu quoc te cho thay mot buc tranh da chieu
 
 Brynjolfsson va cong su (2025) cung cap bang chung thuc nghiem dau tien ve tac dong thuc te (khong chi tiem nang) cua GenAI den viec lam, su dung du lieu bang luong hanh chinh tu hon 25 trieu nguoi lao dong. Ket qua cho thay: (1) lao dong tre 22-25 tuoi trong nghe co phoi nhiem AI cao giam 13% viec lam tuong doi; (2) lap trinh vien tre giam gan 20%; (3) lao dong tren 30 tuoi trong cung nganh van tang truong 6-12%; (4) tac dong tap trung vao nghe co tinh tu dong hoa, khong phai nghe mang tinh ho tro. Nhung phat hien nay xac nhan rang tac dong cua AI mang tinh bat doi xung manh me theo do tuoi va kinh nghiem.
 
-O goc nhin can bang hon, nghien cuu cua ILO (Gmyrek et al., 2023) ket luan rang phan lon cac nghe nghiep tren toan cau se trai nghiem tac dong mang tinh ho tro (augmentation) tu GenAI. Chi rieng nhom nghe thu ky va hanh chinh bi phoi nhiem cao o muc tu dong hoa. Dieu nay cho thay su can thiet phai phan tich tac dong cua AI theo ca hai chieu — thay the va ho tro — thay vi chi tap trung vao mat tieu cuc.
+O goc nhin can bang hon, nghien cuu cua ILO (Gmyrek & cong su, 2023) ket luan rang phan lon cac nghe nghiep tren toan cau se trai nghiem tac dong mang tinh ho tro (augmentation) tu GenAI. Chi rieng nhom nghe thu ky va hanh chinh bi phoi nhiem cao o muc tu dong hoa. Dieu nay cho thay su can thiet phai phan tich tac dong cua AI theo ca hai chieu — thay the va ho tro — thay vi chi tap trung vao mat tieu cuc.
 
 Xu huong chung tren the gioi la su chuyen dich tu lo ngai "AI lay mat viec" sang cach tiep can "AI thay doi ban chat cong viec". Nguoi lao dong khong nhat thiet mat viec nhung can thay doi cach lam viec, phat trien ky nang moi, va hoc cach cong tac voi AI (human-AI collaboration).
 
@@ -203,7 +203,7 @@ Xu huong chung tren the gioi la su chuyen dich tu lo ngai "AI lay mat viec" sang
 
 **Boi canh ASEAN:**
 
-Khu vuc ASEAN dang dung truoc nhung thach thuc va co hoi lon tu AI. Bao cao cua Forbes, Brimble va Hua (2025) uoc tinh khoang 164 trieu lao dong — hon 50% luc luong lao dong toan khoi — se bi gian doan (disrupted) boi AI tao sinh. Ky nang can thiet cho viec lam tai khu vuc du kien thay doi 72% trong giai doan 2016-2030, tang dang ke so voi muc 40% cua giai doan 2016-2025. Khoang 66% lanh dao doanh nghiep ASEAN tuyen bo se khong tuyen dung ung vien thieu ky nang AI. Mat khac, AI co the tang GDP khu vuc ASEAN tu 10 den 18% neu duoc ap dung bao trum (inclusive).
+Khu vuc ASEAN dang dung truoc nhung thach thuc va co hoi lon tu AI. Bao cao cua Forbes va cong su (2025) uoc tinh khoang 164 trieu lao dong — hon 50% luc luong lao dong toan khoi — se bi gian doan (disrupted) boi AI tao sinh. Ky nang can thiet cho viec lam tai khu vuc du kien thay doi 72% trong giai doan 2016-2030, tang dang ke so voi muc 40% cua giai doan 2016-2025. Khoang 66% lanh dao doanh nghiep ASEAN tuyen bo se khong tuyen dung ung vien thieu ky nang AI. Mat khac, AI co the tang GDP khu vuc ASEAN tu 10 den 18% neu duoc ap dung bao trum (inclusive).
 
 ASEAN la khu vuc co su da dang lon ve trinh do phat trien kinh te va cong nghe. Cac quoc gia nhu Singapore, Viet Nam va Thai Lan dang dan dau trong viec ung dung AI, trong khi cac quoc gia nhu Myanmar, Lao va Campuchia van o giai doan rat so khai. Su khac biet nay tao ra nhung thach thuc rieng cho tung quoc gia trong viec chuan bi luc luong lao dong cho ky nguyen AI.
 
@@ -263,11 +263,11 @@ Nghien cuu su dung 6 bien chinh va 2 bien mo ta bo sung, duoc do luong boi tong 
 
 | Bien | Ky hieu | Loai | So items | Nguon tham khao chinh |
 |------|---------|------|----------|-----------------------|
-| Nhan thuc AI Displacement | DIS | Doc lap | 5 + 1R | Brynjolfsson et al. (2025); Eloundou et al. (2023) |
-| Nhan thuc AI Augmentation | AUG | Doc lap | 5 + 1R | ILO/Gmyrek et al. (2023); Brynjolfsson et al. (2025) |
-| Khoang cach Ky nang | SKG | Doc lap | 5 | Portocarrero Ramos et al. (2025); Forbes et al. (2025) |
-| Nang luc AI Ca nhan | AIC | Doc lap | 5 | Portocarrero Ramos et al. (2025) |
-| San sang Nghe nghiep | CRD | Phu thuoc | 5 | Bankins et al. (2024); Portocarrero Ramos et al. (2025) |
+| Nhan thuc AI Displacement | DIS | Doc lap | 5 + 1R | Brynjolfsson va cong su (2025); Eloundou va cong su (2023) |
+| Nhan thuc AI Augmentation | AUG | Doc lap | 5 + 1R | ILO/Gmyrek va cong su (2023); Brynjolfsson va cong su (2025) |
+| Khoang cach Ky nang | SKG | Doc lap | 5 | Portocarrero Ramos va cong su (2025); Forbes va cong su (2025) |
+| Nang luc AI Ca nhan | AIC | Doc lap | 5 | Portocarrero Ramos va cong su (2025) |
+| San sang Nghe nghiep | CRD | Phu thuoc | 5 | Bankins va cong su (2024); Portocarrero Ramos va cong su (2025) |
 | Nhan thuc Da chieu | MUL | Dieu tiet | 5 | Task-based framework; ILO (2023) |
 | **TONG BIEN CHINH** | | | **32 items** (gom 2 reverse-coded) | |
 
@@ -365,7 +365,7 @@ Nguon tham khao: Bankins va cong su (2024) — career stage theory; Portocarrero
 
 Dinh nghia thao tac: Muc do sinh vien co nhan thuc toan dien ve ca mat tich cuc (augmentation) va tieu cuc (displacement) cua AI, dong thoi hieu rang tac dong cua AI khac nhau tuy theo nhiem vu, nganh nghe va boi canh.
 
-Nguon tham khao: Task-based framework (Autor, 2013 [⚠]); khung augmentation vs. automation (Brynjolfsson); phan tich da chieu cua ILO (Gmyrek et al., 2023).
+Nguon tham khao: Task-based framework (Autor, 2013 [⚠]); khung augmentation vs. automation (Brynjolfsson); phan tich da chieu cua ILO (Gmyrek & cong su, 2023).
 
 | Ma | Noi dung item |
 |----|--------------|

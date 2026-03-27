@@ -7,461 +7,461 @@ status: draft
 depends_on: docs/research/
 ---
 
-# Cong cu Nghien cuu (Research Instruments) — Ban Chi tiet
+# Công cụ Nghiên cứu (Research Instruments) — Bản Chi tiết
 
-> **De tai:** "Nghien cuu tac dong da chieu cua tri tue nhan tao den thi truong lao dong: Phan tich cac co che bien doi viec lam, phat trien ky nang cho sinh vien moi ra truong"
+> **Đề tài:** "Nghiên cứu tác động đa chiều của trí tuệ nhân tạo đến thị trường lao động: Phân tích các cơ chế biến đổi việc làm, phát triển kỹ năng cho sinh viên mới ra trường"
 
 ---
 
 # =============================================
-# PHAN 1: PHIEU KHAO SAT DINH LUONG (Google Form)
+# PHẦN 1: PHIẾU KHẢO SÁT ĐỊNH LƯỢNG (Google Form)
 # =============================================
 
-## 1.0 Cau truc Google Form — Tong quan
+## 1.0 Cấu trúc Google Form — Tổng quan
 
 ```
-Google Form: "Khao sat tac dong cua AI den thi truong lao dong va sinh vien moi ra truong"
+Google Form: "Khảo sát tác động của AI đến thị trường lao động và sinh viên mới ra trường"
 
-Tong so cau hoi: 44 cau
-Thoi gian hoan thanh du kien: 10-15 phut
-Ngon ngu: Tieng Viet
+Tổng số câu hỏi: 44 câu
+Thời gian hoàn thành dự kiến: 10-15 phút
+Ngôn ngữ: Tiếng Việt
 
-SECTION 1 → Gioi thieu & Dong thuan          (1 trang)
-SECTION 2 → Thong tin ca nhan (D1-D10)        (10 cau)
-SECTION 3 → Nhan thuc AI Displacement (DIS)   (5 cau)
-SECTION 4 → Nhan thuc AI Augmentation (AUG)   (5 cau)
-SECTION 5 → Khoang cach Ky nang (SKG)         (5 cau)
-SECTION 6 → Nang luc AI Ca nhan (AIC)         (5 cau)
-SECTION 7 → San sang Nghe nghiep (CRD)        (5 cau)
-SECTION 8 → Nhan thuc Da chieu (MUL)          (5 cau)
-SECTION 9 → Cau hoi kiem tra & Mo (AC + OE)   (4 cau)
-SECTION 10 → Cam on & Ket thuc                (1 trang)
-```
-
----
-
-## 1.1 SECTION 1: Gioi thieu & Dong thuan (Informed Consent)
-
-> **Noi dung hien thi tren Google Form:**
-
-```
-═══════════════════════════════════════════════════════════════
-PHIEU KHAO SAT
-"TAC DONG CUA TRI TUE NHAN TAO DEN THI TRUONG LAO DONG
-VA SINH VIEN MOI RA TRUONG TAI VIET NAM"
-═══════════════════════════════════════════════════════════════
-
-Kinh gui Anh/Chi,
-
-Toi la sinh vien [Ten], nganh [Nganh], truong [Truong]. Hien
-toi dang thuc hien de tai nghien cuu khoa hoc ve tac dong cua
-tri tue nhan tao (AI) den thi truong lao dong va ky nang cua
-sinh vien moi ra truong.
-
-Muc dich khao sat:
-Thu thap y kien cua sinh vien nam cuoi va cuu sinh vien ve
-nhan thuc, trai nghiem voi AI trong hoc tap va cong viec.
-
-Thong tin quan trong:
-• Thoi gian tra loi: khoang 10-15 phut
-• Khao sat hoan toan익ANONYMOUS — khong thu thap email, ten
-• Du lieu CHI dung cho muc dich nghien cuu khoa hoc
-• Ban co quyen DUNG bat cu luc nao
-• Khong co cau tra loi dung/sai — ban hay tra loi theo
-  suy nghi that cua minh
-
-Giang vien huong dan: [Ten GVHD], [Khoa], [Truong]
-Lien he: [Email/SDT]
-
-───────────────────────────────────────────────────────────────
-[*] Toi da doc va dong y tham gia khao sat nay.    (bat buoc)
-    [ ] Dong y
-    [ ] Khong dong y → chuyen den trang cam on, ket thuc
-───────────────────────────────────────────────────────────────
+SECTION 1 → Giới thiệu & Đồng thuận          (1 trang)
+SECTION 2 → Thông tin cá nhân (D1-D10)        (10 câu)
+SECTION 3 → Nhận thức AI Displacement (DIS)   (5 câu)
+SECTION 4 → Nhận thức AI Augmentation (AUG)   (5 câu)
+SECTION 5 → Khoảng cách Kỹ năng (SKG)         (5 câu)
+SECTION 6 → Năng lực AI Cá nhân (AIC)         (5 câu)
+SECTION 7 → Sẵn sàng Nghề nghiệp (CRD)        (5 câu)
+SECTION 8 → Nhận thức Đa chiều (MUL)          (5 câu)
+SECTION 9 → Câu hỏi kiểm tra & Mở (AC + OE)   (4 câu)
+SECTION 10 → Cảm ơn & Kết thúc                (1 trang)
 ```
 
 ---
 
-## 1.2 SECTION 2: Thong tin Ca nhan (Demographic — 10 cau)
+## 1.1 SECTION 1: Giới thiệu & Đồng thuận (Informed Consent)
 
-**Huong dan tren form:** *"Phan nay thu thap thong tin co ban de phuc vu phan tich thong ke. Thong tin duoc bao mat hoan toan."*
+> **Nội dung hiển thị trên Google Form:**
 
 ```
-D1. Gioi tinh cua ban:
-    Dang: Trac nghiem 1 lua chon (Radio button)
+═══════════════════════════════════════════════════════════════
+PHIẾU KHẢO SÁT
+"TÁC ĐỘNG CỦA TRÍ TUỆ NHÂN TẠO ĐẾN THỊ TRƯỜNG LAO ĐỘNG
+VÀ SINH VIÊN MỚI RA TRƯỜNG TẠI VIỆT NAM"
+═══════════════════════════════════════════════════════════════
+
+Kính gửi Anh/Chị,
+
+Tôi là sinh viên [Tên], ngành [Ngành], trường [Trường]. Hiện
+tôi đang thực hiện đề tài nghiên cứu khoa học về tác động của
+trí tuệ nhân tạo (AI) đến thị trường lao động và kỹ năng của
+sinh viên mới ra trường.
+
+Mục đích khảo sát:
+Thu thập ý kiến của sinh viên năm cuối và cựu sinh viên về
+nhận thức, trải nghiệm với AI trong học tập và công việc.
+
+Thông tin quan trọng:
+• Thời gian trả lời: khoảng 10-15 phút
+• Khảo sát hoàn toàn ANONYMOUS — không thu thập email, tên
+• Dữ liệu CHỈ dùng cho mục đích nghiên cứu khoa học
+• Bạn có quyền DỪNG bất cứ lúc nào
+• Không có câu trả lời đúng/sai — bạn hãy trả lời theo
+  suy nghĩ thật của mình
+
+Giảng viên hướng dẫn: [Tên GVHD], [Khoa], [Trường]
+Liên hệ: [Email/SĐT]
+
+───────────────────────────────────────────────────────────────
+[*] Tôi đã đọc và đồng ý tham gia khảo sát này.    (bắt buộc)
+    [ ] Đồng ý
+    [ ] Không đồng ý → chuyển đến trang cảm ơn, kết thúc
+───────────────────────────────────────────────────────────────
+```
+
+---
+
+## 1.2 SECTION 2: Thông tin Cá nhân (Demographic — 10 câu)
+
+**Hướng dẫn trên form:** *"Phần này thu thập thông tin cơ bản để phục vụ phân tích thống kê. Thông tin được bảo mật hoàn toàn."*
+
+```
+D1. Giới tính của bạn:
+    Dạng: Trắc nghiệm 1 lựa chọn (Radio button)
     [ ] Nam
-    [ ] Nu
-    [ ] Khac
-    [ ] Khong muon tra loi
-    → Bat buoc
+    [ ] Nữ
+    [ ] Khác
+    [ ] Không muốn trả lời
+    → Bắt buộc
 
-D2. Do tuoi cua ban:
-    Dang: Trac nghiem 1 lua chon
-    [ ] 20-21 tuoi
-    [ ] 22-23 tuoi
-    [ ] 24-25 tuoi
-    [ ] 26-27 tuoi
-    → Bat buoc
+D2. Độ tuổi của bạn:
+    Dạng: Trắc nghiệm 1 lựa chọn
+    [ ] 20-21 tuổi
+    [ ] 22-23 tuổi
+    [ ] 24-25 tuổi
+    [ ] 26-27 tuổi
+    → Bắt buộc
 
-D3. Truong dai hoc ban dang hoc / da tot nghiep:
-    Dang: Tra loi ngan (Short answer)
+D3. Trường đại học bạn đang học / đã tốt nghiệp:
+    Dạng: Trả lời ngắn (Short answer)
     [________________________]
-    → Bat buoc
-    Validation: Toi thieu 3 ky tu
+    → Bắt buộc
+    Validation: Tối thiểu 3 ký tự
 
-D4. Nganh hoc cua ban:
-    Dang: Trac nghiem 1 lua chon
-    [ ] Cong nghe thong tin / Khoa hoc may tinh
-    [ ] Kinh te / Quan tri kinh doanh / Tai chinh — Ngan hang
-    [ ] Ky thuat (Co khi, Dien — Dien tu, Xay dung, Hoa...)
-    [ ] Khoa hoc xa hoi / Nhan van / Luat / Bao chi
-    [ ] Y duoc / Suc khoe cong dong
-    [ ] Giao duc / Su pham
-    [ ] Nong — Lam — Ngu nghiep
-    [ ] Khac: [___________]
-    → Bat buoc
+D4. Ngành học của bạn:
+    Dạng: Trắc nghiệm 1 lựa chọn
+    [ ] Công nghệ thông tin / Khoa học máy tính
+    [ ] Kinh tế / Quản trị kinh doanh / Tài chính — Ngân hàng
+    [ ] Kỹ thuật (Cơ khí, Điện — Điện tử, Xây dựng, Hóa...)
+    [ ] Khoa học xã hội / Nhân văn / Luật / Báo chí
+    [ ] Y dược / Sức khỏe cộng đồng
+    [ ] Giáo dục / Sư phạm
+    [ ] Nông — Lâm — Ngư nghiệp
+    [ ] Khác: [___________]
+    → Bắt buộc
 
-D5. Tinh trang hien tai cua ban:
-    Dang: Trac nghiem 1 lua chon
-    [ ] Dang la sinh vien nam cuoi (nam 4 hoac hoc ky cuoi)
-    [ ] Da tot nghiep, dang tim viec
-    [ ] Da tot nghiep, dang di lam DUNG nganh hoc
-    [ ] Da tot nghiep, dang di lam TRAI nganh hoc
-    [ ] Da tot nghiep, dang hoc tiep (thac si / chung chi)
-    [ ] Khac: [___________]
-    → Bat buoc
+D5. Tình trạng hiện tại của bạn:
+    Dạng: Trắc nghiệm 1 lựa chọn
+    [ ] Đang là sinh viên năm cuối (năm 4 hoặc học kỳ cuối)
+    [ ] Đã tốt nghiệp, đang tìm việc
+    [ ] Đã tốt nghiệp, đang đi làm ĐÚNG ngành học
+    [ ] Đã tốt nghiệp, đang đi làm TRÁI ngành học
+    [ ] Đã tốt nghiệp, đang học tiếp (thạc sĩ / chứng chỉ)
+    [ ] Khác: [___________]
+    → Bắt buộc
 
-D6. Thoi gian ban da lam viec (ke ca thuc tap co luong):
-    Dang: Trac nghiem 1 lua chon
-    [ ] Chua tung di lam / thuc tap
-    [ ] Duoi 3 thang (thuc tap ngan han)
-    [ ] 3-6 thang
-    [ ] 6 thang - 1 nam
-    [ ] 1-2 nam
-    [ ] Tren 2 nam
-    → Bat buoc
+D6. Thời gian bạn đã làm việc (kể cả thực tập có lương):
+    Dạng: Trắc nghiệm 1 lựa chọn
+    [ ] Chưa từng đi làm / thực tập
+    [ ] Dưới 3 tháng (thực tập ngắn hạn)
+    [ ] 3-6 tháng
+    [ ] 6 tháng - 1 năm
+    [ ] 1-2 năm
+    [ ] Trên 2 năm
+    → Bắt buộc
 
-D7. Ban su dung cong cu AI (ChatGPT, Gemini, Copilot, Midjourney,
-    Claude, Notion AI, v.v.) thuong xuyen nhu the nao?
-    Dang: Trac nghiem 1 lua chon
-    [ ] Chua bao gio su dung
-    [ ] Da thu 1-2 lan nhung khong dung thuong xuyen
-    [ ] Thinh thoang (1-3 lan/tuan)
-    [ ] Thuong xuyen (gan nhu moi ngay)
-    [ ] Su dung chuyen sau, tich hop vao cong viec/hoc tap hang ngay
-    → Bat buoc
+D7. Bạn sử dụng công cụ AI (ChatGPT, Gemini, Copilot, Midjourney,
+    Claude, Notion AI, v.v.) thường xuyên như thế nào?
+    Dạng: Trắc nghiệm 1 lựa chọn
+    [ ] Chưa bao giờ sử dụng
+    [ ] Đã thử 1-2 lần nhưng không dùng thường xuyên
+    [ ] Thỉnh thoảng (1-3 lần/tuần)
+    [ ] Thường xuyên (gần như mỗi ngày)
+    [ ] Sử dụng chuyên sâu, tích hợp vào công việc/học tập hằng ngày
+    → Bắt buộc
 
-D8. Muc thu nhap hang thang hien tai (neu da di lam):
-    Dang: Trac nghiem 1 lua chon
-    [ ] Chua co thu nhap / Khong ap dung
-    [ ] Duoi 5 trieu VND
-    [ ] 5 - 10 trieu VND
-    [ ] 10 - 15 trieu VND
-    [ ] 15 - 20 trieu VND
-    [ ] Tren 20 trieu VND
-    [ ] Khong muon tra loi
-    → Bat buoc
+D8. Mức thu nhập hàng tháng hiện tại (nếu đã đi làm):
+    Dạng: Trắc nghiệm 1 lựa chọn
+    [ ] Chưa có thu nhập / Không áp dụng
+    [ ] Dưới 5 triệu VND
+    [ ] 5 - 10 triệu VND
+    [ ] 10 - 15 triệu VND
+    [ ] 15 - 20 triệu VND
+    [ ] Trên 20 triệu VND
+    [ ] Không muốn trả lời
+    → Bắt buộc
 
-D9. Ban dang song / lam viec tai:
-    Dang: Trac nghiem 1 lua chon
-    [ ] TP. Ho Chi Minh
-    [ ] Ha Noi
-    [ ] Da Nang / Mien Trung
-    [ ] Can Tho / Mien Tay
-    [ ] Tinh/Thanh pho khac: [___________]
-    → Bat buoc
+D9. Bạn đang sống / làm việc tại:
+    Dạng: Trắc nghiệm 1 lựa chọn
+    [ ] TP. Hồ Chí Minh
+    [ ] Hà Nội
+    [ ] Đà Nẵng / Miền Trung
+    [ ] Cần Thơ / Miền Tây
+    [ ] Tỉnh/Thành phố khác: [___________]
+    → Bắt buộc
 
-D10. Ban da hoc ve AI tu dau? (Chon TOI DA 3 nguon chinh)
-     Dang: Checkbox (chon nhieu, toi da 3)
-     [ ] Chuong trinh dao tao chinh khoa tai dai hoc (mon hoc, do an)
-     [ ] Khoa hoc online (Coursera, Udemy, YouTube, edX...)
-     [ ] Tu hoc (doc bao, blog, thu nghiem cong cu)
-     [ ] Dao tao tai cong ty / thuc tap
-     [ ] Cau lac bo / cong dong sinh vien / hackathon
-     [ ] Hoc tu ban be / mang xa hoi (TikTok, Facebook)
-     [ ] Chua hoc bai ban ve AI
-     → Bat buoc
+D10. Bạn đã học về AI từ đâu? (Chọn TỐI ĐA 3 nguồn chính)
+     Dạng: Checkbox (chọn nhiều, tối đa 3)
+     [ ] Chương trình đào tạo chính khóa tại đại học (môn học, đồ án)
+     [ ] Khóa học online (Coursera, Udemy, YouTube, edX...)
+     [ ] Tự học (đọc báo, blog, thử nghiệm công cụ)
+     [ ] Đào tạo tại công ty / thực tập
+     [ ] Câu lạc bộ / cộng đồng sinh viên / hackathon
+     [ ] Học từ bạn bè / mạng xã hội (TikTok, Facebook)
+     [ ] Chưa học bài bản về AI
+     → Bắt buộc
 ```
 
 ---
 
-## 1.3 SECTION 3-8: Thang do Likert 5 diem (30 items chinh + 2 reverse-coded)
+## 1.3 SECTION 3-8: Thang đo Likert 5 điểm (30 items chính + 2 reverse-coded)
 
-**Quy uoc thang diem (hien thi tren dau moi section):**
-
-```
-Vui long doc ky tung cau va chon MUC DO DONG Y cua ban:
-
-1 = Hoan toan khong dong y
-2 = Khong dong y
-3 = Trung lap / Khong chac chan
-4 = Dong y
-5 = Hoan toan dong y
-```
-
-**Dang tren Google Form:** Linear scale (1 den 5) cho moi cau
-
----
-
-### SECTION 3: Nhan thuc ve AI Displacement (DIS — 5 items + 1 reverse)
-
-**Dinh nghia thao tac:** Muc do sinh vien nhan thuc rang AI co kha nang thay the cac nhiem vu/cong viec entry-level ma ho se dam nhan sau tot nghiep.
-
-**Nguon tham khao thang do:** Tu phat trien dua tren Brynjolfsson et al. (2025) — khung automation vs. augmentation; Eloundou et al. (2023) — khai niem task-level exposure.
-
-**Huong dan tren form:** *"Nhung cau hoi sau day hoi ve NHAN THUC CUA BAN ve kha nang AI thay the cong viec. Khong co cau tra loi dung hay sai."*
-
-| Ma | Item (Cau hoi khao sat) | Thang | Ghi chu |
-|----|------------------------|-------|---------|
-| DIS1 | Toi cho rang AI co the thay the nhieu nhiem vu don gian trong cong viec ma sinh vien moi ra truong thuong lam (vi du: nhap lieu, tra cuu, tom tat, dich thuat co ban). | 1-5 | |
-| DIS2 | Toi lo ngai rang co hoi viec lam cho sinh vien moi tot nghiep se giam di do AI trong 3-5 nam toi. | 1-5 | |
-| DIS3 | Toi da quan sat thay (hoac nghe noi) mot so vi tri tuyen dung dau vao (entry-level) tai cac cong ty da giam nhu cau tuyen nguoi vi co AI. | 1-5 | |
-| DIS4 | Toi tin rang trong 5 nam toi, AI se thay the dang ke cac cong viec co tinh chat lap di lap lai ma SV moi ra truong thuong dam nhan. | 1-5 | |
-| DIS5 | Toi cam thay ap luc phai canh tranh voi AI trong viec tim kiem viec lam phu hop voi trinh do cua minh. | 1-5 | |
-| DIS6_R | Toi khong nghi rang AI co the thay the duoc bat ky phan nao trong cong viec ma toi huong toi. | 1-5 | **REVERSE-CODED** (khi nhap SPSS: 6 - diem tra loi) |
-
-> **Cach tinh DIS khi phan tich:** Trung binh (DIS1 + DIS2 + DIS3 + DIS4 + DIS5 + DIS6_R_reversed) / 6. Neu Cronbach's Alpha < 0.6, xem xet loai DIS6_R.
-
----
-
-### SECTION 4: Nhan thuc ve AI Augmentation (AUG — 5 items + 1 reverse)
-
-**Dinh nghia thao tac:** Muc do sinh vien nhan thuc rang AI co the ho tro, nang cao nang suat va tao ra co hoi moi trong cong viec.
-
-**Nguon tham khao thang do:** Tu phat trien dua tren ILO/Gmyrek et al. (2023) — khung augmentation; Brynjolfsson et al. (2025) — nghe co tinh augmentation van tang truong.
-
-**Huong dan tren form:** *"Nhung cau hoi sau day hoi ve NHAN THUC CUA BAN ve kha nang AI ho tro con nguoi trong cong viec."*
-
-| Ma | Item (Cau hoi khao sat) | Thang | Ghi chu |
-|----|------------------------|-------|---------|
-| AUG1 | Toi tin rang AI co the giup sinh vien moi ra truong lam viec hieu qua hon, vi du nhu viet email, phan tich du lieu, hoac tim kiem thong tin nhanh hon. | 1-5 | |
-| AUG2 | Viec su dung cac cong cu AI (nhu ChatGPT, Copilot, Gemini) giup toi hoan thanh cong viec/hoc tap nhanh hon va chat luong hon so voi khong dung. | 1-5 | |
-| AUG3 | Toi cho rang AI se tao ra nhieu loai hinh cong viec moi ma truoc day chua ton tai (vi du: AI prompt engineer, AI trainer, AI ethics officer). | 1-5 | |
-| AUG4 | Toi nhan thay nhung nguoi biet su dung AI thanh thao co loi the canh tranh lon hon trong tuyen dung va thang tien. | 1-5 | |
-| AUG5 | Toi tin rang AI giup sinh vien moi ra truong phat trien su nghiep nhanh hon nho tu dong hoa cac nhiem vu thu cong, de tap trung vao nhiem vu sang tao. | 1-5 | |
-| AUG6_R | Toi khong thay AI mang lai loi ich gi dang ke cho cong viec cua sinh vien moi ra truong. | 1-5 | **REVERSE-CODED** |
-
----
-
-### SECTION 5: Khoang cach Ky nang (SKG — 5 items)
-
-**Dinh nghia thao tac:** Muc do sinh vien cam nhan su chenh lech giua ky nang duoc dao tao tai dai hoc va ky nang AI/so ma thi truong lao dong dang yeu cau.
-
-**Nguon tham khao thang do:** Tu phat trien dua tren Portocarrero Ramos et al. (2025); Forbes et al. (2025) — 72% thay doi ky nang ASEAN; Pham Thi Hong Hanh et al. (2025) — 76% DN yeu cau ky nang AI.
-
-**Huong dan tren form:** *"Nhung cau hoi sau day hoi ve KHOANG CACH giua nhung gi ban duoc hoc tai truong va nhung gi thi truong lao dong dang can."*
-
-| Ma | Item (Cau hoi khao sat) | Thang | Ghi chu |
-|----|------------------------|-------|---------|
-| SKG1 | Chuong trinh dao tao dai hoc cua toi chua trang bi du ky nang ve AI va cong nghe so ma nha tuyen dung dang yeu cau. | 1-5 | |
-| SKG2 | Toi nhan thay co khoang cach lon giua nhung gi duoc day o truong va nhung gi nha tuyen dung thuc su can ve ky nang AI/cong nghe. | 1-5 | |
-| SKG3 | Toi phai tu hoc them nhieu ky nang AI/so ben ngoai chuong trinh chinh khoa (tu YouTube, Coursera, tu nghien cuu...) de dap ung yeu cau cong viec. | 1-5 | |
-| SKG4 | Nhieu ky nang AI ma nha tuyen dung yeu cau hien nay (vi du: su dung ChatGPT, phan tich du lieu bang AI, prompt engineering) chua duoc day tai truong cua toi. | 1-5 | |
-| SKG5 | Toi cam thay chua san sang ve mat ky nang cong nghe/AI khi buoc vao thi truong lao dong sau tot nghiep. | 1-5 | |
-
----
-
-### SECTION 6: Nang luc AI Ca nhan (AIC — 5 items) ← tang tu 4 len 5
-
-**Dinh nghia thao tac:** Muc do sinh vien tu danh gia kha nang su dung cac cong cu va ung dung AI trong hoc tap va cong viec.
-
-**Nguon tham khao thang do:** Tu phat trien dua tren Portocarrero Ramos et al. (2025) — AI skills va employability; bai VN tren Tap chi KT&DB.
-
-**Huong dan tren form:** *"Nhung cau hoi sau day hoi ve KHA NANG su dung AI cua ban hien tai. Hay tu danh gia trung thuc."*
-
-| Ma | Item (Cau hoi khao sat) | Thang | Ghi chu |
-|----|------------------------|-------|---------|
-| AIC1 | Toi co the su dung thanh thao it nhat mot cong cu AI (vi du: ChatGPT, Gemini, Copilot, Midjourney, Claude) de ho tro hoc tap hoac cong viec. | 1-5 | |
-| AIC2 | Toi biet cach viet chi thi (prompt) hieu qua de nhan duoc ket qua chat luong tu cac cong cu AI. | 1-5 | |
-| AIC3 | Toi co kha nang danh gia va kiem tra tinh chinh xac cua noi dung do AI tao ra truoc khi su dung (khong tin AI mu quang). | 1-5 | |
-| AIC4 | Toi thuong xuyen cap nhat kien thuc va ky nang moi ve AI thong qua tu hoc, khoa hoc online, hoac thuc hanh. | 1-5 | |
-| AIC5 | Toi co the ket hop nhieu cong cu AI khac nhau de hoan thanh mot nhiem vu phuc tap (vi du: dung AI nghien cuu + AI viet + AI trinh bay). | 1-5 | **MOI — bo sung theo khuyen nghi reviewer** |
-
----
-
-### SECTION 7: Muc do San sang Nghe nghiep (CRD — 5 items) — BIEN PHU THUOC
-
-**Dinh nghia thao tac:** Muc do sinh vien cam thay san sang va tu tin de buoc vao thi truong lao dong trong boi canh AI dang thay doi cau truc viec lam.
-
-**Nguon tham khao thang do:** Tu phat trien dua tren Bankins et al. (2024) — career stage theory; Portocarrero Ramos et al. (2025) — tu danh gia san sang cua SV.
-
-**Huong dan tren form:** *"Nhung cau hoi sau day hoi ve MUC DO SAN SANG cua ban khi buoc vao thi truong lao dong co AI."*
-
-| Ma | Item (Cau hoi khao sat) | Thang | Ghi chu |
-|----|------------------------|-------|---------|
-| CRD1 | Toi cam thay tu tin voi kha nang tim duoc viec lam phu hop sau khi tot nghiep, ke ca khi AI dang thay doi nhieu cong viec. | 1-5 | |
-| CRD2 | Toi tin rang bo ky nang hien tai cua toi (ca ky nang chuyen mon lan ky nang AI) du de canh tranh trong thi truong lao dong. | 1-5 | |
-| CRD3 | Toi da co ke hoach ro rang de phat trien them cac ky nang giup minh thich ung voi thay doi cua thi truong lao dong do AI. | 1-5 | |
-| CRD4 | Toi san sang thay doi hoac dieu chinh dinh huong nghe nghiep neu AI anh huong dang ke den linh vuc toi dang theo duoi. | 1-5 | |
-| CRD5 | Nhin chung, toi cam thay SAN SANG va KHONG QUA LO LANG khi buoc vao thi truong lao dong trong ky nguyen AI. | 1-5 | |
-
----
-
-### SECTION 8: Nhan thuc Tac dong Da chieu (MUL — 5 items) — BIEN DIEU TIET ← tang tu 4 len 5
-
-**Dinh nghia thao tac:** Muc do sinh vien co nhan thuc toan dien ve ca mat tich cuc (augmentation) va tieu cuc (displacement) cua AI, dong thoi hieu rang tac dong cua AI khac nhau tuy theo nhiem vu, nganh nghe va boi canh.
-
-**Nguon tham khao thang do:** Tu phat trien dua tren task-based framework (Autor, 2013); khung augmentation vs. automation (Brynjolfsson); phan tich da chieu cua ILO (Gmyrek et al., 2023).
-
-**Huong dan tren form:** *"Nhung cau hoi cuoi cung hoi ve CAI NHIN TONG THE cua ban ve AI va viec lam."*
-
-| Ma | Item (Cau hoi khao sat) | Thang | Ghi chu |
-|----|------------------------|-------|---------|
-| MUL1 | Toi hieu rang AI vua co the thay the mot so nhiem vu, vua co the ho tro va tao ra nhiem vu moi — khong don thuan chi la "mat viec" hay "duoc viec". | 1-5 | |
-| MUL2 | Toi nhan thuc rang tac dong cua AI khac nhau tuy theo tung nganh nghe va tung nhiem vu cu the, khong phai ai cung bi anh huong nhu nhau. | 1-5 | |
-| MUL3 | Toi thuong tim hieu thong tin tu nhieu nguon khac nhau (bao chi, nghien cuu, doanh nghiep, mang xa hoi) de co cai nhin can doi ve AI va viec lam. | 1-5 | |
-| MUL4 | Toi co the phan tich duoc trong cong viec minh huong toi, nhiem vu nao AI co the lam thay va nhiem vu nao van can su sang tao/phan doan cua con nguoi. | 1-5 | |
-| MUL5 | Toi cho rang de thich ung voi AI, can phai hieu ro CA mat tich cuc LAN tieu cuc cua no, chu khong chi tap trung vao mot phia. | 1-5 | **MOI — bo sung theo khuyen nghi reviewer** |
-
----
-
-### SECTION 9: Cau hoi Kiem tra & Cau hoi Mo (4 cau)
-
-**Muc dich:** (1) Phat hien nguoi tra loi khong tap trung (straight-lining); (2) Thu thap them y kien mo.
+**Quy ước thang điểm (hiển thị trên đầu mỗi section):**
 
 ```
-AC1. [ATTENTION CHECK — bat buoc]
-     Cau hoi nay de kiem tra su tap trung cua ban.
-     Vui long chon "Dong y" (so 4) cho cau nay.
-     Dang: Linear scale 1-5
-     → Neu tra loi KHAC 4: danh dau phieu nay de xem xet loai
+Vui lòng đọc kỹ từng câu và chọn MỨC ĐỘ ĐỒNG Ý của bạn:
 
-AC2. [ATTENTION CHECK — an trong cau Likert, TUY CHON]
-     "Toi dang doc ky tung cau hoi trong khao sat nay."
-     Dang: Linear scale 1-5
-     → Ky vong: Diem 4-5. Neu diem 1-2: dau hieu khong tap trung
+1 = Hoàn toàn không đồng ý
+2 = Không đồng ý
+3 = Trung lập / Không chắc chắn
+4 = Đồng ý
+5 = Hoàn toàn đồng ý
+```
 
-OE1. [CAU HOI MO 1 — tuy chon]
-     "Theo ban, dieu gi la THACH THUC LON NHAT ma sinh vien moi
-     ra truong gap phai lien quan den AI? (Tra loi ngan 1-2 cau)"
-     Dang: Paragraph (tu do)
-     → Khong bat buoc, giup bo sung du lieu dinh tinh
+**Dạng trên Google Form:** Linear scale (1 đến 5) cho mỗi câu
 
-OE2. [CAU HOI MO 2 — tuy chon]
-     "Ban co muon chia se them dieu gi ve trai nghiem cua minh
-     voi AI trong hoc tap va cong viec khong?"
-     Dang: Paragraph (tu do)
-     → Khong bat buoc
+---
+
+### SECTION 3: Nhận thức về AI Displacement (DIS — 5 items + 1 reverse)
+
+**Định nghĩa thao tác:** Mức độ sinh viên nhận thức rằng AI có khả năng thay thế các nhiệm vụ/công việc entry-level mà họ sẽ đảm nhận sau tốt nghiệp.
+
+**Nguồn tham khảo thang đo:** Tự phát triển dựa trên Brynjolfsson et al. (2025) — khung automation vs. augmentation; Eloundou et al. (2023) — khái niệm task-level exposure.
+
+**Hướng dẫn trên form:** *"Những câu hỏi sau đây hỏi về NHẬN THỨC CỦA BẠN về khả năng AI thay thế công việc. Không có câu trả lời đúng hay sai."*
+
+| Mã | Item (Câu hỏi khảo sát) | Thang | Ghi chú |
+|----|------------------------|-------|---------|
+| DIS1 | Tôi cho rằng AI có thể thay thế nhiều nhiệm vụ đơn giản trong công việc mà sinh viên mới ra trường thường làm (ví dụ: nhập liệu, tra cứu, tóm tắt, dịch thuật cơ bản). | 1-5 | |
+| DIS2 | Tôi lo ngại rằng cơ hội việc làm cho sinh viên mới tốt nghiệp sẽ giảm đi do AI trong 3-5 năm tới. | 1-5 | |
+| DIS3 | Tôi đã quan sát thấy (hoặc nghe nói) một số vị trí tuyển dụng đầu vào (entry-level) tại các công ty đã giảm nhu cầu tuyển người vì có AI. | 1-5 | |
+| DIS4 | Tôi tin rằng trong 5 năm tới, AI sẽ thay thế đáng kể các công việc có tính chất lặp đi lặp lại mà SV mới ra trường thường đảm nhận. | 1-5 | |
+| DIS5 | Tôi cảm thấy áp lực phải cạnh tranh với AI trong việc tìm kiếm việc làm phù hợp với trình độ của mình. | 1-5 | |
+| DIS6_R | Tôi không nghĩ rằng AI có thể thay thế được bất kỳ phần nào trong công việc mà tôi hướng tới. | 1-5 | **REVERSE-CODED** (khi nhập SPSS: 6 - điểm trả lời) |
+
+> **Cách tính DIS khi phân tích:** Trung bình (DIS1 + DIS2 + DIS3 + DIS4 + DIS5 + DIS6_R_reversed) / 6. Nếu Cronbach's Alpha < 0.6, xem xét loại DIS6_R.
+
+---
+
+### SECTION 4: Nhận thức về AI Augmentation (AUG — 5 items + 1 reverse)
+
+**Định nghĩa thao tác:** Mức độ sinh viên nhận thức rằng AI có thể hỗ trợ, nâng cao năng suất và tạo ra cơ hội mới trong công việc.
+
+**Nguồn tham khảo thang đo:** Tự phát triển dựa trên ILO/Gmyrek et al. (2023) — khung augmentation; Brynjolfsson et al. (2025) — nghề có tính augmentation vẫn tăng trưởng.
+
+**Hướng dẫn trên form:** *"Những câu hỏi sau đây hỏi về NHẬN THỨC CỦA BẠN về khả năng AI hỗ trợ con người trong công việc."*
+
+| Mã | Item (Câu hỏi khảo sát) | Thang | Ghi chú |
+|----|------------------------|-------|---------|
+| AUG1 | Tôi tin rằng AI có thể giúp sinh viên mới ra trường làm việc hiệu quả hơn, ví dụ như viết email, phân tích dữ liệu, hoặc tìm kiếm thông tin nhanh hơn. | 1-5 | |
+| AUG2 | Việc sử dụng các công cụ AI (như ChatGPT, Copilot, Gemini) giúp tôi hoàn thành công việc/học tập nhanh hơn và chất lượng hơn so với không dùng. | 1-5 | |
+| AUG3 | Tôi cho rằng AI sẽ tạo ra nhiều loại hình công việc mới mà trước đây chưa tồn tại (ví dụ: AI prompt engineer, AI trainer, AI ethics officer). | 1-5 | |
+| AUG4 | Tôi nhận thấy những người biết sử dụng AI thành thạo có lợi thế cạnh tranh lớn hơn trong tuyển dụng và thăng tiến. | 1-5 | |
+| AUG5 | Tôi tin rằng AI giúp sinh viên mới ra trường phát triển sự nghiệp nhanh hơn nhờ tự động hóa các nhiệm vụ thủ công, để tập trung vào nhiệm vụ sáng tạo. | 1-5 | |
+| AUG6_R | Tôi không thấy AI mang lại lợi ích gì đáng kể cho công việc của sinh viên mới ra trường. | 1-5 | **REVERSE-CODED** |
+
+---
+
+### SECTION 5: Khoảng cách Kỹ năng (SKG — 5 items)
+
+**Định nghĩa thao tác:** Mức độ sinh viên cảm nhận sự chênh lệch giữa kỹ năng được đào tạo tại đại học và kỹ năng AI/số mà thị trường lao động đang yêu cầu.
+
+**Nguồn tham khảo thang đo:** Tự phát triển dựa trên Portocarrero Ramos et al. (2025); Forbes et al. (2025) — 72% thay đổi kỹ năng ASEAN; Phạm Thị Hồng Hạnh et al. (2025) — 76% DN yêu cầu kỹ năng AI.
+
+**Hướng dẫn trên form:** *"Những câu hỏi sau đây hỏi về KHOẢNG CÁCH giữa những gì bạn được học tại trường và những gì thị trường lao động đang cần."*
+
+| Mã | Item (Câu hỏi khảo sát) | Thang | Ghi chú |
+|----|------------------------|-------|---------|
+| SKG1 | Chương trình đào tạo đại học của tôi chưa trang bị đủ kỹ năng về AI và công nghệ số mà nhà tuyển dụng đang yêu cầu. | 1-5 | |
+| SKG2 | Tôi nhận thấy có khoảng cách lớn giữa những gì được dạy ở trường và những gì nhà tuyển dụng thực sự cần về kỹ năng AI/công nghệ. | 1-5 | |
+| SKG3 | Tôi phải tự học thêm nhiều kỹ năng AI/số bên ngoài chương trình chính khóa (từ YouTube, Coursera, tự nghiên cứu...) để đáp ứng yêu cầu công việc. | 1-5 | |
+| SKG4 | Nhiều kỹ năng AI mà nhà tuyển dụng yêu cầu hiện nay (ví dụ: sử dụng ChatGPT, phân tích dữ liệu bằng AI, prompt engineering) chưa được dạy tại trường của tôi. | 1-5 | |
+| SKG5 | Tôi cảm thấy chưa sẵn sàng về mặt kỹ năng công nghệ/AI khi bước vào thị trường lao động sau tốt nghiệp. | 1-5 | |
+
+---
+
+### SECTION 6: Năng lực AI Cá nhân (AIC — 5 items) ← tăng từ 4 lên 5
+
+**Định nghĩa thao tác:** Mức độ sinh viên tự đánh giá khả năng sử dụng các công cụ và ứng dụng AI trong học tập và công việc.
+
+**Nguồn tham khảo thang đo:** Tự phát triển dựa trên Portocarrero Ramos et al. (2025) — AI skills và employability; bài VN trên Tạp chí KT&ĐB.
+
+**Hướng dẫn trên form:** *"Những câu hỏi sau đây hỏi về KHẢ NĂNG sử dụng AI của bạn hiện tại. Hãy tự đánh giá trung thực."*
+
+| Mã | Item (Câu hỏi khảo sát) | Thang | Ghi chú |
+|----|------------------------|-------|---------|
+| AIC1 | Tôi có thể sử dụng thành thạo ít nhất một công cụ AI (ví dụ: ChatGPT, Gemini, Copilot, Midjourney, Claude) để hỗ trợ học tập hoặc công việc. | 1-5 | |
+| AIC2 | Tôi biết cách viết chỉ thị (prompt) hiệu quả để nhận được kết quả chất lượng từ các công cụ AI. | 1-5 | |
+| AIC3 | Tôi có khả năng đánh giá và kiểm tra tính chính xác của nội dung do AI tạo ra trước khi sử dụng (không tin AI mù quáng). | 1-5 | |
+| AIC4 | Tôi thường xuyên cập nhật kiến thức và kỹ năng mới về AI thông qua tự học, khóa học online, hoặc thực hành. | 1-5 | |
+| AIC5 | Tôi có thể kết hợp nhiều công cụ AI khác nhau để hoàn thành một nhiệm vụ phức tạp (ví dụ: dùng AI nghiên cứu + AI viết + AI trình bày). | 1-5 | **MỚI — bổ sung theo khuyến nghị reviewer** |
+
+---
+
+### SECTION 7: Mức độ Sẵn sàng Nghề nghiệp (CRD — 5 items) — BIẾN PHỤ THUỘC
+
+**Định nghĩa thao tác:** Mức độ sinh viên cảm thấy sẵn sàng và tự tin để bước vào thị trường lao động trong bối cảnh AI đang thay đổi cấu trúc việc làm.
+
+**Nguồn tham khảo thang đo:** Tự phát triển dựa trên Bankins et al. (2024) — career stage theory; Portocarrero Ramos et al. (2025) — tự đánh giá sẵn sàng của SV.
+
+**Hướng dẫn trên form:** *"Những câu hỏi sau đây hỏi về MỨC ĐỘ SẴN SÀNG của bạn khi bước vào thị trường lao động có AI."*
+
+| Mã | Item (Câu hỏi khảo sát) | Thang | Ghi chú |
+|----|------------------------|-------|---------|
+| CRD1 | Tôi cảm thấy tự tin với khả năng tìm được việc làm phù hợp sau khi tốt nghiệp, kể cả khi AI đang thay đổi nhiều công việc. | 1-5 | |
+| CRD2 | Tôi tin rằng bộ kỹ năng hiện tại của tôi (cả kỹ năng chuyên môn lẫn kỹ năng AI) đủ để cạnh tranh trong thị trường lao động. | 1-5 | |
+| CRD3 | Tôi đã có kế hoạch rõ ràng để phát triển thêm các kỹ năng giúp mình thích ứng với thay đổi của thị trường lao động do AI. | 1-5 | |
+| CRD4 | Tôi sẵn sàng thay đổi hoặc điều chỉnh định hướng nghề nghiệp nếu AI ảnh hưởng đáng kể đến lĩnh vực tôi đang theo đuổi. | 1-5 | |
+| CRD5 | Nhìn chung, tôi cảm thấy SẴN SÀNG và KHÔNG QUÁ LO LẮNG khi bước vào thị trường lao động trong kỷ nguyên AI. | 1-5 | |
+
+---
+
+### SECTION 8: Nhận thức Tác động Đa chiều (MUL — 5 items) — BIẾN ĐIỀU TIẾT ← tăng từ 4 lên 5
+
+**Định nghĩa thao tác:** Mức độ sinh viên có nhận thức toàn diện về cả mặt tích cực (augmentation) và tiêu cực (displacement) của AI, đồng thời hiểu rằng tác động của AI khác nhau tùy theo nhiệm vụ, ngành nghề và bối cảnh.
+
+**Nguồn tham khảo thang đo:** Tự phát triển dựa trên task-based framework (Autor, 2013); khung augmentation vs. automation (Brynjolfsson); phân tích đa chiều của ILO (Gmyrek et al., 2023).
+
+**Hướng dẫn trên form:** *"Những câu hỏi cuối cùng hỏi về CÁI NHÌN TỔNG THỂ của bạn về AI và việc làm."*
+
+| Mã | Item (Câu hỏi khảo sát) | Thang | Ghi chú |
+|----|------------------------|-------|---------|
+| MUL1 | Tôi hiểu rằng AI vừa có thể thay thế một số nhiệm vụ, vừa có thể hỗ trợ và tạo ra nhiệm vụ mới — không đơn thuần chỉ là "mất việc" hay "được việc". | 1-5 | |
+| MUL2 | Tôi nhận thức rằng tác động của AI khác nhau tùy theo từng ngành nghề và từng nhiệm vụ cụ thể, không phải ai cũng bị ảnh hưởng như nhau. | 1-5 | |
+| MUL3 | Tôi thường tìm hiểu thông tin từ nhiều nguồn khác nhau (báo chí, nghiên cứu, doanh nghiệp, mạng xã hội) để có cái nhìn cân đối về AI và việc làm. | 1-5 | |
+| MUL4 | Tôi có thể phân tích được trong công việc mình hướng tới, nhiệm vụ nào AI có thể làm thay và nhiệm vụ nào vẫn cần sự sáng tạo/phán đoán của con người. | 1-5 | |
+| MUL5 | Tôi cho rằng để thích ứng với AI, cần phải hiểu rõ CẢ mặt tích cực LẪN tiêu cực của nó, chứ không chỉ tập trung vào một phía. | 1-5 | **MỚI — bổ sung theo khuyến nghị reviewer** |
+
+---
+
+### SECTION 9: Câu hỏi Kiểm tra & Câu hỏi Mở (4 câu)
+
+**Mục đích:** (1) Phát hiện người trả lời không tập trung (straight-lining); (2) Thu thập thêm ý kiến mở.
+
+```
+AC1. [ATTENTION CHECK — bắt buộc]
+     Câu hỏi này để kiểm tra sự tập trung của bạn.
+     Vui lòng chọn "Đồng ý" (số 4) cho câu này.
+     Dạng: Linear scale 1-5
+     → Nếu trả lời KHÁC 4: đánh dấu phiếu này để xem xét loại
+
+AC2. [ATTENTION CHECK — ẩn trong câu Likert, TÙY CHỌN]
+     "Tôi đang đọc kỹ từng câu hỏi trong khảo sát này."
+     Dạng: Linear scale 1-5
+     → Kỳ vọng: Điểm 4-5. Nếu điểm 1-2: dấu hiệu không tập trung
+
+OE1. [CÂU HỎI MỞ 1 — tùy chọn]
+     "Theo bạn, điều gì là THÁCH THỨC LỚN NHẤT mà sinh viên mới
+     ra trường gặp phải liên quan đến AI? (Trả lời ngắn 1-2 câu)"
+     Dạng: Paragraph (tự do)
+     → Không bắt buộc, giúp bổ sung dữ liệu định tính
+
+OE2. [CÂU HỎI MỞ 2 — tùy chọn]
+     "Bạn có muốn chia sẻ thêm điều gì về trải nghiệm của mình
+     với AI trong học tập và công việc không?"
+     Dạng: Paragraph (tự do)
+     → Không bắt buộc
 ```
 
 ---
 
-### SECTION 10: Cam on & Ket thuc
+### SECTION 10: Cảm ơn & Kết thúc
 
 ```
 ═══════════════════════════════════════════════════════════════
-CAM ON BAN DA HOAN THANH KHAO SAT!
+CẢM ƠN BẠN ĐÃ HOÀN THÀNH KHẢO SÁT!
 
-Cau tra loi cua ban rat co gia tri cho nghien cuu nay.
-Thong tin cua ban duoc bao mat hoan toan.
+Câu trả lời của bạn rất có giá trị cho nghiên cứu này.
+Thông tin của bạn được bảo mật hoàn toàn.
 
-Neu ban muon nhan ket qua nghien cuu sau khi hoan thanh,
-vui long de lai email (TUY CHON — hoan toan khong bat buoc):
+Nếu bạn muốn nhận kết quả nghiên cứu sau khi hoàn thành,
+vui lòng để lại email (TÙY CHỌN — hoàn toàn không bắt buộc):
 [________________________]
 
-Neu ban co ban be la sinh vien nam cuoi hoac moi ra truong,
-xin hay chia se link khao sat nay. Cam on ban rat nhieu!
+Nếu bạn có bạn bè là sinh viên năm cuối hoặc mới ra trường,
+xin hãy chia sẻ link khảo sát này. Cảm ơn bạn rất nhiều!
 
-Lien he nghien cuu vien: [Email/SDT]
+Liên hệ nghiên cứu viên: [Email/SĐT]
 ═══════════════════════════════════════════════════════════════
 ```
 
 ---
 
-## 1.4 BANG TONG HOP THANG DO (BAN CAP NHAT)
+## 1.4 BẢNG TỔNG HỢP THANG ĐO (BẢN CẬP NHẬT)
 
-| Bien | Ky hieu | So items | Loai | Reverse-coded | Nguon chinh |
+| Biến | Ký hiệu | Số items | Loại | Reverse-coded | Nguồn chính |
 |------|---------|----------|------|---------------|-------------|
-| Nhan thuc AI Displacement | DIS | 5 + 1R | Doc lap | DIS6_R | Brynjolfsson (2025); Eloundou (2023) |
-| Nhan thuc AI Augmentation | AUG | 5 + 1R | Doc lap | AUG6_R | ILO/Gmyrek (2023); Brynjolfsson (2025) |
-| Khoang cach Ky nang | SKG | 5 | Doc lap | — | Portocarrero Ramos (2025); Forbes (2025) |
-| Nang luc AI Ca nhan | AIC | 5 | Doc lap | — | Portocarrero Ramos (2025); bai VN KT&DB |
-| San sang Nghe nghiep | CRD | 5 | Phu thuoc | — | Bankins (2024); Portocarrero Ramos (2025) |
-| Nhan thuc Da chieu | MUL | 5 | Dieu tiet | — | Task-based framework; ILO (2023) |
-| Attention check | AC | 2 | Kiem tra | — | — |
-| Cau hoi mo | OE | 2 | Dinh tinh bo sung | — | — |
-| **TONG LIKERT** | | **30 + 2R + 2AC = 34** | | | |
-| **TONG FORM** | | **34 + 10 demographic + 2 OE = 46 cau** | | | |
+| Nhận thức AI Displacement | DIS | 5 + 1R | Độc lập | DIS6_R | Brynjolfsson (2025); Eloundou (2023) |
+| Nhận thức AI Augmentation | AUG | 5 + 1R | Độc lập | AUG6_R | ILO/Gmyrek (2023); Brynjolfsson (2025) |
+| Khoảng cách Kỹ năng | SKG | 5 | Độc lập | — | Portocarrero Ramos (2025); Forbes (2025) |
+| Năng lực AI Cá nhân | AIC | 5 | Độc lập | — | Portocarrero Ramos (2025); bài VN KT&ĐB |
+| Sẵn sàng Nghề nghiệp | CRD | 5 | Phụ thuộc | — | Bankins (2024); Portocarrero Ramos (2025) |
+| Nhận thức Đa chiều | MUL | 5 | Điều tiết | — | Task-based framework; ILO (2023) |
+| Attention check | AC | 2 | Kiểm tra | — | — |
+| Câu hỏi mở | OE | 2 | Định tính bổ sung | — | — |
+| **TỔNG LIKERT** | | **30 + 2R + 2AC = 34** | | | |
+| **TỔNG FORM** | | **34 + 10 demographic + 2 OE = 46 câu** | | | |
 
 ---
 
-## 1.5 Huong dan Nhap lieu va Ma hoa SPSS
+## 1.5 Hướng dẫn Nhập liệu và Mã hóa SPSS
 
-### 1.5.1 Cau truc file du lieu SPSS (.sav)
+### 1.5.1 Cấu trúc file dữ liệu SPSS (.sav)
 
 ```
-Ten cot        | Nhan (Label)                              | Loai      | Gia tri
+Tên cột        | Nhãn (Label)                              | Loại      | Giá trị
 ───────────────|───────────────────────────────────────────|───────────|────────────
-ID             | Ma phieu (tu dong tu Google Sheets)       | Numeric   | 1, 2, 3...
-Timestamp      | Thoi gian tra loi                         | Date      | dd/mm/yyyy hh:mm
-D1_GioiTinh    | Gioi tinh                                | Nominal   | 1=Nam, 2=Nu, 3=Khac, 4=KTL
-D2_Tuoi        | Nhom tuoi                                | Ordinal   | 1=20-21, 2=22-23, 3=24-25, 4=26-27
-D3_Truong      | Truong dai hoc                           | String    | Ten truong
-D4_Nganh       | Nganh hoc                                | Nominal   | 1=CNTT, 2=KT/QTKD, 3=KyThuat, 4=KHXH, 5=YDuoc, 6=GD, 7=NLN, 8=Khac
-D5_TinhTrang   | Tinh trang hoc tap/cong viec             | Nominal   | 1=SVnamcuoi, 2=TimViec, 3=LamDungNganh, 4=LamTraiNganh, 5=HocTiep, 6=Khac
-D6_KinhNghiem  | Thoi gian da lam viec                    | Ordinal   | 0=Chua, 1=<3thang, 2=3-6, 3=6-12, 4=1-2nam, 5=>2nam
-D7_MucDoAI     | Muc do su dung AI                        | Ordinal   | 1=Chua, 2=DaThu, 3=ThinhThoang, 4=ThuongXuyen, 5=ChuyenSau
-D8_ThuNhap     | Muc thu nhap                             | Ordinal   | 0=Chua, 1=<5tr, 2=5-10, 3=10-15, 4=15-20, 5=>20tr, 9=KTL
-D9_KhuVuc      | Khu vuc sinh song                        | Nominal   | 1=HCM, 2=HN, 3=DN, 4=CT, 5=Khac
-D10_NguonHoc   | Nguon hoc AI (nhieu lua chon)            | Multiple  | Ma hoa thanh 7 cot dummy (0/1)
+ID             | Mã phiếu (tự động từ Google Sheets)       | Numeric   | 1, 2, 3...
+Timestamp      | Thời gian trả lời                         | Date      | dd/mm/yyyy hh:mm
+D1_GioiTinh    | Giới tính                                | Nominal   | 1=Nam, 2=Nữ, 3=Khác, 4=KTL
+D2_Tuoi        | Nhóm tuổi                                | Ordinal   | 1=20-21, 2=22-23, 3=24-25, 4=26-27
+D3_Truong      | Trường đại học                           | String    | Tên trường
+D4_Nganh       | Ngành học                                | Nominal   | 1=CNTT, 2=KT/QTKD, 3=KỹThuật, 4=KHXH, 5=YDược, 6=GD, 7=NLN, 8=Khác
+D5_TinhTrang   | Tình trạng học tập/công việc             | Nominal   | 1=SVnămcuối, 2=TìmViệc, 3=LàmĐúngNgành, 4=LàmTráiNgành, 5=HọcTiếp, 6=Khác
+D6_KinhNghiem  | Thời gian đã làm việc                    | Ordinal   | 0=Chưa, 1=<3tháng, 2=3-6, 3=6-12, 4=1-2năm, 5=>2năm
+D7_MucDoAI     | Mức độ sử dụng AI                        | Ordinal   | 1=Chưa, 2=ĐãThử, 3=ThỉnhThoảng, 4=ThườngXuyên, 5=ChuyênSâu
+D8_ThuNhap     | Mức thu nhập                             | Ordinal   | 0=Chưa, 1=<5tr, 2=5-10, 3=10-15, 4=15-20, 5=>20tr, 9=KTL
+D9_KhuVuc      | Khu vực sinh sống                        | Nominal   | 1=HCM, 2=HN, 3=ĐN, 4=CT, 5=Khác
+D10_NguonHoc   | Nguồn học AI (nhiều lựa chọn)            | Multiple  | Mã hóa thành 7 cột dummy (0/1)
 DIS1           | DIS Item 1                               | Scale     | 1-5
 DIS2           | DIS Item 2                               | Scale     | 1-5
 DIS3           | DIS Item 3                               | Scale     | 1-5
 DIS4           | DIS Item 4                               | Scale     | 1-5
 DIS5           | DIS Item 5                               | Scale     | 1-5
-DIS6_R         | DIS Item 6 (reverse)                     | Scale     | 1-5 (chua dao)
-DIS6_R_rev     | DIS Item 6 (da dao nguoc)                | Compute   | 6 - DIS6_R
+DIS6_R         | DIS Item 6 (reverse)                     | Scale     | 1-5 (chưa đảo)
+DIS6_R_rev     | DIS Item 6 (đã đảo ngược)                | Compute   | 6 - DIS6_R
 AUG1-AUG5     | AUG Items 1-5                             | Scale     | 1-5
 AUG6_R         | AUG Item 6 (reverse)                     | Scale     | 1-5
-AUG6_R_rev     | AUG Item 6 (da dao nguoc)                | Compute   | 6 - AUG6_R
+AUG6_R_rev     | AUG Item 6 (đã đảo ngược)                | Compute   | 6 - AUG6_R
 SKG1-SKG5     | SKG Items 1-5                             | Scale     | 1-5
 AIC1-AIC5     | AIC Items 1-5                             | Scale     | 1-5
 CRD1-CRD5     | CRD Items 1-5                             | Scale     | 1-5
 MUL1-MUL5     | MUL Items 1-5                             | Scale     | 1-5
-AC1            | Attention check 1                        | Scale     | 1-5 (ky vong = 4)
-AC2            | Attention check 2                        | Scale     | 1-5 (ky vong = 4-5)
-OE1            | Cau hoi mo 1                             | String    | Text
-OE2            | Cau hoi mo 2                             | String    | Text
-DIS_mean       | Trung binh DIS                           | Compute   | Mean(DIS1:DIS5, DIS6_R_rev)
-AUG_mean       | Trung binh AUG                           | Compute   | Mean(AUG1:AUG5, AUG6_R_rev)
-SKG_mean       | Trung binh SKG                           | Compute   | Mean(SKG1:SKG5)
-AIC_mean       | Trung binh AIC                           | Compute   | Mean(AIC1:AIC5)
-CRD_mean       | Trung binh CRD                           | Compute   | Mean(CRD1:CRD5)
-MUL_mean       | Trung binh MUL                           | Compute   | Mean(MUL1:MUL5)
+AC1            | Attention check 1                        | Scale     | 1-5 (kỳ vọng = 4)
+AC2            | Attention check 2                        | Scale     | 1-5 (kỳ vọng = 4-5)
+OE1            | Câu hỏi mở 1                             | String    | Text
+OE2            | Câu hỏi mở 2                             | String    | Text
+DIS_mean       | Trung bình DIS                           | Compute   | Mean(DIS1:DIS5, DIS6_R_rev)
+AUG_mean       | Trung bình AUG                           | Compute   | Mean(AUG1:AUG5, AUG6_R_rev)
+SKG_mean       | Trung bình SKG                           | Compute   | Mean(SKG1:SKG5)
+AIC_mean       | Trung bình AIC                           | Compute   | Mean(AIC1:AIC5)
+CRD_mean       | Trung bình CRD                           | Compute   | Mean(CRD1:CRD5)
+MUL_mean       | Trung bình MUL                           | Compute   | Mean(MUL1:MUL5)
 ```
 
-### 1.5.2 Quy trinh nhap va lam sach du lieu
+### 1.5.2 Quy trình nhập và làm sạch dữ liệu
 
 ```
-BUOC 1: Xuat du lieu tu Google Forms
+BƯỚC 1: Xuất dữ liệu từ Google Forms
         Google Forms → Responses → Spreadsheet → Download .csv
 
-BUOC 2: Lam sach trong Google Sheets / Excel
-        a) Xoa cot Timestamp (khong can) hoac giu de kiem tra
-        b) Tao cot ID tu dong (1, 2, 3...)
-        c) Kiem tra va loai phieu khong hop le:
-           - AC1 ≠ 4 → danh dau
-           - Thoi gian tra loi < 3 phut → danh dau
-           - Tat ca Likert cung 1 gia tri (straight-lining) → danh dau
-           - Cau tra loi D1-D10 khong day du → danh dau
-        d) Quyet dinh loai hoac giu (ghi lai ly do)
+BƯỚC 2: Làm sạch trong Google Sheets / Excel
+        a) Xóa cột Timestamp (không cần) hoặc giữ để kiểm tra
+        b) Tạo cột ID tự động (1, 2, 3...)
+        c) Kiểm tra và loại phiếu không hợp lệ:
+           - AC1 ≠ 4 → đánh dấu
+           - Thời gian trả lời < 3 phút → đánh dấu
+           - Tất cả Likert cùng 1 giá trị (straight-lining) → đánh dấu
+           - Câu trả lời D1-D10 không đầy đủ → đánh dấu
+        d) Quyết định loại hoặc giữ (ghi lại lý do)
 
-BUOC 3: Ma hoa du lieu
-        a) Ma hoa D10 (nhieu lua chon) thanh 7 cot dummy:
-           D10_ChinhKhoa (0/1), D10_Online (0/1), D10_TuHoc (0/1),
-           D10_CongTy (0/1), D10_CLB (0/1), D10_BanBe (0/1), D10_ChuaHoc (0/1)
-        b) Dao nguoc diem reverse-coded:
+BƯỚC 3: Mã hóa dữ liệu
+        a) Mã hóa D10 (nhiều lựa chọn) thành 7 cột dummy:
+           D10_ChínhKhóa (0/1), D10_Online (0/1), D10_TựHọc (0/1),
+           D10_CôngTy (0/1), D10_CLB (0/1), D10_BạnBè (0/1), D10_ChưaHọc (0/1)
+        b) Đảo ngược điểm reverse-coded:
            DIS6_R_rev = 6 - DIS6_R
            AUG6_R_rev = 6 - AUG6_R
 
-BUOC 4: Nhap vao SPSS
-        File → Open → Data → chon file .csv
-        Chuyen sang tab Variable View:
-        - Dat ten cot (Name), nhan (Label), loai (Type/Measure)
-        - Dat Values cho cac bien Nominal/Ordinal
-        - Dat Missing values: 9 = Khong muon tra loi
+BƯỚC 4: Nhập vào SPSS
+        File → Open → Data → chọn file .csv
+        Chuyển sang tab Variable View:
+        - Đặt tên cột (Name), nhãn (Label), loại (Type/Measure)
+        - Đặt Values cho các biến Nominal/Ordinal
+        - Đặt Missing values: 9 = Không muốn trả lời
 
-BUOC 5: Tinh bien tong hop
+BƯỚC 5: Tính biến tổng hợp
         Transform → Compute Variable:
         DIS_mean = MEAN(DIS1, DIS2, DIS3, DIS4, DIS5, DIS6_R_rev)
         AUG_mean = MEAN(AUG1, AUG2, AUG3, AUG4, AUG5, AUG6_R_rev)
@@ -470,357 +470,357 @@ BUOC 5: Tinh bien tong hop
         CRD_mean = MEAN(CRD1, CRD2, CRD3, CRD4, CRD5)
         MUL_mean = MEAN(MUL1, MUL2, MUL3, MUL4, MUL5)
 
-BUOC 6: Kiem tra outlier
+BƯỚC 6: Kiểm tra outlier
         Analyze → Descriptive Statistics → Explore
-        - Boxplot cho tung bien _mean
-        - Z-score: neu |Z| > 3 → xem xet xu ly
+        - Boxplot cho từng biến _mean
+        - Z-score: nếu |Z| > 3 → xem xét xử lý
 ```
 
-### 1.5.3 Tieu chi loai phieu khong hop le
+### 1.5.3 Tiêu chí loại phiếu không hợp lệ
 
-| Tieu chi | Cach phat hien | Xu ly |
+| Tiêu chí | Cách phát hiện | Xử lý |
 |----------|----------------|-------|
-| Tra loi qua nhanh | Timestamp < 3 phut | Loai |
-| Khong qua attention check | AC1 ≠ 4 | Loai |
-| Straight-lining | SD cua tat ca Likert = 0 (cung 1 so) | Loai |
-| Thieu nhieu du lieu | >20% cau khong tra loi | Loai |
-| Khong dung doi tuong | Tuoi ngoai 20-27 HOAC khong phai SV/cuu SV | Loai |
-| Mau thuan ro rang | VD: "Chua bao gio dung AI" nhung AIC1-5 deu = 5 | Xem xet loai |
+| Trả lời quá nhanh | Timestamp < 3 phút | Loại |
+| Không qua attention check | AC1 ≠ 4 | Loại |
+| Straight-lining | SD của tất cả Likert = 0 (cùng 1 số) | Loại |
+| Thiếu nhiều dữ liệu | >20% câu không trả lời | Loại |
+| Không đúng đối tượng | Tuổi ngoài 20-27 HOẶC không phải SV/cựu SV | Loại |
+| Mâu thuẫn rõ ràng | VD: "Chưa bao giờ dùng AI" nhưng AIC1-5 đều = 5 | Xem xét loại |
 
-> **Du phong:** Phat 240-260 phieu de sau khi loai con >= 200 phieu hop le.
+> **Dự phòng:** Phát 240-260 phiếu để sau khi loại còn >= 200 phiếu hợp lệ.
 
 ---
 
 # =============================================
-# PHAN 2: CAU HOI PHONG VAN BAN CAU TRUC
+# PHẦN 2: CÂU HỎI PHỎNG VẤN BÁN CẤU TRÚC
 # =============================================
 
-## 2.0 Huong dan Chung cho Nguoi Phong van
+## 2.0 Hướng dẫn Chung cho Người Phỏng vấn
 
 ```
-TRUOC PHONG VAN:
-1. Gui email/tin nhan gioi thieu + phieu dong thuan it nhat 3 ngay truoc
-2. Xac nhan lich hen (ngay, gio, dia diem / link Zoom)
-3. Chuan bi: may ghi am, so tay, in cau hoi, nuoc uong
-4. Test micro va Zoom truoc 15 phut (neu phong van online)
+TRƯỚC PHỎNG VẤN:
+1. Gửi email/tin nhắn giới thiệu + phiếu đồng thuận ít nhất 3 ngày trước
+2. Xác nhận lịch hẹn (ngày, giờ, địa điểm / link Zoom)
+3. Chuẩn bị: máy ghi âm, sổ tay, in câu hỏi, nước uống
+4. Test micro và Zoom trước 15 phút (nếu phỏng vấn online)
 
-TRONG PHONG VAN:
-1. Mo dau: Gioi thieu ban than, de tai, muc dich (2-3 phut)
-2. Xin phep ghi am (bat buoc co su dong y bang loi)
-3. Hoi theo thu tu nhung LINH HOAT — co the doi thu tu hoac them
-   cau hoi tha (probe) theo cau tra loi cua nguoi tham gia
-4. Thoi luong: 30-45 phut (khong nen qua 60 phut)
-5. Ket thuc: Hoi "Co dieu gi ban muon chia se them khong?"
-6. Cam on va thong bao ve buoc tiep theo
+TRONG PHỎNG VẤN:
+1. Mở đầu: Giới thiệu bản thân, đề tài, mục đích (2-3 phút)
+2. Xin phép ghi âm (bắt buộc có sự đồng ý bằng lời)
+3. Hỏi theo thứ tự nhưng LINH HOẠT — có thể đổi thứ tự hoặc thêm
+   câu hỏi thả (probe) theo câu trả lời của người tham gia
+4. Thời lượng: 30-45 phút (không nên quá 60 phút)
+5. Kết thúc: Hỏi "Có điều gì bạn muốn chia sẻ thêm không?"
+6. Cảm ơn và thông báo về bước tiếp theo
 
-SAU PHONG VAN:
-1. Ghi chu nhanh cam nhan, diem noi bat (trong 30 phut dau)
-2. Chep ban (transcription) trong vong 24-48 gio
-3. Gui ban chep cho nguoi tham gia xac nhan (member checking)
-4. Luu file ghi am + ban chep co ma hoa (VD: PV-SV01, PV-HR01)
-```
-
----
-
-## 2.1 Script Mo dau Phong van (Doc truoc khi bat dau)
-
-```
-"Xin chao anh/chi [Ten],
-
-Cam on anh/chi da danh thoi gian tham gia phong van hom nay.
-Toi la [Ten], sinh vien [Nganh] truong [Truong].
-
-Hien toi dang thuc hien de tai nghien cuu khoa hoc ve "Tac dong
-cua tri tue nhan tao den thi truong lao dong va sinh vien moi
-ra truong". Buoi phong van nay giup toi hieu sau hon ve trai
-nghiem va goc nhin cua anh/chi ve van de nay.
-
-Mot so luu y:
-- Buoi phong van keo dai khoang 30-45 phut
-- Khong co cau tra loi dung hay sai — toi muon nghe suy nghi
-  that cua anh/chi
-- Voi su dong y cua anh/chi, toi se ghi am de dam bao ghi
-  chinh xac noi dung. Ban ghi am chi dung cho muc dich
-  nghien cuu va se duoc bao mat hoan toan
-- Danh tinh cua anh/chi se duoc ma hoa trong bao cao
-  (vi du: 'Nguoi tham gia SV03')
-- Anh/chi co quyen dung bat cu luc nao hoac khong tra loi
-  bat ky cau hoi nao
-
-Anh/chi co dong y tham gia va cho phep ghi am khong?
-
-[Cho xac nhan → bat dau ghi am]
-
-Vang, bay gio chung ta bat dau nhe."
+SAU PHỎNG VẤN:
+1. Ghi chú nhanh cảm nhận, điểm nổi bật (trong 30 phút đầu)
+2. Chép bản (transcription) trong vòng 24-48 giờ
+3. Gửi bản chép cho người tham gia xác nhận (member checking)
+4. Lưu file ghi âm + bản chép có mã hóa (VD: PV-SV01, PV-HR01)
 ```
 
 ---
 
-## 2.2 Nhom 1: Sinh vien / Cuu sinh vien (7 cau + probe)
-
-**Doi tuong:** SV nam cuoi hoac cuu SV moi tot nghiep (0-2 nam), 22-25 tuoi, da nganh
+## 2.1 Script Mở đầu Phỏng vấn (Đọc trước khi bắt đầu)
 
 ```
-PV-SV1: Ban co the chia se ve trai nghiem cua minh voi cac cong
-        cu AI (nhu ChatGPT, Gemini, Copilot...) trong hoc tap
-        va/hoac cong viec? Ban bat dau su dung tu khi nao va
-        su dung de lam gi?
-        → Muc dich: Kham pha muc do va cach thuc su dung AI (AIC, AUG)
-        → Probe:
-           • "Ban dung AI cu the cho nhung nhiem vu gi?"
-           • "Ban co the cho mot vi du cu the ve lan AI giup ban hieu qua nhat?"
-           • "Co tinh huong nao AI cho ket qua sai hoac khong huu ich khong?"
+"Xin chào anh/chị [Tên],
 
-PV-SV2: Theo ban, AI dang thay doi co hoi viec lam cho sinh vien
-        moi ra truong nhu the nao? Ban co the cho vi du cu the
-        tu nganh/linh vuc cua ban khong?
-        → Muc dich: Nhan thuc ve displacement va augmentation (DIS, AUG)
-        → Probe:
-           • "Ban thay co vi tri/cong viec nao da bi giam di vi AI khong?"
-           • "Nguoc lai, co cong viec nao MOI xuat hien nho AI khong?"
-           • "Giua 'AI thay the' va 'AI ho tro', ban thay mat nao ro rang hon?"
+Cảm ơn anh/chị đã dành thời gian tham gia phỏng vấn hôm nay.
+Tôi là [Tên], sinh viên [Ngành] trường [Trường].
 
-PV-SV3: Ban cam thay chuong trinh hoc o dai hoc da trang bi cho
-        ban nhung ky nang gi de lam viec voi AI? Co nhung ky nang
-        nao ban thay thieu ma phai tu hoc them?
-        → Muc dich: Khoang cach ky nang tu goc nhin SV (SKG)
-        → Probe:
-           • "Cu the mon hoc nao o truong giup ich nhat cho viec dung AI?"
-           • "Ky nang nao ban phai tu hoc? Hoc tu dau?"
-           • "Neu truong co day, ban nghi nen day nhu the nao?"
+Hiện tôi đang thực hiện đề tài nghiên cứu khoa học về "Tác động
+của trí tuệ nhân tạo đến thị trường lao động và sinh viên mới
+ra trường". Buổi phỏng vấn này giúp tôi hiểu sâu hơn về trải
+nghiệm và góc nhìn của anh/chị về vấn đề này.
 
-PV-SV4: Khi di xin viec hoac thuc tap, ban co gap yeu cau nao
-        ve ky nang AI tu nha tuyen dung khong? Ban da dap ung
-        duoc khong? Neu khong, ban da lam gi?
-        → Muc dich: Bang chung thuc te ve skill gap (SKG, CRD)
-        → Probe:
-           • "Nha tuyen dung hoi cu the ve ky nang AI gi?"
-           • "Ban co bi tu choi vi thieu ky nang AI khong?"
-           • "So voi ban be cung khoa, ban thay minh o dau ve ky nang AI?"
+Một số lưu ý:
+- Buổi phỏng vấn kéo dài khoảng 30-45 phút
+- Không có câu trả lời đúng hay sai — tôi muốn nghe suy nghĩ
+  thật của anh/chị
+- Với sự đồng ý của anh/chị, tôi sẽ ghi âm để đảm bảo ghi
+  chính xác nội dung. Bản ghi âm chỉ dùng cho mục đích
+  nghiên cứu và sẽ được bảo mật hoàn toàn
+- Danh tính của anh/chị sẽ được mã hóa trong báo cáo
+  (ví dụ: 'Người tham gia SV03')
+- Anh/chị có quyền dừng bất cứ lúc nào hoặc không trả lời
+  bất kỳ câu hỏi nào
 
-PV-SV5: Ban co lo ngai gi ve tuong lai nghe nghiep cua minh trong
-        boi canh AI phat trien manh? Ban dang lam gi de chuan bi?
-        → Muc dich: Muc do san sang va chien luoc ung pho (CRD)
-        → Probe:
-           • "Dieu gi khien ban lo ngai nhat?"
-           • "Ban co ke hoach cu the nao de nang cao ky nang khong?"
-           • "Ban co tin rang ky nang hien tai cua minh du de canh tranh khong?"
+Anh/chị có đồng ý tham gia và cho phép ghi âm không?
 
-PV-SV6: Theo ban, sinh vien can phat trien nhung ky nang cu the
-        nao de thich ung voi thi truong lao dong co AI? Ban co
-        the xep hang 3-5 ky nang quan trong nhat?
-        → Muc dich: Xac dinh ky nang uu tien (RQ4)
-        → Probe:
-           • "Tai sao ban chon nhung ky nang do?"
-           • "Trong 3-5 ky nang do, ky nang nao kho hoc nhat?"
-           • "Ky nang nao ban nghi AI KHONG the thay the duoc?"
+[Chờ xác nhận → bắt đầu ghi âm]
 
-PV-SV7: Neu ban co the thay doi mot dieu trong chuong trinh dao
-        tao dai hoc de giup sinh vien san sang hon voi AI, do
-        se la gi?
-        → Muc dich: De xuat cai tien dao tao (RQ4)
-        → Probe:
-           • "Ban muon thay doi o cap do nao? (mon hoc, phuong phap day, thuc tap...)"
-           • "Ban co biet truong nao dang lam tot viec nay khong?"
+Vâng, bây giờ chúng ta bắt đầu nhé."
 ```
 
 ---
 
-## 2.3 Nhom 2: Nha tuyen dung / HR (7 cau + probe)
+## 2.2 Nhóm 1: Sinh viên / Cựu sinh viên (7 câu + probe)
 
-**Doi tuong:** HR managers hoac quan ly tuyen dung tai doanh nghiep da ung dung AI; da nganh/quy mo
-
-```
-PV-HR1: Trong qua trinh tuyen dung sinh vien moi ra truong, anh/chi
-        nhan thay yeu cau ve ky nang da thay doi nhu the nao trong
-        2-3 nam gan day, dac biet lien quan den AI va cong nghe so?
-        → Muc dich: Su thay doi yeu cau ky nang (SKG)
-        → Probe:
-           • "Anh/chi co the cho vi du cu the ve ky nang moi duoc them vao JD?"
-           • "Truoc va sau khi co ChatGPT, yeu cau tuyen dung khac gi?"
-
-PV-HR2: Theo anh/chi, AI dang anh huong nhu the nao den cac vi tri
-        dau vao (entry-level) tai cong ty? Co vi tri nao da giam
-        hoac tang nhu cau tuyen dung do AI khong?
-        → Muc dich: Bang chung displacement va augmentation (DIS, AUG)
-        → Probe:
-           • "Co phong ban nao giam tuyen nguoi vi AI lam thay duoc khong?"
-           • "Co vi tri nao MOI duoc tao ra lien quan den AI khong?"
-
-PV-HR3: Khi danh gia ung vien la SV moi tot nghiep, anh/chi thay
-        ho thuong thieu nhung ky nang gi nhat, dac biet lien quan
-        den AI va cong nghe?
-        → Muc dich: Skill gap tu goc nhin nha tuyen dung (SKG)
-        → Probe:
-           • "Thieu ky nang cung (hard skills) hay ky nang mem (soft skills) nhieu hon?"
-           • "Ky nang nao khien anh/chi 'loai ngay' ung vien?"
-
-PV-HR4: Anh/chi co the mo ta "ung vien ly tuong" cho mot vi tri
-        entry-level tai cong ty trong boi canh AI hien nay? Can
-        nhung ky nang va pham chat gi?
-        → Muc dich: Hinh mau ky nang can thiet (RQ2, RQ4)
-        → Probe:
-           • "Ky nang AI chiem bao nhieu % trong tieu chi danh gia?"
-           • "Giua 'biet dung AI' va 'tu duy phan bien', cai nao quan trong hon?"
-
-PV-HR5: Cong ty cua anh/chi co chuong trinh dao tao noi bo nao
-        de giup nhan vien moi lam quen voi AI trong cong viec
-        khong? Hieu qua nhu the nao?
-        → Muc dich: Giai phap tu phia doanh nghiep (RQ4)
-        → Probe:
-           • "Dao tao bao lau? Noi dung gi?"
-           • "SV moi vao co bat kip khong?"
-
-PV-HR6: Theo anh/chi, cac truong dai hoc can thay doi gi trong
-        chuong trinh dao tao de sinh vien san sang hon voi thi
-        truong lao dong co AI?
-        → Muc dich: De xuat cai tien dao tao tu goc nhin DN (RQ4)
-        → Probe:
-           • "Truong nen tang thoi gian thuc hanh hay ly thuyet?"
-           • "Anh/chi co muon hop tac voi truong DH de dao tao SV khong?"
-
-PV-HR7: Trong 3-5 nam toi, anh/chi du doan xu huong tuyen dung
-        sinh vien moi ra truong se thay doi nhu the nao do AI?
-        → Muc dich: Du bao xu huong (bo sung thao luan)
-        → Probe:
-           • "Nganh nao se tuyen nhieu hon / it hon?"
-           • "Muc luong cho nguoi biet dung AI co cao hon khong?"
-```
-
----
-
-## 2.4 Nhom 3: Chuyen gia / Giang vien (7 cau + probe)
-
-**Doi tuong:** Giang vien DH hoac chuyen gia linh vuc CNTT, kinh te lao dong, giao duc
+**Đối tượng:** SV năm cuối hoặc cựu SV mới tốt nghiệp (0-2 năm), 22-25 tuổi, đa ngành
 
 ```
-PV-CG1: Tu goc nhin chuyen mon cua anh/chi, AI dang tac dong den
-        thi truong lao dong Viet Nam nhu the nao? Nhom lao dong
-        nao bi anh huong nhieu nhat?
-        → Muc dich: Goc nhin chuyen gia ve tac dong AI tai VN (DIS, AUG)
+PV-SV1: Bạn có thể chia sẻ về trải nghiệm của mình với các công
+        cụ AI (như ChatGPT, Gemini, Copilot...) trong học tập
+        và/hoặc công việc? Bạn bắt đầu sử dụng từ khi nào và
+        sử dụng để làm gì?
+        → Mục đích: Khám phá mức độ và cách thức sử dụng AI (AIC, AUG)
         → Probe:
-           • "So voi cac nuoc trong khu vuc, VN bi anh huong nhieu hay it hon?"
-           • "Nganh nao o VN bi anh huong ro nhat?"
+           • "Bạn dùng AI cụ thể cho những nhiệm vụ gì?"
+           • "Bạn có thể cho một ví dụ cụ thể về lần AI giúp bạn hiệu quả nhất?"
+           • "Có tình huống nào AI cho kết quả sai hoặc không hữu ích không?"
 
-PV-CG2: Theo anh/chi, khung phan tich nao (ly thuyet nao) phu hop
-        nhat de hieu tac dong cua AI den viec lam cua sinh vien
-        moi ra truong tai Viet Nam?
-        → Muc dich: Xac nhan va bo sung khung ly thuyet (Gap 5)
+PV-SV2: Theo bạn, AI đang thay đổi cơ hội việc làm cho sinh viên
+        mới ra trường như thế nào? Bạn có thể cho ví dụ cụ thể
+        từ ngành/lĩnh vực của bạn không?
+        → Mục đích: Nhận thức về displacement và augmentation (DIS, AUG)
         → Probe:
-           • "Anh/chi nghi task-based framework co ap dung duoc cho boi canh VN khong?"
-           • "Can dieu chinh gi khi ap dung ly thuyet phuong Tay cho VN?"
+           • "Bạn thấy có vị trí/công việc nào đã bị giảm đi vì AI không?"
+           • "Ngược lại, có công việc nào MỚI xuất hiện nhờ AI không?"
+           • "Giữa 'AI thay thế' và 'AI hỗ trợ', bạn thấy mặt nào rõ ràng hơn?"
 
-PV-CG3: Anh/chi danh gia nhu the nao ve muc do san sang cua sinh
-        vien VN hien nay truoc tac dong cua AI den thi truong
-        lao dong?
-        → Muc dich: Danh gia readiness tu goc nhin chuyen gia (CRD)
+PV-SV3: Bạn cảm thấy chương trình học ở đại học đã trang bị cho
+        bạn những kỹ năng gì để làm việc với AI? Có những kỹ năng
+        nào bạn thấy thiếu mà phải tự học thêm?
+        → Mục đích: Khoảng cách kỹ năng từ góc nhìn SV (SKG)
         → Probe:
-           • "Cham tren thang 10, anh/chi cho may diem?"
-           • "SV truong nao / nganh nao san sang nhat? Kem nhat?"
+           • "Cụ thể môn học nào ở trường giúp ích nhất cho việc dùng AI?"
+           • "Kỹ năng nào bạn phải tự học? Học từ đâu?"
+           • "Nếu trường có dạy, bạn nghĩ nên dạy như thế nào?"
 
-PV-CG4: Theo quan sat cua anh/chi, khoang cach lon nhat giua chuong
-        trinh dao tao dai hoc hien tai va yeu cau cua thi truong
-        lao dong trong boi canh AI la gi?
-        → Muc dich: Skill gap tu goc nhin chuyen gia (SKG)
+PV-SV4: Khi đi xin việc hoặc thực tập, bạn có gặp yêu cầu nào
+        về kỹ năng AI từ nhà tuyển dụng không? Bạn đã đáp ứng
+        được không? Nếu không, bạn đã làm gì?
+        → Mục đích: Bằng chứng thực tế về skill gap (SKG, CRD)
         → Probe:
-           • "Khoang cach nay co dang duoc thu hep khong?"
-           • "Nguyen nhan chinh cua khoang cach la gi? (chuong trinh cu, GV thieu KN, CSVC...)"
+           • "Nhà tuyển dụng hỏi cụ thể về kỹ năng AI gì?"
+           • "Bạn có bị từ chối vì thiếu kỹ năng AI không?"
+           • "So với bạn bè cùng khóa, bạn thấy mình ở đâu về kỹ năng AI?"
 
-PV-CG5: Anh/chi co de xuat cu the nao de giup sinh vien phat trien
-        ky nang thich ung voi AI? (Vi du: thay doi chuong trinh,
-        chung chi, tu hoc, hop tac DN-truong?)
-        → Muc dich: Giai phap chuyen sau (RQ4)
+PV-SV5: Bạn có lo ngại gì về tương lai nghề nghiệp của mình trong
+        bối cảnh AI phát triển mạnh? Bạn đang làm gì để chuẩn bị?
+        → Mục đích: Mức độ sẵn sàng và chiến lược ứng phó (CRD)
         → Probe:
-           • "Bien phap nao hieu qua nhat va kha thi nhat trong ngan han?"
-           • "Anh/chi co mo hinh tot nao tu trong nuoc hoac quoc te khong?"
+           • "Điều gì khiến bạn lo ngại nhất?"
+           • "Bạn có kế hoạch cụ thể nào để nâng cao kỹ năng không?"
+           • "Bạn có tin rằng kỹ năng hiện tại của mình đủ để cạnh tranh không?"
 
-PV-CG6: Theo anh/chi, nhung ky nang nao se tro nen quan trong nhat
-        ma AI KHONG the thay the duoc con nguoi trong 5-10 nam toi?
-        → Muc dich: Ky nang "ben vung" (augmentation skills, RQ4)
+PV-SV6: Theo bạn, sinh viên cần phát triển những kỹ năng cụ thể
+        nào để thích ứng với thị trường lao động có AI? Bạn có
+        thể xếp hạng 3-5 kỹ năng quan trọng nhất?
+        → Mục đích: Xác định kỹ năng ưu tiên (RQ4)
         → Probe:
-           • "Tai sao nhung ky nang do kho bi thay the?"
-           • "Lam sao de dao tao nhung ky nang do hieu qua?"
+           • "Tại sao bạn chọn những kỹ năng đó?"
+           • "Trong 3-5 kỹ năng đó, kỹ năng nào khó học nhất?"
+           • "Kỹ năng nào bạn nghĩ AI KHÔNG thể thay thế được?"
 
-PV-CG7: Anh/chi co nhan xet gi ve chinh sach cua Viet Nam trong
-        viec ho tro chuyen doi ky nang cho luc luong lao dong tre
-        truoc tac dong cua AI? Can thay doi gi?
-        → Muc dich: Goc nhin chinh sach (bo sung de xuat giai phap)
+PV-SV7: Nếu bạn có thể thay đổi một điều trong chương trình đào
+        tạo đại học để giúp sinh viên sẵn sàng hơn với AI, đó
+        sẽ là gì?
+        → Mục đích: Đề xuất cải tiến đào tạo (RQ4)
         → Probe:
-           • "Chien luoc quoc gia ve AI den 2030 co kha thi khong?"
-           • "Vai tro cua nha nuoc, truong hoc, doanh nghiep nen nhu the nao?"
+           • "Bạn muốn thay đổi ở cấp độ nào? (môn học, phương pháp dạy, thực tập...)"
+           • "Bạn có biết trường nào đang làm tốt việc này không?"
 ```
 
 ---
 
-## 2.5 Bang Lien ket Cau hoi Phong van ↔ Bien ↔ RQ
+## 2.3 Nhóm 2: Nhà tuyển dụng / HR (7 câu + probe)
 
-| Bien / RQ | Nhom SV | Nhom HR | Nhom CG | Muc dich |
+**Đối tượng:** HR managers hoặc quản lý tuyển dụng tại doanh nghiệp đã ứng dụng AI; đa ngành/quy mô
+
+```
+PV-HR1: Trong quá trình tuyển dụng sinh viên mới ra trường, anh/chị
+        nhận thấy yêu cầu về kỹ năng đã thay đổi như thế nào trong
+        2-3 năm gần đây, đặc biệt liên quan đến AI và công nghệ số?
+        → Mục đích: Sự thay đổi yêu cầu kỹ năng (SKG)
+        → Probe:
+           • "Anh/chị có thể cho ví dụ cụ thể về kỹ năng mới được thêm vào JD?"
+           • "Trước và sau khi có ChatGPT, yêu cầu tuyển dụng khác gì?"
+
+PV-HR2: Theo anh/chị, AI đang ảnh hưởng như thế nào đến các vị trí
+        đầu vào (entry-level) tại công ty? Có vị trí nào đã giảm
+        hoặc tăng nhu cầu tuyển dụng do AI không?
+        → Mục đích: Bằng chứng displacement và augmentation (DIS, AUG)
+        → Probe:
+           • "Có phòng ban nào giảm tuyển người vì AI làm thay được không?"
+           • "Có vị trí nào MỚI được tạo ra liên quan đến AI không?"
+
+PV-HR3: Khi đánh giá ứng viên là SV mới tốt nghiệp, anh/chị thấy
+        họ thường thiếu những kỹ năng gì nhất, đặc biệt liên quan
+        đến AI và công nghệ?
+        → Mục đích: Skill gap từ góc nhìn nhà tuyển dụng (SKG)
+        → Probe:
+           • "Thiếu kỹ năng cứng (hard skills) hay kỹ năng mềm (soft skills) nhiều hơn?"
+           • "Kỹ năng nào khiến anh/chị 'loại ngay' ứng viên?"
+
+PV-HR4: Anh/chị có thể mô tả "ứng viên lý tưởng" cho một vị trí
+        entry-level tại công ty trong bối cảnh AI hiện nay? Cần
+        những kỹ năng và phẩm chất gì?
+        → Mục đích: Hình mẫu kỹ năng cần thiết (RQ2, RQ4)
+        → Probe:
+           • "Kỹ năng AI chiếm bao nhiêu % trong tiêu chí đánh giá?"
+           • "Giữa 'biết dùng AI' và 'tư duy phản biện', cái nào quan trọng hơn?"
+
+PV-HR5: Công ty của anh/chị có chương trình đào tạo nội bộ nào
+        để giúp nhân viên mới làm quen với AI trong công việc
+        không? Hiệu quả như thế nào?
+        → Mục đích: Giải pháp từ phía doanh nghiệp (RQ4)
+        → Probe:
+           • "Đào tạo bao lâu? Nội dung gì?"
+           • "SV mới vào có bắt kịp không?"
+
+PV-HR6: Theo anh/chị, các trường đại học cần thay đổi gì trong
+        chương trình đào tạo để sinh viên sẵn sàng hơn với thị
+        trường lao động có AI?
+        → Mục đích: Đề xuất cải tiến đào tạo từ góc nhìn DN (RQ4)
+        → Probe:
+           • "Trường nên tăng thời gian thực hành hay lý thuyết?"
+           • "Anh/chị có muốn hợp tác với trường ĐH để đào tạo SV không?"
+
+PV-HR7: Trong 3-5 năm tới, anh/chị dự đoán xu hướng tuyển dụng
+        sinh viên mới ra trường sẽ thay đổi như thế nào do AI?
+        → Mục đích: Dự báo xu hướng (bổ sung thảo luận)
+        → Probe:
+           • "Ngành nào sẽ tuyển nhiều hơn / ít hơn?"
+           • "Mức lương cho người biết dùng AI có cao hơn không?"
+```
+
+---
+
+## 2.4 Nhóm 3: Chuyên gia / Giảng viên (7 câu + probe)
+
+**Đối tượng:** Giảng viên ĐH hoặc chuyên gia lĩnh vực CNTT, kinh tế lao động, giáo dục
+
+```
+PV-CG1: Từ góc nhìn chuyên môn của anh/chị, AI đang tác động đến
+        thị trường lao động Việt Nam như thế nào? Nhóm lao động
+        nào bị ảnh hưởng nhiều nhất?
+        → Mục đích: Góc nhìn chuyên gia về tác động AI tại VN (DIS, AUG)
+        → Probe:
+           • "So với các nước trong khu vực, VN bị ảnh hưởng nhiều hay ít hơn?"
+           • "Ngành nào ở VN bị ảnh hưởng rõ nhất?"
+
+PV-CG2: Theo anh/chị, khung phân tích nào (lý thuyết nào) phù hợp
+        nhất để hiểu tác động của AI đến việc làm của sinh viên
+        mới ra trường tại Việt Nam?
+        → Mục đích: Xác nhận và bổ sung khung lý thuyết (Gap 5)
+        → Probe:
+           • "Anh/chị nghĩ task-based framework có áp dụng được cho bối cảnh VN không?"
+           • "Cần điều chỉnh gì khi áp dụng lý thuyết phương Tây cho VN?"
+
+PV-CG3: Anh/chị đánh giá như thế nào về mức độ sẵn sàng của sinh
+        viên VN hiện nay trước tác động của AI đến thị trường
+        lao động?
+        → Mục đích: Đánh giá readiness từ góc nhìn chuyên gia (CRD)
+        → Probe:
+           • "Chấm trên thang 10, anh/chị cho mấy điểm?"
+           • "SV trường nào / ngành nào sẵn sàng nhất? Kém nhất?"
+
+PV-CG4: Theo quan sát của anh/chị, khoảng cách lớn nhất giữa chương
+        trình đào tạo đại học hiện tại và yêu cầu của thị trường
+        lao động trong bối cảnh AI là gì?
+        → Mục đích: Skill gap từ góc nhìn chuyên gia (SKG)
+        → Probe:
+           • "Khoảng cách này có đang được thu hẹp không?"
+           • "Nguyên nhân chính của khoảng cách là gì? (chương trình cũ, GV thiếu KN, CSVC...)"
+
+PV-CG5: Anh/chị có đề xuất cụ thể nào để giúp sinh viên phát triển
+        kỹ năng thích ứng với AI? (Ví dụ: thay đổi chương trình,
+        chứng chỉ, tự học, hợp tác DN-trường?)
+        → Mục đích: Giải pháp chuyên sâu (RQ4)
+        → Probe:
+           • "Biện pháp nào hiệu quả nhất và khả thi nhất trong ngắn hạn?"
+           • "Anh/chị có mô hình tốt nào từ trong nước hoặc quốc tế không?"
+
+PV-CG6: Theo anh/chị, những kỹ năng nào sẽ trở nên quan trọng nhất
+        mà AI KHÔNG thể thay thế được con người trong 5-10 năm tới?
+        → Mục đích: Kỹ năng "bền vững" (augmentation skills, RQ4)
+        → Probe:
+           • "Tại sao những kỹ năng đó khó bị thay thế?"
+           • "Làm sao để đào tạo những kỹ năng đó hiệu quả?"
+
+PV-CG7: Anh/chị có nhận xét gì về chính sách của Việt Nam trong
+        việc hỗ trợ chuyển đổi kỹ năng cho lực lượng lao động trẻ
+        trước tác động của AI? Cần thay đổi gì?
+        → Mục đích: Góc nhìn chính sách (bổ sung đề xuất giải pháp)
+        → Probe:
+           • "Chiến lược quốc gia về AI đến 2030 có khả thi không?"
+           • "Vai trò của nhà nước, trường học, doanh nghiệp nên như thế nào?"
+```
+
+---
+
+## 2.5 Bảng Liên kết Câu hỏi Phỏng vấn ↔ Biến ↔ RQ
+
+| Biến / RQ | Nhóm SV | Nhóm HR | Nhóm CG | Mục đích |
 |-----------|---------|---------|---------|----------|
-| DIS (Displacement) | PV-SV2 | PV-HR2 | PV-CG1 | Mo ta AI thay the |
-| AUG (Augmentation) | PV-SV1, PV-SV2 | PV-HR2 | PV-CG1 | Mo ta AI ho tro |
-| SKG (Skill Gap) | PV-SV3, PV-SV4 | PV-HR1, PV-HR3 | PV-CG4 | Khoang cach ky nang |
-| AIC (AI Competency) | PV-SV1 | PV-HR4 | — | Nang luc AI |
-| CRD (Career Readiness) | PV-SV5 | PV-HR4 | PV-CG3 | San sang nghe nghiep |
-| MUL (Multi-dimensional) | PV-SV2 | — | PV-CG1, PV-CG2 | Nhan thuc da chieu |
-| RQ4 (Giai phap) | PV-SV6, PV-SV7 | PV-HR5, PV-HR6 | PV-CG5, PV-CG6, PV-CG7 | De xuat giai phap |
-| Boi canh / Xu huong | — | PV-HR7 | PV-CG7 | Bo sung thao luan |
+| DIS (Displacement) | PV-SV2 | PV-HR2 | PV-CG1 | Mô tả AI thay thế |
+| AUG (Augmentation) | PV-SV1, PV-SV2 | PV-HR2 | PV-CG1 | Mô tả AI hỗ trợ |
+| SKG (Skill Gap) | PV-SV3, PV-SV4 | PV-HR1, PV-HR3 | PV-CG4 | Khoảng cách kỹ năng |
+| AIC (AI Competency) | PV-SV1 | PV-HR4 | — | Năng lực AI |
+| CRD (Career Readiness) | PV-SV5 | PV-HR4 | PV-CG3 | Sẵn sàng nghề nghiệp |
+| MUL (Multi-dimensional) | PV-SV2 | — | PV-CG1, PV-CG2 | Nhận thức đa chiều |
+| RQ4 (Giải pháp) | PV-SV6, PV-SV7 | PV-HR5, PV-HR6 | PV-CG5, PV-CG6, PV-CG7 | Đề xuất giải pháp |
+| Bối cảnh / Xu hướng | — | PV-HR7 | PV-CG7 | Bổ sung thảo luận |
 
 ---
 
 # =============================================
-# PHAN 3: PHIEU THONG TIN NHAN KHAU HOC PHONG VAN
+# PHẦN 3: PHIẾU THÔNG TIN NHÂN KHẨU HỌC PHỎNG VẤN
 # =============================================
 
-## 3.1 Phieu cho khao sat dinh luong
+## 3.1 Phiếu cho khảo sát định lượng
 
-Da tich hop trong Section 2 cua Google Form (D1-D10 o tren).
+Đã tích hợp trong Section 2 của Google Form (D1-D10 ở trên).
 
 ---
 
-## 3.2 Phieu cho phong van sau (in giay hoac gui truoc)
+## 3.2 Phiếu cho phỏng vấn sâu (in giấy hoặc gửi trước)
 
 ```
 ═══════════════════════════════════════════════════════════════
-PHIEU THONG TIN NGUOI THAM GIA PHONG VAN
-(Thong tin nay chi dung cho muc dich nghien cuu va duoc bao mat)
+PHIẾU THÔNG TIN NGƯỜI THAM GIA PHỎNG VẤN
+(Thông tin này chỉ dùng cho mục đích nghiên cứu và được bảo mật)
 ═══════════════════════════════════════════════════════════════
 
-Ma phong van: PV-[Nhom][So] (VD: PV-SV01, PV-HR01, PV-CG01)
-Ngay phong van: ___/___/2026
-Hinh thuc: [ ] Truc tiep    [ ] Online (Zoom/Google Meet)
-Thoi luong: ___ phut
+Mã phỏng vấn: PV-[Nhóm][Số] (VD: PV-SV01, PV-HR01, PV-CG01)
+Ngày phỏng vấn: ___/___/2026
+Hình thức: [ ] Trực tiếp    [ ] Online (Zoom/Google Meet)
+Thời lượng: ___ phút
 
-PV-D1. Ho va ten (hoac bi danh): [________________________]
-PV-D2. Nhom: [ ] SV/Cuu SV    [ ] Nha tuyen dung/HR    [ ] Chuyen gia/GV
-PV-D3. Gioi tinh: [ ] Nam    [ ] Nu    [ ] Khac
-PV-D4. Tuoi: [____]
+PV-D1. Họ và tên (hoặc bí danh): [________________________]
+PV-D2. Nhóm: [ ] SV/Cựu SV    [ ] Nhà tuyển dụng/HR    [ ] Chuyên gia/GV
+PV-D3. Giới tính: [ ] Nam    [ ] Nữ    [ ] Khác
+PV-D4. Tuổi: [____]
 
-─── DANH CHO SV / CUU SV ────────────────────────────────────
-PV-D5a. Truong DH: [________________________]
-PV-D5b. Nganh hoc: [________________________]
-PV-D5c. Nam tot nghiep (hoac du kien): [____]
-PV-D5d. Tinh trang:
-        [ ] SV nam cuoi
-        [ ] Da tot nghiep, dang tim viec
-        [ ] Da tot nghiep, dang di lam ___ thang/nam
-PV-D5e. Muc do su dung AI:
-        [ ] Chua dung    [ ] Thinh thoang    [ ] Thuong xuyen    [ ] Chuyen sau
+─── DÀNH CHO SV / CỰU SV ────────────────────────────────────
+PV-D5a. Trường ĐH: [________________________]
+PV-D5b. Ngành học: [________________________]
+PV-D5c. Năm tốt nghiệp (hoặc dự kiến): [____]
+PV-D5d. Tình trạng:
+        [ ] SV năm cuối
+        [ ] Đã tốt nghiệp, đang tìm việc
+        [ ] Đã tốt nghiệp, đang đi làm ___ tháng/năm
+PV-D5e. Mức độ sử dụng AI:
+        [ ] Chưa dùng    [ ] Thỉnh thoảng    [ ] Thường xuyên    [ ] Chuyên sâu
 
-─── DANH CHO NHA TUYEN DUNG / HR ────────────────────────────
-PV-D6a. Ten cong ty (hoac linh vuc, neu muon an danh): [_________]
-PV-D6b. Vi tri / chuc danh: [________________________]
-PV-D6c. So nam kinh nghiem tuyen dung: [____] nam
-PV-D6d. Quy mo cong ty:
+─── DÀNH CHO NHÀ TUYỂN DỤNG / HR ────────────────────────────
+PV-D6a. Tên công ty (hoặc lĩnh vực, nếu muốn ẩn danh): [_________]
+PV-D6b. Vị trí / chức danh: [________________________]
+PV-D6c. Số năm kinh nghiệm tuyển dụng: [____] năm
+PV-D6d. Quy mô công ty:
         [ ] <50 NV    [ ] 50-200    [ ] 200-500    [ ] >500
-PV-D6e. Cong ty da ung dung AI o muc nao?
-        [ ] Chua    [ ] Dang thu nghiem    [ ] Ung dung mot phan    [ ] Ung dung rong rai
+PV-D6e. Công ty đã ứng dụng AI ở mức nào?
+        [ ] Chưa    [ ] Đang thử nghiệm    [ ] Ứng dụng một phần    [ ] Ứng dụng rộng rãi
 
-─── DANH CHO CHUYEN GIA / GIANG VIEN ────────────────────────
-PV-D7a. Don vi cong tac: [________________________]
-PV-D7b. Linh vuc chuyen mon: [________________________]
-PV-D7c. So nam kinh nghiem: [____] nam
-PV-D7d. Hoc vi: [ ] ThS    [ ] TS    [ ] PGS    [ ] GS
-PV-D7e. Da tham gia nghien cuu/tu van ve AI: [ ] Co    [ ] Chua
+─── DÀNH CHO CHUYÊN GIA / GIẢNG VIÊN ────────────────────────
+PV-D7a. Đơn vị công tác: [________________________]
+PV-D7b. Lĩnh vực chuyên môn: [________________________]
+PV-D7c. Số năm kinh nghiệm: [____] năm
+PV-D7d. Học vị: [ ] ThS    [ ] TS    [ ] PGS    [ ] GS
+PV-D7e. Đã tham gia nghiên cứu/tư vấn về AI: [ ] Có    [ ] Chưa
 
 ═══════════════════════════════════════════════════════════════
 ```
@@ -828,661 +828,661 @@ PV-D7e. Da tham gia nghien cuu/tu van ve AI: [ ] Co    [ ] Chua
 ---
 
 # =============================================
-# PHAN 4: PHIEU DONG THUAN THAM GIA (Informed Consent)
+# PHẦN 4: PHIẾU ĐỒNG THUẬN THAM GIA (Informed Consent)
 # =============================================
 
-## 4.1 Phieu dong thuan cho phong van (in 2 ban — 1 cho NCV, 1 cho nguoi tham gia)
+## 4.1 Phiếu đồng thuận cho phỏng vấn (in 2 bản — 1 cho NCV, 1 cho người tham gia)
 
 ```
 ═══════════════════════════════════════════════════════════════
-PHIEU DONG THUAN THAM GIA PHONG VAN
+PHIẾU ĐỒNG THUẬN THAM GIA PHỎNG VẤN
 ═══════════════════════════════════════════════════════════════
 
-Ten de tai: "Nghien cuu tac dong da chieu cua tri tue nhan tao
-den thi truong lao dong: Phan tich cac co che bien doi viec lam,
-phat trien ky nang cho sinh vien moi ra truong"
+Tên đề tài: "Nghiên cứu tác động đa chiều của trí tuệ nhân tạo
+đến thị trường lao động: Phân tích các cơ chế biến đổi việc làm,
+phát triển kỹ năng cho sinh viên mới ra trường"
 
-Nghien cuu vien: [Ten sinh vien], [Nganh], [Truong]
-Giang vien huong dan: [Ten GVHD]
-Lien he: [Email] / [SDT]
-
-───────────────────────────────────────────────────────────────
-MUC DICH NGHIEN CUU:
-De tai nham tim hieu tac dong cua tri tue nhan tao (AI) den
-co hoi viec lam va ky nang cua sinh vien moi ra truong tai
-Viet Nam, tu do de xuat giai phap phat trien ky nang phu hop.
-
-QUYEN CUA NGUOI THAM GIA:
-• Tham gia hoan toan TU NGUYEN
-• Co quyen DUNG bat cu luc nao ma khong can giai thich ly do
-• Co quyen KHONG tra loi bat ky cau hoi nao
-• Co quyen YEU CAU xoa du lieu cua minh sau phong van
-
-BAO MAT:
-• Danh tinh duoc MA HOA trong bao cao (VD: "Nguoi tham gia SV03")
-• File ghi am va ban chep duoc LUU TRU bao mat (mat khau)
-• Du lieu CHI duoc su dung cho muc dich nghien cuu nay
-• Du lieu se duoc XOA sau khi de tai hoan thanh va bao ve
-
-GHI AM:
-• Phong van duoc ghi am de dam bao ghi chinh xac noi dung
-• Chi ghi am khi nguoi tham gia DONG Y
-• Neu khong dong y ghi am, nghien cuu vien se ghi chep tay
+Nghiên cứu viên: [Tên sinh viên], [Ngành], [Trường]
+Giảng viên hướng dẫn: [Tên GVHD]
+Liên hệ: [Email] / [SĐT]
 
 ───────────────────────────────────────────────────────────────
-TOI DA DOC VA HIEU RO CAC THONG TIN TREN.
-TOI DONG Y THAM GIA PHONG VAN TRONG NGHIEN CUU NAY.
+MỤC ĐÍCH NGHIÊN CỨU:
+Đề tài nhằm tìm hiểu tác động của trí tuệ nhân tạo (AI) đến
+cơ hội việc làm và kỹ năng của sinh viên mới ra trường tại
+Việt Nam, từ đó đề xuất giải pháp phát triển kỹ năng phù hợp.
 
-[ ] Toi DONG Y cho ghi am phong van
-[ ] Toi KHONG dong y ghi am (chi ghi chep tay)
+QUYỀN CỦA NGƯỜI THAM GIA:
+• Tham gia hoàn toàn TỰ NGUYỆN
+• Có quyền DỪNG bất cứ lúc nào mà không cần giải thích lý do
+• Có quyền KHÔNG trả lời bất kỳ câu hỏi nào
+• Có quyền YÊU CẦU xóa dữ liệu của mình sau phỏng vấn
 
-Ho va ten nguoi tham gia: _________________________
-Chu ky: _________________________
-Ngay: ___/___/2026
+BẢO MẬT:
+• Danh tính được MÃ HÓA trong báo cáo (VD: "Người tham gia SV03")
+• File ghi âm và bản chép được LƯU TRỮ bảo mật (mật khẩu)
+• Dữ liệu CHỈ được sử dụng cho mục đích nghiên cứu này
+• Dữ liệu sẽ được XÓA sau khi đề tài hoàn thành và bảo vệ
 
-Ho va ten nghien cuu vien: _________________________
-Chu ky: _________________________
-Ngay: ___/___/2026
+GHI ÂM:
+• Phỏng vấn được ghi âm để đảm bảo ghi chính xác nội dung
+• Chỉ ghi âm khi người tham gia ĐỒNG Ý
+• Nếu không đồng ý ghi âm, nghiên cứu viên sẽ ghi chép tay
+
+───────────────────────────────────────────────────────────────
+TÔI ĐÃ ĐỌC VÀ HIỂU RÕ CÁC THÔNG TIN TRÊN.
+TÔI ĐỒNG Ý THAM GIA PHỎNG VẤN TRONG NGHIÊN CỨU NÀY.
+
+[ ] Tôi ĐỒNG Ý cho ghi âm phỏng vấn
+[ ] Tôi KHÔNG đồng ý ghi âm (chỉ ghi chép tay)
+
+Họ và tên người tham gia: _________________________
+Chữ ký: _________________________
+Ngày: ___/___/2026
+
+Họ và tên nghiên cứu viên: _________________________
+Chữ ký: _________________________
+Ngày: ___/___/2026
 ═══════════════════════════════════════════════════════════════
 ```
 
 ---
 
 # =============================================
-# PHAN 5: HUONG DAN PILOT TEST & QUY TRINH
+# PHẦN 5: HƯỚNG DẪN PILOT TEST & QUY TRÌNH
 # =============================================
 
-## 5.1 Quy trinh Pilot Test (Kiem tra thu)
+## 5.1 Quy trình Pilot Test (Kiểm tra thử)
 
 ```
-MUC DICH: Kiem tra chat luong bang hoi truoc khi phat chinh thuc
+MỤC ĐÍCH: Kiểm tra chất lượng bảng hỏi trước khi phát chính thức
 
-DOI TUONG PILOT: 20-30 SV (KHONG trung voi mau chinh thuc)
+ĐỐI TƯỢNG PILOT: 20-30 SV (KHÔNG trùng với mẫu chính thức)
 
-QUY TRINH:
+QUY TRÌNH:
 ─────────────────────────────────────────────────────────────
-Buoc 1: Moi 20-30 SV lam thu phieu khao sat (qua Google Forms)
-        - Chon SV da nganh, da truong
-        - Giai thich day la pilot test, can feedback
+Bước 1: Mời 20-30 SV làm thử phiếu khảo sát (qua Google Forms)
+        - Chọn SV đa ngành, đa trường
+        - Giải thích đây là pilot test, cần feedback
 
-Buoc 2: Ghi nhan thoi gian hoan thanh
-        - Muc tieu: 10-15 phut
-        - Neu >20 phut: can rut gon hoac don gian hoa cau hoi
+Bước 2: Ghi nhận thời gian hoàn thành
+        - Mục tiêu: 10-15 phút
+        - Nếu >20 phút: cần rút gọn hoặc đơn giản hóa câu hỏi
 
-Buoc 3: Thu thap feedback (phong van nhanh 5-10 SV, 5-10 phut/nguoi)
-        Hoi:
-        a) "Co cau nao ban thay kho hieu hoac mo ho khong?"
-        b) "Co cau nao ban phai doc lai nhieu lan moi hieu khong?"
-        c) "Co thuat ngu nao ban khong hieu khong?"
-        d) "Ban thay khao sat dai qua, ngan qua, hay vua?"
-        e) "Co cau nao ban thay trung lap voi cau khac khong?"
+Bước 3: Thu thập feedback (phỏng vấn nhanh 5-10 SV, 5-10 phút/người)
+        Hỏi:
+        a) "Có câu nào bạn thấy khó hiểu hoặc mơ hồ không?"
+        b) "Có câu nào bạn phải đọc lại nhiều lần mới hiểu không?"
+        c) "Có thuật ngữ nào bạn không hiểu không?"
+        d) "Bạn thấy khảo sát dài quá, ngắn quá, hay vừa?"
+        e) "Có câu nào bạn thấy trùng lặp với câu khác không?"
 
-Buoc 4: Chay Cronbach's Alpha so bo trong SPSS/JASP
-        - Cho tung thang do: DIS, AUG, SKG, AIC, CRD, MUL
-        - Nguong: Alpha >= 0.6 (chap nhan cho pilot)
-        - Kiem tra "Cronbach's Alpha if Item Deleted":
-          neu xoa item nao do tang Alpha dang ke → xem xet loai
-        - Kiem tra Corrected Item-Total Correlation >= 0.3
+Bước 4: Chạy Cronbach's Alpha sơ bộ trong SPSS/JASP
+        - Cho từng thang đo: DIS, AUG, SKG, AIC, CRD, MUL
+        - Ngưỡng: Alpha >= 0.6 (chấp nhận cho pilot)
+        - Kiểm tra "Cronbach's Alpha if Item Deleted":
+          nếu xóa item nào đó tăng Alpha đáng kể → xem xét loại
+        - Kiểm tra Corrected Item-Total Correlation >= 0.3
 
-Buoc 5: Dieu chinh bang hoi
-        - Sua lai cau hoi kho hieu
-        - Loai item co Corrected Item-Total Correlation < 0.3
-        - Them/sua vi du minh hoa neu can
-        - Dieu chinh thu tu cau hoi (ngau nhien hoa trong moi section)
+Bước 5: Điều chỉnh bảng hỏi
+        - Sửa lại câu hỏi khó hiểu
+        - Loại item có Corrected Item-Total Correlation < 0.3
+        - Thêm/sửa ví dụ minh họa nếu cần
+        - Điều chỉnh thứ tự câu hỏi (ngẫu nhiên hóa trong mỗi section)
 
-Buoc 6: Hoan thien phieu chinh thuc va xin GVHD duyet
+Bước 6: Hoàn thiện phiếu chính thức và xin GVHD duyệt
 ─────────────────────────────────────────────────────────────
 
-KET QUA CAN DAT SAU PILOT:
-- [ ] Thoi gian tra loi: 10-15 phut
-- [ ] Cronbach's Alpha >= 0.6 cho tat ca thang do
-- [ ] Khong co item nao Corrected Item-Total Correlation < 0.3
-- [ ] SV hieu tat ca cau hoi (khong can giai thich them)
-- [ ] GVHD da duyet ban final
+KẾT QUẢ CẦN ĐẠT SAU PILOT:
+- [ ] Thời gian trả lời: 10-15 phút
+- [ ] Cronbach's Alpha >= 0.6 cho tất cả thang đo
+- [ ] Không có item nào Corrected Item-Total Correlation < 0.3
+- [ ] SV hiểu tất cả câu hỏi (không cần giải thích thêm)
+- [ ] GVHD đã duyệt bản final
 ```
 
-## 5.2 Quy trinh Phong van Chi tiet
+## 5.2 Quy trình Phỏng vấn Chi tiết
 
 ```
-GIAI DOAN 1: CHUAN BI (1-2 tuan truoc)
+GIAI ĐOẠN 1: CHUẨN BỊ (1-2 tuần trước)
 ─────────────────────────────────────────────────────────────
-1.1 Xac dinh danh sach ung vien phong van (3 nhom x so luong)
-1.2 Lien he bang email/tin nhan, gui kem:
-    - Gioi thieu ngan ve de tai (3-5 cau)
-    - Phieu dong thuan (PHAN 4 o tren)
-    - Du kien thoi luong va hinh thuc (truc tiep/online)
-1.3 Xac nhan lich va dia diem/link Zoom
-1.4 Chuan bi:
-    - In cau hoi phong van (PHAN 2)
-    - In phieu dong thuan (2 ban)
-    - In phieu thong tin (PHAN 3)
-    - May ghi am (dien thoai + backup)
-    - So tay va but ghi chep
+1.1 Xác định danh sách ứng viên phỏng vấn (3 nhóm x số lượng)
+1.2 Liên hệ bằng email/tin nhắn, gửi kèm:
+    - Giới thiệu ngắn về đề tài (3-5 câu)
+    - Phiếu đồng thuận (PHẦN 4 ở trên)
+    - Dự kiến thời lượng và hình thức (trực tiếp/online)
+1.3 Xác nhận lịch và địa điểm/link Zoom
+1.4 Chuẩn bị:
+    - In câu hỏi phỏng vấn (PHẦN 2)
+    - In phiếu đồng thuận (2 bản)
+    - In phiếu thông tin (PHẦN 3)
+    - Máy ghi âm (điện thoại + backup)
+    - Sổ tay và bút ghi chép
 
-GIAI DOAN 2: TIEN HANH PHONG VAN (2-3 tuan)
+GIAI ĐOẠN 2: TIẾN HÀNH PHỎNG VẤN (2-3 tuần)
 ─────────────────────────────────────────────────────────────
-2.1 Mo dau (3-5 phut)
-    - Doc script mo dau (PHAN 2.1)
-    - Ky phieu dong thuan
-    - Dien phieu thong tin
-    - Bat dau ghi am (neu dong y)
+2.1 Mở đầu (3-5 phút)
+    - Đọc script mở đầu (PHẦN 2.1)
+    - Ký phiếu đồng thuận
+    - Điền phiếu thông tin
+    - Bắt đầu ghi âm (nếu đồng ý)
 
-2.2 Phong van chinh (25-35 phut)
-    - Hoi theo thu tu nhung LINH HOAT
-    - Su dung probe questions khi can
-    - Ghi chep nhanh diem noi bat (khong chi dua vao ghi am)
-    - Chu y ngon ngu co the (neu truc tiep)
+2.2 Phỏng vấn chính (25-35 phút)
+    - Hỏi theo thứ tự nhưng LINH HOẠT
+    - Sử dụng probe questions khi cần
+    - Ghi chép nhanh điểm nổi bật (không chỉ dựa vào ghi âm)
+    - Chú ý ngôn ngữ cơ thể (nếu trực tiếp)
 
-2.3 Ket thuc (3-5 phut)
-    - "Co dieu gi ban muon chia se them khong?"
-    - Cam on
-    - Thong bao: "Toi se gui ban chep de ban xac nhan"
+2.3 Kết thúc (3-5 phút)
+    - "Có điều gì bạn muốn chia sẻ thêm không?"
+    - Cảm ơn
+    - Thông báo: "Tôi sẽ gửi bản chép để bạn xác nhận"
 
-2.4 Ngay sau phong van (trong 30 phut)
-    - Ghi chu cam nhan, diem noi bat, ngon ngu co the
-    - Danh gia: phong van nay dat/khong dat? Can bo sung gi?
+2.4 Ngay sau phỏng vấn (trong 30 phút)
+    - Ghi chú cảm nhận, điểm nổi bật, ngôn ngữ cơ thể
+    - Đánh giá: phỏng vấn này đạt/không đạt? Cần bổ sung gì?
 
-GIAI DOAN 3: SAU PHONG VAN (1-2 tuan)
+GIAI ĐOẠN 3: SAU PHỎNG VẤN (1-2 tuần)
 ─────────────────────────────────────────────────────────────
-3.1 Chep ban (transcription) trong 24-48 gio
-    - Dung Otter.ai hoac Whisper de ho tro
-    - BAT BUOC nghe lai va chinh sua bang tay
-    - Format: [Ma PV][Thoi gian] Noi dung
-      VD: [PV-SV01][02:15] "Toi bat dau dung ChatGPT tu nam 3..."
+3.1 Chép bản (transcription) trong 24-48 giờ
+    - Dùng Otter.ai hoặc Whisper để hỗ trợ
+    - BẮT BUỘC nghe lại và chỉnh sửa bằng tay
+    - Format: [Mã PV][Thời gian] Nội dung
+      VD: [PV-SV01][02:15] "Tôi bắt đầu dùng ChatGPT từ năm 3..."
 
-3.2 Gui ban chep cho nguoi tham gia xac nhan (member checking)
-    - Email kem file Word/PDF
-    - Hoi: "Noi dung co phan anh dung y cua anh/chi khong?"
-    - Cho 3-5 ngay de phan hoi
-    - Ghi nhan moi sua doi
+3.2 Gửi bản chép cho người tham gia xác nhận (member checking)
+    - Email kèm file Word/PDF
+    - Hỏi: "Nội dung có phản ánh đúng ý của anh/chị không?"
+    - Chờ 3-5 ngày để phản hồi
+    - Ghi nhận mọi sửa đổi
 
-3.3 Luu tru
-    - Dat ten file: PV-[Nhom][So]_[Ngay].docx
+3.3 Lưu trữ
+    - Đặt tên file: PV-[Nhóm][Số]_[Ngày].docx
       VD: PV-SV01_20260415.docx
-    - Luu trong folder co mat khau
-    - Backup len Google Drive (folder rieng, han che truy cap)
+    - Lưu trong folder có mật khẩu
+    - Backup lên Google Drive (folder riêng, hạn chế truy cập)
 ```
 
 ---
 
 # =============================================
-# PHAN 6: VAN DE DAO DUC NGHIEN CUU (Research Ethics)
+# PHẦN 6: VẤN ĐỀ ĐẠO ĐỨC NGHIÊN CỨU (Research Ethics)
 # =============================================
 
 ```
-1. DONG THUAN TU NGUYEN (Informed Consent)
-   - Tat ca nguoi tham gia duoc thong bao day du ve de tai
-   - Ky phieu dong thuan truoc khi phong van
-   - Khao sat online co trang dong thuan (Section 1)
-   - Quyen rut khoi bat cu luc nao
+1. ĐỒNG THUẬN TỰ NGUYỆN (Informed Consent)
+   - Tất cả người tham gia được thông báo đầy đủ về đề tài
+   - Ký phiếu đồng thuận trước khi phỏng vấn
+   - Khảo sát online có trang đồng thuận (Section 1)
+   - Quyền rút khỏi bất cứ lúc nào
 
-2. BAO MAT THONG TIN (Confidentiality)
-   - Danh tinh ma hoa: PV-SV01, PV-HR01, PV-CG01
-   - Khong su dung ten that trong bao cao
-   - File ghi am + ban chep luu co mat khau
-   - Chi nghien cuu vien va GVHD duoc truy cap du lieu goc
+2. BẢO MẬT THÔNG TIN (Confidentiality)
+   - Danh tính mã hóa: PV-SV01, PV-HR01, PV-CG01
+   - Không sử dụng tên thật trong báo cáo
+   - File ghi âm + bản chép lưu có mật khẩu
+   - Chỉ nghiên cứu viên và GVHD được truy cập dữ liệu gốc
 
-3. SU DUNG DU LIEU (Data Usage)
-   - Du lieu CHI phuc vu de tai NCKH nay
-   - Khong chia se cho ben thu ba
-   - Du lieu se duoc xoa sau khi bao ve de tai (6 thang)
-   - Ket qua chi bao cao o dang tong hop (khong ca nhan)
+3. SỬ DỤNG DỮ LIỆU (Data Usage)
+   - Dữ liệu CHỈ phục vụ đề tài NCKH này
+   - Không chia sẻ cho bên thứ ba
+   - Dữ liệu sẽ được xóa sau khi bảo vệ đề tài (6 tháng)
+   - Kết quả chỉ báo cáo ở dạng tổng hợp (không cá nhân)
 
-4. KHONG GAY HAI (Do No Harm)
-   - Cau hoi khong xam pham doi tu
-   - Khong gay ap luc tam ly
-   - Nguoi tham gia co the bo qua cau hoi nhay cam
+4. KHÔNG GÂY HẠI (Do No Harm)
+   - Câu hỏi không xâm phạm đời tư
+   - Không gây áp lực tâm lý
+   - Người tham gia có thể bỏ qua câu hỏi nhạy cảm
 
-5. TRUNG THUC KHOA HOC (Scientific Integrity)
-   - Khong chinh sua du lieu goc
-   - Bao cao ca ket qua tich cuc va tieu cuc
-   - Ghi nhan day du han che cua nghien cuu
-   - Trich dan dung nguon goc
+5. TRUNG THỰC KHOA HỌC (Scientific Integrity)
+   - Không chỉnh sửa dữ liệu gốc
+   - Báo cáo cả kết quả tích cực và tiêu cực
+   - Ghi nhận đầy đủ hạn chế của nghiên cứu
+   - Trích dẫn đúng nguồn gốc
 ```
 
 ---
 
 # =============================================
-# PHAN 7: BO SUNG — ITEMS UU TIEN CAO (tu review)
+# PHẦN 7: BỔ SUNG — ITEMS ƯU TIÊN CAO (từ review)
 # =============================================
 
-> **Ly do bo sung:** Sau khi review ky, phat hien bang hoi hien tai
-> chi do nhan thuc (perception) ma thieu du lieu hanh vi (behavioral),
-> thieu do luong ky nang cu the, thieu chieu cam xuc, va thieu mot so
-> construct quan trong. Phan nay bo sung ~10 cau vao Google Form
-> va ~4 probe questions vao PVS.
+> **Lý do bổ sung:** Sau khi review kỹ, phát hiện bảng hỏi hiện tại
+> chỉ đo nhận thức (perception) mà thiếu dữ liệu hành vi (behavioral),
+> thiếu đo lường kỹ năng cụ thể, thiếu chiều cảm xúc, và thiếu một số
+> construct quan trọng. Phần này bổ sung ~10 câu vào Google Form
+> và ~4 probe questions vào PVS.
 
 ---
 
-## 7.1 BO SUNG DEMOGRAPHIC (them 3 cau: D11, D12, D13)
+## 7.1 BỔ SUNG DEMOGRAPHIC (thêm 3 câu: D11, D12, D13)
 
-**Vi tri tren Google Form:** Them vao cuoi SECTION 2 (sau D10)
+**Vị trí trên Google Form:** Thêm vào cuối SECTION 2 (sau D10)
 
 ```
-D11. Xep loai hoc luc / GPA (hien tai hoac khi tot nghiep):
-     Dang: Trac nghiem 1 lua chon
-     [ ] Xuat sac (GPA >= 3.6 / 9.0)
-     [ ] Gioi (GPA 3.2-3.59 / 8.0-8.9)
-     [ ] Kha (GPA 2.5-3.19 / 7.0-7.9)
-     [ ] Trung binh Kha (GPA 2.0-2.49 / 6.0-6.9)
-     [ ] Trung binh (GPA < 2.0 / < 6.0)
-     [ ] Chua biet / Khong muon tra loi
-     → Bat buoc
-     → Ly do them: Bien kiem soat quan trong trong hoi quy.
-       Giam omitted variable bias. Proxy cho nang luc hoc thuat.
+D11. Xếp loại học lực / GPA (hiện tại hoặc khi tốt nghiệp):
+     Dạng: Trắc nghiệm 1 lựa chọn
+     [ ] Xuất sắc (GPA >= 3.6 / 9.0)
+     [ ] Giỏi (GPA 3.2-3.59 / 8.0-8.9)
+     [ ] Khá (GPA 2.5-3.19 / 7.0-7.9)
+     [ ] Trung bình Khá (GPA 2.0-2.49 / 6.0-6.9)
+     [ ] Trung bình (GPA < 2.0 / < 6.0)
+     [ ] Chưa biết / Không muốn trả lời
+     → Bắt buộc
+     → Lý do thêm: Biến kiểm soát quan trọng trong hồi quy.
+       Giảm omitted variable bias. Proxy cho năng lực học thuật.
 
-D12. Trung binh ban danh BAO NHIEU GIO MOI TUAN su dung cong cu AI
-     cho hoc tap HOAC cong viec?
-     Dang: Trac nghiem 1 lua chon
-     [ ] 0 gio (khong dung)
-     [ ] Duoi 1 gio/tuan
-     [ ] 1-3 gio/tuan
-     [ ] 3-7 gio/tuan
-     [ ] 7-15 gio/tuan
-     [ ] Tren 15 gio/tuan
-     → Bat buoc
-     → Ly do them: D7 do "muc do thuong xuyen" (ordinal chu quan).
-       D12 do thoi gian cu the (behavioral proxy khach quan hon).
-       Dung lam bien kiem soat trong hoi quy.
+D12. Trung bình bạn dành BAO NHIÊU GIỜ MỖI TUẦN sử dụng công cụ AI
+     cho học tập HOẶC công việc?
+     Dạng: Trắc nghiệm 1 lựa chọn
+     [ ] 0 giờ (không dùng)
+     [ ] Dưới 1 giờ/tuần
+     [ ] 1-3 giờ/tuần
+     [ ] 3-7 giờ/tuần
+     [ ] 7-15 giờ/tuần
+     [ ] Trên 15 giờ/tuần
+     → Bắt buộc
+     → Lý do thêm: D7 đo "mức độ thường xuyên" (ordinal chủ quan).
+       D12 đo thời gian cụ thể (behavioral proxy khách quan hơn).
+       Dùng làm biến kiểm soát trong hồi quy.
 
-D13. Ban da su dung nhung cong cu AI nao? (Chon TAT CA cong cu da dung)
-     Dang: Checkbox (chon nhieu, khong gioi han)
+D13. Bạn đã sử dụng những công cụ AI nào? (Chọn TẤT CẢ công cụ đã dùng)
+     Dạng: Checkbox (chọn nhiều, không giới hạn)
      [ ] ChatGPT (OpenAI)
-     [ ] Google Gemini (truoc la Bard)
+     [ ] Google Gemini (trước là Bard)
      [ ] Microsoft Copilot (trong Word, Excel, Teams...)
-     [ ] GitHub Copilot (lap trinh)
+     [ ] GitHub Copilot (lập trình)
      [ ] Claude (Anthropic)
-     [ ] Midjourney / DALL-E / Stable Diffusion (tao hinh anh)
+     [ ] Midjourney / DALL-E / Stable Diffusion (tạo hình ảnh)
      [ ] Notion AI
      [ ] Canva AI (Magic Design, Magic Write)
-     [ ] Gamma (tao slide)
+     [ ] Gamma (tạo slide)
      [ ] Grammarly AI / QuillBot
-     [ ] Cac cong cu AI chuyen nganh (VD: AI y te, AI tai chinh...)
-     [ ] Chua su dung cong cu AI nao
-     [ ] Khac: [___________]
-     → Bat buoc
-     → Ly do them: Do "breadth of AI usage" (so luong cong cu).
-       Tinh bien: D13_count = tong so checkbox duoc chon.
-       Dung lam bien kiem soat hoac phan tich phu.
+     [ ] Các công cụ AI chuyên ngành (VD: AI y tế, AI tài chính...)
+     [ ] Chưa sử dụng công cụ AI nào
+     [ ] Khác: [___________]
+     → Bắt buộc
+     → Lý do thêm: Đo "breadth of AI usage" (số lượng công cụ).
+       Tính biến: D13_count = tổng số checkbox được chọn.
+       Dùng làm biến kiểm soát hoặc phân tích phụ.
 
-→ Ma hoa SPSS cho D11-D13:
-  D11_GPA      | Ordinal  | 1=XS, 2=Gioi, 3=Kha, 4=TBK, 5=TB, 9=KTL
-  D12_GioAI    | Ordinal  | 0=0gio, 1=<1, 2=1-3, 3=3-7, 4=7-15, 5=>15
-  D13_count    | Scale    | Dem so checkbox = so cong cu da dung
+→ Mã hóa SPSS cho D11-D13:
+  D11_GPA      | Ordinal  | 1=XS, 2=Giỏi, 3=Khá, 4=TBK, 5=TB, 9=KTL
+  D12_GioAI    | Ordinal  | 0=0giờ, 1=<1, 2=1-3, 3=3-7, 4=7-15, 5=>15
+  D13_count    | Scale    | Đếm số checkbox = số công cụ đã dùng
   D13_ChatGPT  | Dummy    | 0/1
   D13_Gemini   | Dummy    | 0/1
-  ... (1 cot dummy cho moi cong cu)
+  ... (1 cột dummy cho mỗi công cụ)
 ```
 
 ---
 
-## 7.2 MA TRAN TU DANH GIA KY NANG AI (Skills Self-Assessment Matrix)
+## 7.2 MA TRẬN TỰ ĐÁNH GIÁ KỸ NĂNG AI (Skills Self-Assessment Matrix)
 
-**Vi tri tren Google Form:** SECTION MOI (Section 9B — giua Likert va Attention Check)
+**Vị trí trên Google Form:** SECTION MỚI (Section 9B — giữa Likert và Attention Check)
 
-**Huong dan tren form:**
-*"Voi MOI ky nang AI ben duoi, ban hay danh gia 2 dieu:
-(A) Muc do THANH THAO hien tai cua ban (1-5)
-(B) Muc do QUAN TRONG cua ky nang nay cho cong viec ban huong toi (1-5)
+**Hướng dẫn trên form:**
+*"Với MỖI kỹ năng AI bên dưới, bạn hãy đánh giá 2 điều:
+(A) Mức độ THÀNH THẠO hiện tại của bạn (1-5)
+(B) Mức độ QUAN TRỌNG của kỹ năng này cho công việc bạn hướng tới (1-5)
 
-1 = Rat thap / Khong quan trong
-5 = Rat cao / Cuc ky quan trong"*
+1 = Rất thấp / Không quan trọng
+5 = Rất cao / Cực kỳ quan trọng"*
 
-**Dang tren Google Form:** Grid (bang luoi) — hang la ky nang, cot la 1-5 cho moi chieu
+**Dạng trên Google Form:** Grid (bảng lưới) — hàng là kỹ năng, cột là 1-5 cho mỗi chiều
 
-| Ma | Ky nang | (A) Thanh thao (1-5) | (B) Quan trong (1-5) |
+| Mã | Kỹ năng | (A) Thành thạo (1-5) | (B) Quan trọng (1-5) |
 |----|---------|---------------------|---------------------|
-| SK1 | Viet chi thi (prompt) cho AI hieu qua | ___ | ___ |
-| SK2 | Phan tich du lieu bang cong cu AI (VD: dung AI de xu ly Excel, thong ke) | ___ | ___ |
-| SK3 | Tao noi dung / viet bai voi ho tro AI (content creation) | ___ | ___ |
-| SK4 | Lap trinh / viet code voi AI (GitHub Copilot, ChatGPT code) | ___ | ___ |
-| SK5 | Danh gia va kiem tra do chinh xac cua output AI (critical evaluation) | ___ | ___ |
-| SK6 | Su dung AI cho nghien cuu va hoc tap (tim tai lieu, tom tat, dich) | ___ | ___ |
-| SK7 | Lam viec ket hop con nguoi - AI hieu qua (human-AI collaboration) | ___ | ___ |
-| SK8 | Hieu biet ve dao duc AI, bien kien (bias), ban quyen, quyen rieng tu | ___ | ___ |
+| SK1 | Viết chỉ thị (prompt) cho AI hiệu quả | ___ | ___ |
+| SK2 | Phân tích dữ liệu bằng công cụ AI (VD: dùng AI để xử lý Excel, thống kê) | ___ | ___ |
+| SK3 | Tạo nội dung / viết bài với hỗ trợ AI (content creation) | ___ | ___ |
+| SK4 | Lập trình / viết code với AI (GitHub Copilot, ChatGPT code) | ___ | ___ |
+| SK5 | Đánh giá và kiểm tra độ chính xác của output AI (critical evaluation) | ___ | ___ |
+| SK6 | Sử dụng AI cho nghiên cứu và học tập (tìm tài liệu, tóm tắt, dịch) | ___ | ___ |
+| SK7 | Làm việc kết hợp con người - AI hiệu quả (human-AI collaboration) | ___ | ___ |
+| SK8 | Hiểu biết về đạo đức AI, thiên kiến (bias), bản quyền, quyền riêng tư | ___ | ___ |
 
-**Cach tinh Skill Gap cho tung ky nang:**
+**Cách tính Skill Gap cho từng kỹ năng:**
 ```
-SK_gap_i = SK_i_B (quan trong) - SK_i_A (thanh thao)
+SK_gap_i = SK_i_B (quan trọng) - SK_i_A (thành thạo)
 
-Neu SK_gap > 0: Ky nang nay quan trong nhung SV chua thanh thao → CAN DAO TAO
-Neu SK_gap = 0: Phu hop
-Neu SK_gap < 0: SV gioi hon muc can thiet (hiem)
+Nếu SK_gap > 0: Kỹ năng này quan trọng nhưng SV chưa thành thạo → CẦN ĐÀO TẠO
+Nếu SK_gap = 0: Phù hợp
+Nếu SK_gap < 0: SV giỏi hơn mức cần thiết (hiếm)
 
-SK_gap_mean = Trung binh cua 8 ky nang gap → Do luong TONG THE skill gap
-                                              (co the thay the hoac bo sung cho SKG_mean)
+SK_gap_mean = Trung bình của 8 kỹ năng gap → Đo lường TỔNG THỂ skill gap
+                                              (có thể thay thế hoặc bổ sung cho SKG_mean)
 ```
 
-**Ma hoa SPSS:**
+**Mã hóa SPSS:**
 ```
-SK1_A, SK1_B, SK2_A, SK2_B, ... SK8_A, SK8_B  (16 cot, Scale 1-5)
+SK1_A, SK1_B, SK2_A, SK2_B, ... SK8_A, SK8_B  (16 cột, Scale 1-5)
 SK1_gap = SK1_B - SK1_A  (Compute Variable)
 ...
 SK_gap_mean = MEAN(SK1_gap, SK2_gap, ..., SK8_gap)
 ```
 
-**Lien ket RQ:** Tra loi RQ2 cu the: "Khoang cach ky nang lon nhat nam o dau?"
-→ Xep hang SK_gap tu cao den thap = Danh sach ky nang can uu tien dao tao
+**Liên kết RQ:** Trả lời RQ2 cụ thể: "Khoảng cách kỹ năng lớn nhất nằm ở đâu?"
+→ Xếp hạng SK_gap từ cao đến thấp = Danh sách kỹ năng cần ưu tiên đào tạo
 
 ---
 
-## 7.3 THANG DO BO SUNG: AI Career Anxiety (ANX — 3 items)
+## 7.3 THANG ĐO BỔ SUNG: AI Career Anxiety (ANX — 3 items)
 
-**Vi tri tren Google Form:** SECTION MOI (Section 9C — sau Skills Matrix)
+**Vị trí trên Google Form:** SECTION MỚI (Section 9C — sau Skills Matrix)
 
-**Dinh nghia thao tac:** Muc do lo au, bat an ve tuong lai nghe nghiep do tac dong cua AI gay ra.
+**Định nghĩa thao tác:** Mức độ lo âu, bất an về tương lai nghề nghiệp do tác động của AI gây ra.
 
-**Co so ly thuyet:** Career anxiety literature; bo sung chieu "cam xuc" (emotional dimension) trong "tac dong da chieu" ma ten de tai noi den. Co the la mediator: DIS → ANX → giam CRD.
+**Cơ sở lý thuyết:** Career anxiety literature; bổ sung chiều "cảm xúc" (emotional dimension) trong "tác động đa chiều" mà tên đề tài nói đến. Có thể là mediator: DIS → ANX → giảm CRD.
 
-**Huong dan tren form:** *"Nhung cau hoi sau hoi ve CAM XUC cua ban lien quan den AI va nghe nghiep."*
+**Hướng dẫn trên form:** *"Những câu hỏi sau hỏi về CẢM XÚC của bạn liên quan đến AI và nghề nghiệp."*
 
-| Ma | Item | Thang | Ghi chu |
+| Mã | Item | Thang | Ghi chú |
 |----|------|-------|---------|
-| ANX1 | Toi thuong cam thay lo lang khi nghi ve tuong lai nghe nghiep cua minh trong boi canh AI phat trien manh me. | 1-5 | |
-| ANX2 | Viec doc tin tuc hoac nghe nguoi khac noi ve AI thay the con nguoi khien toi cam thay bat an ve con duong su nghiep cua minh. | 1-5 | |
-| ANX3 | Doi khi toi cam thay mat phuong huong ve viec nen hoc gi, lam gi de khong bi AI "vuot mat" trong cong viec. | 1-5 | |
+| ANX1 | Tôi thường cảm thấy lo lắng khi nghĩ về tương lai nghề nghiệp của mình trong bối cảnh AI phát triển mạnh mẽ. | 1-5 | |
+| ANX2 | Việc đọc tin tức hoặc nghe người khác nói về AI thay thế con người khiến tôi cảm thấy bất an về con đường sự nghiệp của mình. | 1-5 | |
+| ANX3 | Đôi khi tôi cảm thấy mất phương hướng về việc nên học gì, làm gì để không bị AI "vượt mặt" trong công việc. | 1-5 | |
 
-**Ma hoa SPSS:** ANX1, ANX2, ANX3 (Scale 1-5); ANX_mean = MEAN(ANX1:ANX3)
+**Mã hóa SPSS:** ANX1, ANX2, ANX3 (Scale 1-5); ANX_mean = MEAN(ANX1:ANX3)
 
-**Vai tro trong mo hinh:** Mediator hoac bien phu thuoc phu
+**Vai trò trong mô hình:** Mediator hoặc biến phụ thuộc phụ
 ```
-DIS ──→ ANX ──→ CRD (giam)    (Mediation: nhan thuc bi de doa → lo au → giam san sang)
-AIC ──→ ANX (giam)             (Biet dung AI → bot lo au)
+DIS ──→ ANX ──→ CRD (giảm)    (Mediation: nhận thức bị đe dọa → lo âu → giảm sẵn sàng)
+AIC ──→ ANX (giảm)             (Biết dùng AI → bớt lo âu)
 ```
 
 ---
 
-## 7.4 THANG DO BO SUNG: Learning Self-Efficacy (LSE — 3 items)
+## 7.4 THANG ĐO BỔ SUNG: Learning Self-Efficacy (LSE — 3 items)
 
-**Vi tri tren Google Form:** Them vao cuoi SECTION 7 (sau CRD5), hoac SECTION MOI
+**Vị trí trên Google Form:** Thêm vào cuối SECTION 7 (sau CRD5), hoặc SECTION MỚI
 
-**Dinh nghia thao tac:** Muc do tu tin cua sinh vien ve kha nang hoc va lam chu cac ky nang AI moi (khac voi AIC — do ky nang hien tai).
+**Định nghĩa thao tác:** Mức độ tự tin của sinh viên về khả năng học và làm chủ các kỹ năng AI mới (khác với AIC — đo kỹ năng hiện tại).
 
-**Co so ly thuyet:** Self-efficacy theory (Bandura, 1977/1997) — la predictor manh cua career adaptability va willingness to reskill.
+**Cơ sở lý thuyết:** Self-efficacy theory (Bandura, 1977/1997) — là predictor mạnh của career adaptability và willingness to reskill.
 
-| Ma | Item | Thang | Ghi chu |
+| Mã | Item | Thang | Ghi chú |
 |----|------|-------|---------|
-| LSE1 | Toi tu tin rang minh co kha nang hoc bat ky cong cu AI moi nao trong vong vai tuan neu can. | 1-5 | |
-| LSE2 | Khi gap mot cong nghe AI moi va phuc tap, toi khong ngai kho khan ma san sang thu va hoc hoi. | 1-5 | |
-| LSE3 | Toi tin rang voi no luc, toi co the bat kip su thay doi cua cong nghe AI du hien tai toi chua gioi lam. | 1-5 | |
+| LSE1 | Tôi tự tin rằng mình có khả năng học bất kỳ công cụ AI mới nào trong vòng vài tuần nếu cần. | 1-5 | |
+| LSE2 | Khi gặp một công nghệ AI mới và phức tạp, tôi không ngại khó khăn mà sẵn sàng thử và học hỏi. | 1-5 | |
+| LSE3 | Tôi tin rằng với nỗ lực, tôi có thể bắt kịp sự thay đổi của công nghệ AI dù hiện tại tôi chưa giỏi lắm. | 1-5 | |
 
-**Ma hoa SPSS:** LSE1, LSE2, LSE3 (Scale 1-5); LSE_mean = MEAN(LSE1:LSE3)
+**Mã hóa SPSS:** LSE1, LSE2, LSE3 (Scale 1-5); LSE_mean = MEAN(LSE1:LSE3)
 
-**Vai tro trong mo hinh:** Mediator hoac bien doc lap bo sung
+**Vai trò trong mô hình:** Mediator hoặc biến độc lập bổ sung
 ```
-LSE ──→ CRD (tang)             (Tu tin hoc → san sang hon)
-AIC ──→ LSE ──→ CRD            (Nang luc hien tai → tu tin hoc them → san sang)
-```
-
----
-
-## 7.5 CAU HOI TINH HUONG & HANH VI Y DINH (Scenario + Behavioral Intention — 4 cau)
-
-**Vi tri tren Google Form:** SECTION MOI (Section 9D — sau LSE, truoc Attention Check)
-
-**Huong dan tren form:** *"Hay tuong tuong ban o trong cac tinh huong sau va chon phuong an gan nhat voi cach ban se phan ung."*
-
-```
-SC1. Gia su AI co the thuc hien 70% nhiem vu trong cong viec ban dang
-     huong toi (hoac dang lam). Ban se phan ung nhu the nao?
-     Dang: Trac nghiem 1 lua chon
-     [ ] Tap trung hoc ky nang ma AI chua lam duoc (sang tao, giao tiep, lanh dao)
-     [ ] Tim hieu va hoc cach su dung AI de lam 70% do nhanh hon nguoi khac
-     [ ] Chuyen sang nganh nghe/linh vuc it bi AI anh huong hon
-     [ ] Lo lang nhung chua biet phai lam gi
-     [ ] Khong nghi rang dieu nay se xay ra voi minh
-     → Bat buoc
-     → Do: Coping strategy (thich ung / chuyen doi / tran / phu nhan)
-
-SC2. Neu cong ty ban lam viec (hoac ung tuyen) thong bao se cat giam 30%
-     vi tri entry-level do ung dung AI, ban se lam gi TRUOC TIEN?
-     Dang: Trac nghiem 1 lua chon
-     [ ] Lap tuc hoc them ky nang AI de tang gia tri ban than
-     [ ] Yeu cau cong ty dao tao lai (reskilling) cho nhan vien
-     [ ] Tim viec o cong ty khac it dung AI hon
-     [ ] Chap nhan va thich ung, lam bat cu viec gi con lai
-     [ ] Chuyen hoan toan sang tu kinh doanh / freelance
-     → Bat buoc
-     → Do: Behavioral intention khi doi mat voi tu dong hoa
-
-SC3. Ban SAN SANG danh bao nhieu gio MOI TUAN de hoc them ky nang AI
-     (ngoai gio hoc/lam viec)?
-     Dang: Trac nghiem 1 lua chon
-     [ ] 0 gio — khong co thoi gian hoac khong muon
-     [ ] 1-2 gio/tuan
-     [ ] 3-5 gio/tuan
-     [ ] 5-10 gio/tuan
-     [ ] Tren 10 gio/tuan — toi san sang dau tu nhieu
-     → Bat buoc
-     → Do: Willingness to invest (thoi gian)
-
-SC4. Ban co biet ai trong gia dinh, ban be, hoac dong nghiep da bi MAT
-     VIEC, GIAM LUONG, hoac PHAI DOI CONG VIEC vi AI/tu dong hoa khong?
-     Dang: Trac nghiem 1 lua chon
-     [ ] Co — toi biet nguoi truc tiep bi anh huong
-     [ ] Co the — toi nghe ke nhung khong chac chan
-     [ ] Khong — toi chua biet ai bi anh huong
-     [ ] Khong chac / Khong de y
-     → Bat buoc
-     → Do: Vicarious experience (trai nghiem gan gui).
-       Phan biet nhom "lo ngai tu thuc te" vs. "lo ngai tu truyen thong".
-       Dung lam bien kiem soat hoac bien nhom (grouping variable).
-```
-
-**Ma hoa SPSS:**
-```
-SC1_Coping     | Nominal  | 1=HocKNmoi, 2=DungAIgioi, 3=ChuyenNganh, 4=LoLang, 5=PhuNhan
-SC2_Action     | Nominal  | 1=TuHocAI, 2=YeuCauDaoTao, 3=TimViecKhac, 4=ChapNhan, 5=TuKinhDoanh
-SC3_WillInvest | Ordinal  | 0=0gio, 1=1-2, 2=3-5, 3=5-10, 4=>10
-SC4_Vicarious  | Nominal  | 1=CoBietNguoi, 2=NgheKe, 3=Khong, 4=KhongChac
+LSE ──→ CRD (tăng)             (Tự tin học → sẵn sàng hơn)
+AIC ──→ LSE ──→ CRD            (Năng lực hiện tại → tự tin học thêm → sẵn sàng)
 ```
 
 ---
 
-## 7.6 PROBE QUESTIONS BO SUNG CHO PHONG VAN SAU
+## 7.5 CÂU HỎI TÌNH HUỐNG & HÀNH VI Ý ĐỊNH (Scenario + Behavioral Intention — 4 câu)
 
-### Them vao Nhom SV:
+**Vị trí trên Google Form:** SECTION MỚI (Section 9D — sau LSE, trước Attention Check)
 
-```
-[Bo sung vao PV-SV4 — sau probe hien tai]
-PROBE MOI: "Ban co the ke chi tiet ve mot lan ban bi TU CHOI hoac
-           GAP KHO KHAN vi thieu ky nang AI khong? Ban cam thay the
-           nao luc do? Va ban da lam gi sau do?"
-           → Muc dich: Trai nghiem that bai (failure experience) —
-             du lieu dinh tinh manh de minh hoa skill gap va lien
-             ket voi Career Stage Theory.
-
-[Bo sung vao PV-SV5 — sau probe hien tai]
-PROBE MOI: "Khi nghi ve AI va nghe nghiep, cam xuc CHINH cua ban
-           la gi? Lo lang? Hao hung? Binh than? Mat phuong huong?
-           Tai sao?"
-           → Muc dich: Kham pha chieu cam xuc (emotional dimension),
-             bo sung cho thang do ANX.
-
-PROBE MOI: "Ban tu tin den muc nao ve kha nang TU HOC cai moi ve AI?
-           Co gi dang CAN TRO ban khong? (thieu thoi gian, thieu tien,
-           khong biet bat dau tu dau, so kho...)"
-           → Muc dich: Self-efficacy va rao can (barriers), bo sung
-             cho thang do LSE.
-```
-
-### Them vao Nhom HR:
+**Hướng dẫn trên form:** *"Hãy tưởng tượng bạn ở trong các tình huống sau và chọn phương án gần nhất với cách bạn sẽ phản ứng."*
 
 ```
-[Bo sung — cau moi PV-HR8]
-PV-HR8: Theo anh/chi, sinh vien moi ra truong hien nay SAN SANG den
-        muc nao de lam viec trong moi truong co AI? Neu cham tren
-        thang 10, anh/chi cho may diem? Tai sao?
-        → Muc dich: HR danh gia CRD cua SV — so sanh cheo voi SV
-          tu danh gia (CRD_mean). Khoang cach = insight co gia tri.
+SC1. Giả sử AI có thể thực hiện 70% nhiệm vụ trong công việc bạn đang
+     hướng tới (hoặc đang làm). Bạn sẽ phản ứng như thế nào?
+     Dạng: Trắc nghiệm 1 lựa chọn
+     [ ] Tập trung học kỹ năng mà AI chưa làm được (sáng tạo, giao tiếp, lãnh đạo)
+     [ ] Tìm hiểu và học cách sử dụng AI để làm 70% đó nhanh hơn người khác
+     [ ] Chuyển sang ngành nghề/lĩnh vực ít bị AI ảnh hưởng hơn
+     [ ] Lo lắng nhưng chưa biết phải làm gì
+     [ ] Không nghĩ rằng điều này sẽ xảy ra với mình
+     → Bắt buộc
+     → Đo: Coping strategy (thích ứng / chuyển đổi / trấn / phủ nhận)
+
+SC2. Nếu công ty bạn làm việc (hoặc ứng tuyển) thông báo sẽ cắt giảm 30%
+     vị trí entry-level do ứng dụng AI, bạn sẽ làm gì TRƯỚC TIÊN?
+     Dạng: Trắc nghiệm 1 lựa chọn
+     [ ] Lập tức học thêm kỹ năng AI để tăng giá trị bản thân
+     [ ] Yêu cầu công ty đào tạo lại (reskilling) cho nhân viên
+     [ ] Tìm việc ở công ty khác ít dùng AI hơn
+     [ ] Chấp nhận và thích ứng, làm bất cứ việc gì còn lại
+     [ ] Chuyển hoàn toàn sang tự kinh doanh / freelance
+     → Bắt buộc
+     → Đo: Behavioral intention khi đối mặt với tự động hóa
+
+SC3. Bạn SẴN SÀNG dành bao nhiêu giờ MỖI TUẦN để học thêm kỹ năng AI
+     (ngoài giờ học/làm việc)?
+     Dạng: Trắc nghiệm 1 lựa chọn
+     [ ] 0 giờ — không có thời gian hoặc không muốn
+     [ ] 1-2 giờ/tuần
+     [ ] 3-5 giờ/tuần
+     [ ] 5-10 giờ/tuần
+     [ ] Trên 10 giờ/tuần — tôi sẵn sàng đầu tư nhiều
+     → Bắt buộc
+     → Đo: Willingness to invest (thời gian)
+
+SC4. Bạn có biết ai trong gia đình, bạn bè, hoặc đồng nghiệp đã bị MẤT
+     VIỆC, GIẢM LƯƠNG, hoặc PHẢI ĐỔI CÔNG VIỆC vì AI/tự động hóa không?
+     Dạng: Trắc nghiệm 1 lựa chọn
+     [ ] Có — tôi biết người trực tiếp bị ảnh hưởng
+     [ ] Có thể — tôi nghe kể nhưng không chắc chắn
+     [ ] Không — tôi chưa biết ai bị ảnh hưởng
+     [ ] Không chắc / Không để ý
+     → Bắt buộc
+     → Đo: Vicarious experience (trải nghiệm gần gũi).
+       Phân biệt nhóm "lo ngại từ thực tế" vs. "lo ngại từ truyền thông".
+       Dùng làm biến kiểm soát hoặc biến nhóm (grouping variable).
+```
+
+**Mã hóa SPSS:**
+```
+SC1_Coping     | Nominal  | 1=HọcKNmới, 2=DùngAIgiỏi, 3=ChuyểnNgành, 4=LoLắng, 5=PhủNhận
+SC2_Action     | Nominal  | 1=TựHọcAI, 2=YêuCầuĐàoTạo, 3=TìmViệcKhác, 4=ChấpNhận, 5=TựKinhDoanh
+SC3_WillInvest | Ordinal  | 0=0giờ, 1=1-2, 2=3-5, 3=5-10, 4=>10
+SC4_Vicarious  | Nominal  | 1=CóBiếtNgười, 2=NgheKể, 3=Không, 4=KhôngChắc
+```
+
+---
+
+## 7.6 PROBE QUESTIONS BỔ SUNG CHO PHỎNG VẤN SÂU
+
+### Thêm vào Nhóm SV:
+
+```
+[Bổ sung vào PV-SV4 — sau probe hiện tại]
+PROBE MỚI: "Bạn có thể kể chi tiết về một lần bạn bị TỪ CHỐI hoặc
+           GẶP KHÓ KHĂN vì thiếu kỹ năng AI không? Bạn cảm thấy thế
+           nào lúc đó? Và bạn đã làm gì sau đó?"
+           → Mục đích: Trải nghiệm thất bại (failure experience) —
+             dữ liệu định tính mạnh để minh họa skill gap và liên
+             kết với Career Stage Theory.
+
+[Bổ sung vào PV-SV5 — sau probe hiện tại]
+PROBE MỚI: "Khi nghĩ về AI và nghề nghiệp, cảm xúc CHÍNH của bạn
+           là gì? Lo lắng? Háo hức? Bình thản? Mất phương hướng?
+           Tại sao?"
+           → Mục đích: Khám phá chiều cảm xúc (emotional dimension),
+             bổ sung cho thang đo ANX.
+
+PROBE MỚI: "Bạn tự tin đến mức nào về khả năng TỰ HỌC cái mới về AI?
+           Có gì đang CẢN TRỞ bạn không? (thiếu thời gian, thiếu tiền,
+           không biết bắt đầu từ đâu, sợ khó...)"
+           → Mục đích: Self-efficacy và rào cản (barriers), bổ sung
+             cho thang đo LSE.
+```
+
+### Thêm vào Nhóm HR:
+
+```
+[Bổ sung — câu mới PV-HR8]
+PV-HR8: Theo anh/chị, sinh viên mới ra trường hiện nay SẴN SÀNG đến
+        mức nào để làm việc trong môi trường có AI? Nếu chấm trên
+        thang 10, anh/chị cho mấy điểm? Tại sao?
+        → Mục đích: HR đánh giá CRD của SV — so sánh chéo với SV
+          tự đánh giá (CRD_mean). Khoảng cách = insight có giá trị.
         → Probe:
-           • "Diem nay co khac nhau giua cac nganh khong?"
-           • "SV tu truong nao thuong san sang hon?"
+           • "Điểm này có khác nhau giữa các ngành không?"
+           • "SV từ trường nào thường sẵn sàng hơn?"
 ```
 
-### Them vao Nhom CG:
+### Thêm vào Nhóm CG:
 
 ```
-[Bo sung — cau moi PV-CG8]
-PV-CG8: Anh/chi co the chia se mot TRUONG HOP CU THE (SV, truong, DN)
-        ma anh/chi biet da THANH CONG hoac THAT BAI trong viec ung
-        dung AI vao nghe nghiep/dao tao khong?
-        → Muc dich: Case study tu chuyen gia — du lieu co gia tri
-          cao cho phan thao luan.
+[Bổ sung — câu mới PV-CG8]
+PV-CG8: Anh/chị có thể chia sẻ một TRƯỜNG HỢP CỤ THỂ (SV, trường, DN)
+        mà anh/chị biết đã THÀNH CÔNG hoặc THẤT BẠI trong việc ứng
+        dụng AI vào nghề nghiệp/đào tạo không?
+        → Mục đích: Case study từ chuyên gia — dữ liệu có giá trị
+          cao cho phần thảo luận.
         → Probe:
-           • "Yeu to nao quyet dinh thanh cong/that bai?"
-           • "Bai hoc rut ra la gi?"
+           • "Yếu tố nào quyết định thành công/thất bại?"
+           • "Bài học rút ra là gì?"
 ```
 
-### Cau hoi CHUNG cho ca 3 nhom (hoi cuoi moi phong van):
+### Câu hỏi CHUNG cho cả 3 nhóm (hỏi cuối mỗi phỏng vấn):
 
 ```
-[CHUNG — hoi cho SV, HR, va CG]
-PV-CHUNG: Neu chi duoc chon 3 KY NANG QUAN TRONG NHAT ma sinh vien
-          can co de lam viec trong ky nguyen AI, anh/chi se chon
-          nhung ky nang nao? Xin xep hang tu 1 den 3.
-          → Muc dich: So sanh truc tiep cau tra loi tu SV vs. HR
-            vs. CG. Su dong thuan/bat dong giua 3 nhom la insight
-            cuc ky manh cho phan thao luan va de xuat (RQ4).
+[CHUNG — hỏi cho SV, HR, và CG]
+PV-CHUNG: Nếu chỉ được chọn 3 KỸ NĂNG QUAN TRỌNG NHẤT mà sinh viên
+          cần có để làm việc trong kỷ nguyên AI, anh/chị sẽ chọn
+          những kỹ năng nào? Xin xếp hạng từ 1 đến 3.
+          → Mục đích: So sánh trực tiếp câu trả lời từ SV vs. HR
+            vs. CG. Sự đồng thuận/bất đồng giữa 3 nhóm là insight
+            cực kỳ mạnh cho phần thảo luận và đề xuất (RQ4).
 ```
 
 ---
 
-## 7.7 DU LIEU THU CAP BO SUNG (khong tang do dai bang hoi)
+## 7.7 DỮ LIỆU THỨ CẤP BỔ SUNG (không tăng độ dài bảng hỏi)
 
-### 7.7.1 Phan tich Tin tuyen dung (Job Postings Analysis)
+### 7.7.1 Phân tích Tin tuyển dụng (Job Postings Analysis)
 
 ```
-MUC DICH: Triangulate voi du lieu khao sat SKG — cung cap bang
-          chung KHACH QUAN ve yeu cau ky nang AI tren thi truong.
+MỤC ĐÍCH: Triangulate với dữ liệu khảo sát SKG — cung cấp bằng
+          chứng KHÁCH QUAN về yêu cầu kỹ năng AI trên thị trường.
 
-QUY TRINH:
-1. Thu thap 50-100 tin tuyen dung entry-level tu:
+QUY TRÌNH:
+1. Thu thập 50-100 tin tuyển dụng entry-level từ:
    - VietnamWorks (vietnamworks.com)
    - TopCV (topcv.vn)
    - LinkedIn Vietnam
-   - Thoi gian: 2 tuan truoc khi phat khao sat
+   - Thời gian: 2 tuần trước khi phát khảo sát
 
-2. Tieu chi chon tin:
-   - Vi tri entry-level / fresher / junior / thuc tap
-   - Da nganh (CNTT, kinh te, marketing, ky thuat, hanh chinh)
-   - Tai TP.HCM va Ha Noi
+2. Tiêu chí chọn tin:
+   - Vị trí entry-level / fresher / junior / thực tập
+   - Đa ngành (CNTT, kinh tế, marketing, kỹ thuật, hành chính)
+   - Tại TP.HCM và Hà Nội
 
-3. Ma hoa va phan tich:
-   - Co yeu cau ky nang AI khong? (Co/Khong)
-   - Ky nang AI cu the nao? (phan loai theo SK1-SK8)
-   - Muc luong co khac biet giua vi tri yeu cau AI vs. khong?
-   - Nganh nao yeu cau AI nhieu nhat?
+3. Mã hóa và phân tích:
+   - Có yêu cầu kỹ năng AI không? (Có/Không)
+   - Kỹ năng AI cụ thể nào? (phân loại theo SK1-SK8)
+   - Mức lương có khác biệt giữa vị trí yêu cầu AI vs. không?
+   - Ngành nào yêu cầu AI nhiều nhất?
 
-4. Output: Bang tong hop + bieu do → dung trong Chuong 2 (Thuc trang)
-   va doi chieu voi Chuong 3 (Ket qua SKG tu khao sat SV)
+4. Output: Bảng tổng hợp + biểu đồ → dùng trong Chương 2 (Thực trạng)
+   và đối chiếu với Chương 3 (Kết quả SKG từ khảo sát SV)
 
-THOI GIAN UOC TINH: 1-2 ngay thu thap, 1 ngay phan tich
+THỜI GIAN ƯỚC TÍNH: 1-2 ngày thu thập, 1 ngày phân tích
 ```
 
-### 7.7.2 Du lieu xu huong (Trend Data)
+### 7.7.2 Dữ liệu xu hướng (Trend Data)
 
 ```
-- Google Trends: Tim kiem "ky nang AI", "ChatGPT tuyen dung",
-  "hoc AI" tai Viet Nam (2022-2026) → bieu do minh hoa thuc trang
-- Bao cao nganh: ManpowerGroup VN, Navigos, TopCV Salary Report
-  → so lieu ve yeu cau tuyen dung va muc luong theo ky nang
-THOI GIAN UOC TINH: 2-3 gio thu thap
+- Google Trends: Tìm kiếm "kỹ năng AI", "ChatGPT tuyển dụng",
+  "học AI" tại Việt Nam (2022-2026) → biểu đồ minh họa thực trạng
+- Báo cáo ngành: ManpowerGroup VN, Navigos, TopCV Salary Report
+  → số liệu về yêu cầu tuyển dụng và mức lương theo kỹ năng
+THỜI GIAN ƯỚC TÍNH: 2-3 giờ thu thập
 ```
 
 ---
 
-## 7.8 BANG TONG HOP SAU BO SUNG
+## 7.8 BẢNG TỔNG HỢP SAU BỔ SUNG
 
-### Cau truc Google Form cap nhat:
+### Cấu trúc Google Form cập nhật:
 
 ```
-SECTION 1  → Dong thuan                         (1 trang)
-SECTION 2  → Demographic D1-D13                  (13 cau)     ← +3
-SECTION 3  → DIS (5 + 1R)                        (6 cau)
-SECTION 4  → AUG (5 + 1R)                        (6 cau)
-SECTION 5  → SKG (5)                              (5 cau)
-SECTION 6  → AIC (5)                              (5 cau)
-SECTION 7  → CRD (5)                              (5 cau)
-SECTION 8  → MUL (5)                              (5 cau)
-SECTION 9  → ANX (3) + LSE (3)                    (6 cau)     ← MOI
-SECTION 10 → Ma tran Ky nang SK1-SK8 (2 chieu)    (8x2 = 16)  ← MOI
-SECTION 11 → Scenario SC1-SC4                      (4 cau)     ← MOI
-SECTION 12 → Attention Check AC1-AC2               (2 cau)
-SECTION 13 → Cau hoi mo OE1-OE2                    (2 cau)
-SECTION 14 → Cam on                                (1 trang)
+SECTION 1  → Đồng thuận                         (1 trang)
+SECTION 2  → Demographic D1-D13                  (13 câu)     ← +3
+SECTION 3  → DIS (5 + 1R)                        (6 câu)
+SECTION 4  → AUG (5 + 1R)                        (6 câu)
+SECTION 5  → SKG (5)                              (5 câu)
+SECTION 6  → AIC (5)                              (5 câu)
+SECTION 7  → CRD (5)                              (5 câu)
+SECTION 8  → MUL (5)                              (5 câu)
+SECTION 9  → ANX (3) + LSE (3)                    (6 câu)     ← MỚI
+SECTION 10 → Ma trận Kỹ năng SK1-SK8 (2 chiều)    (8x2 = 16)  ← MỚI
+SECTION 11 → Scenario SC1-SC4                      (4 câu)     ← MỚI
+SECTION 12 → Attention Check AC1-AC2               (2 câu)
+SECTION 13 → Câu hỏi mở OE1-OE2                    (2 câu)
+SECTION 14 → Cảm ơn                                (1 trang)
 ─────────────────────────────────────────────────────────────
-TONG: 13 demo + 32 Likert + 6 bo sung (ANX+LSE) + 16 skills
+TỔNG: 13 demo + 32 Likert + 6 bổ sung (ANX+LSE) + 16 skills
       + 4 scenario + 2 AC + 2 OE = ~75 items
-THOI GIAN DU KIEN: 15-20 phut (chap nhan duoc)
+THỜI GIAN DỰ KIẾN: 15-20 phút (chấp nhận được)
 ```
 
-### So bien nghien cuu cap nhat:
+### Số biến nghiên cứu cập nhật:
 
-| Bien | Ky hieu | So items | Loai | Ghi chu |
+| Biến | Ký hiệu | Số items | Loại | Ghi chú |
 |------|---------|----------|------|---------|
-| Nhan thuc AI Displacement | DIS | 5+1R | Doc lap | (giu nguyen) |
-| Nhan thuc AI Augmentation | AUG | 5+1R | Doc lap | (giu nguyen) |
-| Khoang cach Ky nang | SKG | 5 | Doc lap | Bo sung SK_gap_mean |
-| Nang luc AI Ca nhan | AIC | 5 | Doc lap | (giu nguyen) |
-| San sang Nghe nghiep | CRD | 5 | Phu thuoc | (giu nguyen) |
-| Nhan thuc Da chieu | MUL | 5 | Dieu tiet | (giu nguyen) |
-| **Lo au Nghe nghiep** | **ANX** | **3** | **Mediator (moi)** | DIS→ANX→CRD |
-| **Tu tin Hoc hoi** | **LSE** | **3** | **Mediator (moi)** | AIC→LSE→CRD |
-| **Ky nang AI cu the** | **SK_gap** | **8 (x2 chieu)** | **Bo sung RQ2** | Gap = QuanTrong - ThanhThao |
-| **Trai nghiem gan gui** | **SC4** | **1** | **Bien kiem soat** | Vicarious experience |
-| **San sang dau tu** | **SC3** | **1** | **Bien kiem soat** | Willingness to invest |
-| Coping strategy | SC1, SC2 | 2 | Mo ta | Phan tich tan suat |
-| Bien kiem soat | D11 (GPA), D12 (Gio AI), D13 (So cong cu) | 3 | Kiem soat | Them vao hoi quy |
+| Nhận thức AI Displacement | DIS | 5+1R | Độc lập | (giữ nguyên) |
+| Nhận thức AI Augmentation | AUG | 5+1R | Độc lập | (giữ nguyên) |
+| Khoảng cách Kỹ năng | SKG | 5 | Độc lập | Bổ sung SK_gap_mean |
+| Năng lực AI Cá nhân | AIC | 5 | Độc lập | (giữ nguyên) |
+| Sẵn sàng Nghề nghiệp | CRD | 5 | Phụ thuộc | (giữ nguyên) |
+| Nhận thức Đa chiều | MUL | 5 | Điều tiết | (giữ nguyên) |
+| **Lo âu Nghề nghiệp** | **ANX** | **3** | **Mediator (mới)** | DIS→ANX→CRD |
+| **Tự tin Học hỏi** | **LSE** | **3** | **Mediator (mới)** | AIC→LSE→CRD |
+| **Kỹ năng AI cụ thể** | **SK_gap** | **8 (x2 chiều)** | **Bổ sung RQ2** | Gap = QuanTrọng - ThànhThạo |
+| **Trải nghiệm gần gũi** | **SC4** | **1** | **Biến kiểm soát** | Vicarious experience |
+| **Sẵn sàng đầu tư** | **SC3** | **1** | **Biến kiểm soát** | Willingness to invest |
+| Coping strategy | SC1, SC2 | 2 | Mô tả | Phân tích tần suất |
+| Biến kiểm soát | D11 (GPA), D12 (Giờ AI), D13 (Số công cụ) | 3 | Kiểm soát | Thêm vào hồi quy |
 
-### Mo hinh nghien cuu cap nhat:
+### Mô hình nghiên cứu cập nhật:
 
 ```
                                     ┌─────────┐
                               ┌────→│   ANX   │────┐
-                              │     │(Lo au)  │    │ (-)
+                              │     │(Lo âu)  │    │ (-)
                               │     └─────────┘    │
 ┌─────────┐                   │                    ▼
 │   DIS   │───── H1 ─────────┤                ┌─────────┐
-│(ThayThe)│                   └───────────────→│   CRD   │
-└─────────┘                                    │(SanSang)│
+│(ThayThế)│                   └───────────────→│   CRD   │
+└─────────┘                                    │(SẵnSàng)│
 ┌─────────┐                   ┌───────────────→│         │
 │   AUG   │───── H1 ─────────┤                └─────────┘
-│(HoTro)  │                   │                    ▲
+│(HỗTrợ)  │                   │                    ▲
 └─────────┘                   │     ┌─────────┐    │ (+)
 ┌─────────┐                   │     │   LSE   │────┘
-│   SKG   │───── H2 (-)──────┘┌───→│(TuTin)  │
+│   SKG   │───── H2 (-)──────┘┌───→│(TựTin)  │
 │(SkillGap)│                   │    └─────────┘
 └─────────┘                    │
 ┌─────────┐                    │
 │   AIC   │───── H1' ─────────┘
-│(NangLuc)│
+│(NăngLực)│
 └─────────┘
 ┌─────────┐
-│   MUL   │───── H3 (dieu tiet) ──→ AIC x MUL → CRD
-│(DaChieu)│
+│   MUL   │───── H3 (điều tiết) ──→ AIC x MUL → CRD
+│(ĐaChiều)│
 └─────────┘
 
-Bien kiem soat: D1(GioiTinh), D2(Tuoi), D4(Nganh), D5(TinhTrang),
-                D11(GPA), D12(GioAI), D13(SoCongCu), SC4(VicarExp)
+Biến kiểm soát: D1(GiớiTính), D2(Tuổi), D4(Ngành), D5(TìnhTrạng),
+                D11(GPA), D12(GiờAI), D13(SốCôngCụ), SC4(VicarExp)
 ```
 
 ---
 
-## BANG TONG HOP TOAN BO CONG CU NGHIEN CUU (CAP NHAT)
+## BẢNG TỔNG HỢP TOÀN BỘ CÔNG CỤ NGHIÊN CỨU (CẬP NHẬT)
 
-| STT | Cong cu | So luong | Doi tuong | Kenh | Thoi gian |
+| STT | Công cụ | Số lượng | Đối tượng | Kênh | Thời gian |
 |-----|---------|----------|-----------|------|-----------|
-| 1 | Phieu khao sat dinh luong | ~75 items (13 demo + 32 Likert + 6 ANX/LSE + 16 skills + 4 scenario + 2 AC + 2 OE) | SV/Cuu SV (n>=200) | Google Forms | 15-20 phut |
-| 2 | Cau hoi PVS — Nhom SV | 7 cau + 3 probe moi | 4-5 SV/Cuu SV | Truc tiep / Zoom | 30-45 phut |
-| 3 | Cau hoi PVS — Nhom HR | 7+1 cau (PV-HR8 moi) | 2-3 nha tuyen dung | Truc tiep / Zoom | 35-50 phut |
-| 4 | Cau hoi PVS — Nhom CG | 7+1 cau (PV-CG8 moi) | 2-3 chuyen gia/GV | Truc tiep / Zoom | 35-50 phut |
-| 5 | Cau hoi CHUNG | 1 cau (Top 3 ky nang) | Ca 3 nhom | Hoi cuoi moi PV | 3-5 phut |
-| 6 | Phieu thong tin PVS | 7-10 cau (tuy nhom) | Tat ca nguoi PVS | In giay / email | Truoc PV |
-| 7 | Phieu dong thuan | 1 trang | Tat ca nguoi PVS | In 2 ban | Truoc PV |
-| 8 | Phan tich tin tuyen dung | 50-100 tin | Entry-level VN | VietnamWorks, TopCV | 2-3 ngay |
-| 9 | Du lieu xu huong | Google Trends + bao cao nganh | Thi truong VN | Online | 2-3 gio |
+| 1 | Phiếu khảo sát định lượng | ~75 items (13 demo + 32 Likert + 6 ANX/LSE + 16 skills + 4 scenario + 2 AC + 2 OE) | SV/Cựu SV (n>=200) | Google Forms | 15-20 phút |
+| 2 | Câu hỏi PVS — Nhóm SV | 7 câu + 3 probe mới | 4-5 SV/Cựu SV | Trực tiếp / Zoom | 30-45 phút |
+| 3 | Câu hỏi PVS — Nhóm HR | 7+1 câu (PV-HR8 mới) | 2-3 nhà tuyển dụng | Trực tiếp / Zoom | 35-50 phút |
+| 4 | Câu hỏi PVS — Nhóm CG | 7+1 câu (PV-CG8 mới) | 2-3 chuyên gia/GV | Trực tiếp / Zoom | 35-50 phút |
+| 5 | Câu hỏi CHUNG | 1 câu (Top 3 kỹ năng) | Cả 3 nhóm | Hỏi cuối mỗi PV | 3-5 phút |
+| 6 | Phiếu thông tin PVS | 7-10 câu (tùy nhóm) | Tất cả người PVS | In giấy / email | Trước PV |
+| 7 | Phiếu đồng thuận | 1 trang | Tất cả người PVS | In 2 bản | Trước PV |
+| 8 | Phân tích tin tuyển dụng | 50-100 tin | Entry-level VN | VietnamWorks, TopCV | 2-3 ngày |
+| 9 | Dữ liệu xu hướng | Google Trends + báo cáo ngành | Thị trường VN | Online | 2-3 giờ |
 
 ---
 
-*Agent 02/07 — Outline Architect v2.0 (bo sung) | Pipeline NCKH v2.0*
+*Agent 02/07 — Outline Architect v2.0 (bổ sung) | Pipeline NCKH v2.0*
