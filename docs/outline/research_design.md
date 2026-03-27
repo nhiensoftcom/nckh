@@ -136,14 +136,14 @@ Phat bieu:
   lao dong.
 
 Bien doc lap:
-  - Nang luc AI ca nhan (AI Competency — AIC): 4 items, Likert 1-5
+  - Nang luc AI ca nhan (AI Competency — AIC): 5 items, Likert 1-5
 
 Bien phu thuoc:
   - Muc do san sang nghe nghiep (Career Readiness — CRD): 5 items, Likert 1-5
 
 Bien dieu tiet (Moderator):
   - Nhan thuc tac dong da chieu (Multi-dimensional Awareness — MUL):
-    4 items, Likert 1-5
+    5 items, Likert 1-5
 
 Kiem dinh:
   - Hoi quy co bien tuong tac (Moderated Regression Analysis)
@@ -192,14 +192,14 @@ Ky vong: Beta(AIC→CRD) > 0; Beta(AIC×MUL→CRD) > 0 (dieu tiet tang cuong)
     ┌─────────────────────┐                                   │
     │ Nang luc AI         │                                   │
     │ Ca nhan (AIC)       │──────────── H3(+) ───────────────┘
-    │ (4 items)           │                    ▲
+    │ (5 items)           │                    ▲
     └─────────────────────┘                    │
                                                │ Dieu tiet
                                                │ (Moderating)
                                     ┌──────────┴──────────┐
     BIEN DIEU TIET                  │ Nhan thuc Tac dong  │
     (Moderator)                     │ Da chieu (MUL)      │
-                                    │ (4 items)           │
+                                    │ (5 items)           │
                                     └─────────────────────┘
 
 
@@ -207,6 +207,12 @@ Ky vong: Beta(AIC→CRD) > 0; Beta(AIC×MUL→CRD) > 0 (dieu tiet tang cuong)
     ┌─────────────────────────────────────────────┐
     │ Gioi tinh | Nganh hoc | Truong | Tinh trang │
     │ viec lam | Kinh nghiem su dung AI            │
+    └─────────────────────────────────────────────┘
+
+    BIEN BO SUNG (phan tich mo ta, khong co gia thuyet chinh thuc):
+    ┌─────────────────────────────────────────────┐
+    │ ANX (Lo au Nghe nghiep) — 3 items           │
+    │ LSE (Tu tin Hoc hoi) — 3 items              │
     └─────────────────────────────────────────────┘
 ```
 
@@ -219,9 +225,13 @@ Ky vong: Beta(AIC→CRD) > 0; Beta(AIC×MUL→CRD) > 0 (dieu tiet tang cuong)
 | DIS | Nhan thuc AI Displacement | Doc lap | 5 | Likert 1-5 | Brynjolfsson et al. (2025); Eloundou et al. (2023) |
 | AUG | Nhan thuc AI Augmentation | Doc lap | 5 | Likert 1-5 | ILO/Gmyrek et al. (2023); Brynjolfsson et al. (2025) |
 | SKG | Khoang cach Ky nang (Skill Gap) | Doc lap | 5 | Likert 1-5 | Portocarrero Ramos et al. (2025); Forbes et al. (2025) |
-| AIC | Nang luc AI Ca nhan (AI Competency) | Doc lap | 4 | Likert 1-5 | Portocarrero Ramos et al. (2025); bai VN KT&DB |
+| AIC | Nang luc AI Ca nhan (AI Competency) | Doc lap | 5 | Likert 1-5 | Portocarrero Ramos et al. (2025); bai VN KT&DB |
 | CRD | Muc do San sang Nghe nghiep (Career Readiness) | Phu thuoc | 5 | Likert 1-5 | Bankins et al. (2024); tu phat trien |
-| MUL | Nhan thuc Tac dong Da chieu | Dieu tiet | 4 | Likert 1-5 | Tu phat trien dua tren task-based framework |
+| MUL | Nhan thuc Tac dong Da chieu | Dieu tiet | 5 | Likert 1-5 | Tu phat trien dua tren task-based framework |
+| ANX | Lo au Nghe nghiep (AI Career Anxiety) | Bo sung/Mo ta | 3 | Likert 1-5 | Tu phat trien; do chieu cam xuc (emotional dimension) |
+| LSE | Tu tin Hoc hoi (Learning Self-Efficacy) | Bo sung/Mo ta | 3 | Likert 1-5 | Tu phat trien; do muc tu tin hoc ky nang AI moi (self-efficacy) |
+
+> **Ghi chu:** ANX va LSE la bien bo sung, duoc phan tich o muc thong ke mo ta va tuong quan. Khong co gia thuyet chinh thuc cho 2 bien nay trong mo hinh H1-H3.
 
 ---
 
@@ -358,6 +368,42 @@ Buoc 6: Dinh nghia va viet bao cao
 | RQ2 | Gap 4 | H2 | SKG, CRD | Thong ke mo ta + Hoi quy + Phong van | 3.1, 3.2 |
 | RQ3 | Gap 1, 3, 5 | H1, H2, H3 | DIS, AUG, SKG, AIC, MUL, CRD | Hoi quy da bien + Hoi quy dieu tiet | 3.1 |
 | RQ4 | Gap 4, 5 | — | — | Thematic analysis + Tong hop | 3.2, 3.4 |
+
+---
+
+## 6. Cong cu Do luong Bo sung: Ma tran Ky nang (Skills Matrix)
+
+### 6.1. Muc dich
+
+Ma tran ky nang (Skills Matrix) la cong cu do luong bo sung phuc vu RQ2 (do luong khoang cach ky nang). Thay vi chi do khoang cach ky nang chung qua 5 items SKG, ma tran nay do luong khoang cach cu the cho tung ky nang AI.
+
+### 6.2. Cau truc
+
+Sinh vien tu danh gia 8 ky nang AI cu the (SK1-SK8) tren 2 chieu:
+- **Chieu A — Muc do quan trong:** Ky nang nay quan trong nhu the nao cho cong viec trong boi canh AI? (Likert 1-5)
+- **Chieu B — Muc do thanh thao:** Ban tu danh gia minh thanh thao ky nang nay o muc nao? (Likert 1-5)
+
+| Ma | Ky nang | Chieu A (Quan trong) | Chieu B (Thanh thao) |
+|----|---------|---------------------|---------------------|
+| SK1 | Viet chi thi (prompt) cho AI hieu qua | 1-5 | 1-5 |
+| SK2 | Danh gia va kiem tra ket qua AI tao ra | 1-5 | 1-5 |
+| SK3 | Ket hop AI voi ky nang chuyen mon cua minh | 1-5 | 1-5 |
+| SK4 | Tu duy phan bien (critical thinking) khi lam viec voi AI | 1-5 | 1-5 |
+| SK5 | Giao tiep va hop tac voi dong nghiep ve ung dung AI | 1-5 | 1-5 |
+| SK6 | Tu hoc va cap nhat ky nang AI moi lien tuc | 1-5 | 1-5 |
+| SK7 | Phan tich du lieu co ban de ho tro ra quyet dinh | 1-5 | 1-5 |
+| SK8 | Hieu biet ve dao duc AI, bien kien (bias), ban quyen, quyen rieng tu | 1-5 | 1-5 |
+
+### 6.3. Cach tinh khoang cach ky nang
+
+```
+SK_gap(i) = SK(i)_B - SK(i)_A   (Khoang cach tung ky nang)
+SK_gap_mean = MEAN(SK1_gap, SK2_gap, ..., SK8_gap)   (Khoang cach trung binh)
+```
+
+Gia tri am (SK_gap < 0) cho thay sinh vien chua dat muc thanh thao so voi muc do quan trong nhan thuc duoc — tuc la ton tai khoang cach ky nang.
+
+> **Ghi chu:** Ma tran ky nang la cong cu do luong bo sung cho RQ2, cung cap buc tranh chi tiet hon ve khoang cach ky nang so voi thang do SKG tong quat. Ket qua SK_gap_mean co the duoc su dung nhu bien kiem soat hoac bien bo sung trong phan tich hoi quy.
 
 ---
 

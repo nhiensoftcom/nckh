@@ -58,7 +58,7 @@ depends_on: docs/research/
 | Tieu chi | Noi dung |
 |----------|---------|
 | **(a) Muc dich** | Gioi han ro doi tuong, pham vi khong gian, thoi gian, noi dung nghien cuu |
-| **(b) Noi dung** | **Doi tuong nghien cuu:** Tac dong da chieu cua AI den thi truong lao dong va ky nang nghe nghiep cua SV moi ra truong. **Doi tuong khao sat:** SV nam cuoi va cuu SV moi tot nghiep (22-25 tuoi) tai cac truong DH o Viet Nam; bo sung: nha tuyen dung (HR), chuyen gia/giang vien. **Pham vi khong gian:** Cac truong DH tai TP.HCM va Ha Noi (2 thanh pho lon nhat). **Pham vi thoi gian:** Du lieu thu thap trong nam 2026. **Pham vi noi dung:** 3 chieu tac dong — displacement, augmentation, skill transformation; tap trung vao nhan thuc va trai nghiem, khong do luong tac dong kinh te vi mo. |
+| **(b) Noi dung** | **Doi tuong nghien cuu:** Tac dong da chieu cua AI den thi truong lao dong va ky nang nghe nghiep cua SV moi ra truong. **Doi tuong khao sat:** SV nam cuoi va cuu SV moi tot nghiep (22-25 tuoi) tai cac truong DH o Viet Nam; bo sung: nha tuyen dung (HR), chuyen gia/giang vien. **Pham vi khong gian:** Cac truong DH tai TP.HCM va Ha Noi (2 thanh pho lon nhat). **Pham vi thoi gian:** Du lieu thu thap trong nam 2026. **Pham vi noi dung:** 4 chieu tac dong — displacement, augmentation, skill transformation, va emotional response (lo au nghe nghiep, tu tin hoc hoi); tap trung vao nhan thuc va trai nghiem, khong do luong tac dong kinh te vi mo. |
 | **(c) So trang** | ~0.5 trang |
 | **(d) Nguon du lieu** | Xac dinh tu context du an |
 | **(e) Lien ket Research Gap** | Gap 1 (can du lieu thuc nghiem VN); Gap 3 (can mixed-methods) |
@@ -94,7 +94,7 @@ depends_on: docs/research/
 | Tieu chi | Noi dung |
 |----------|---------|
 | **(a) Muc dich** | Chi ro nhung dong gop ve ly luan va thuc tien ma de tai mang lai |
-| **(b) Noi dung** | **Dong gop ly luan:** (1) Tich hop khung phan tich da chieu (displacement + augmentation + skill gap) tu task-based framework, SBTC, human capital theory, career stage theory cho boi canh nuoc dang phat trien — chua co nghien cuu nao thuc hien (Gap 2, Gap 5). (2) Cung cap bang chung thuc nghiem dau tien ve tac dong AI len SV moi ra truong tai VN (Gap 1). **Dong gop thuc tien:** (3) Xac dinh bo ky nang cu the (skill taxonomy) ma SV VN can phat trien (Gap 4). (4) De xuat giai phap cho nha truong, sinh vien, doanh nghiep. |
+| **(b) Noi dung** | **Dong gop ly luan:** (1) Tich hop khung phan tich da chieu (displacement + augmentation + skill gap + emotional response) tu task-based framework, SBTC, human capital theory, career stage theory cho boi canh nuoc dang phat trien — chua co nghien cuu nao thuc hien (Gap 2, Gap 5). (2) Cung cap bang chung thuc nghiem dau tien ve tac dong AI len SV moi ra truong tai VN (Gap 1). (3) Bo sung chieu do luong cam xuc (lo au nghe nghiep — ANX, tu tin hoc hoi — LSE) vao nghien cuu tac dong AI den sinh vien, khia canh ma cac nghien cuu truoc chua de cap. **Dong gop thuc tien:** (4) Xac dinh bo ky nang cu the (skill taxonomy) ma SV VN can phat trien qua ma tran ky nang 8 ky nang AI (Gap 4). (5) De xuat giai phap cho nha truong, sinh vien, doanh nghiep. |
 | **(c) So trang** | ~0.5 trang |
 | **(d) Nguon du lieu** | Tong hop tu research gaps |
 | **(e) Lien ket Research Gap** | Gap 1, 2, 4, 5 |
@@ -156,7 +156,7 @@ depends_on: docs/research/
 | Tieu chi | Noi dung |
 |----------|---------|
 | **(a) Muc dich** | Trinh bay mo hinh nghien cuu cua de tai, the hien moi quan he giua cac bien va gia thuyet |
-| **(b) Noi dung** | Ve so do mo hinh nghien cuu the hien: (1) Cac bien doc lap — Nhan thuc ve AI displacement (DIS), Nhan thuc ve AI augmentation (AUG), Khoang cach ky nang (SKG); (2) Bien phu thuoc — Muc do san sang nghe nghiep (career readiness — CRD); (3) Bien dieu tiet — Nhan thuc tac dong da chieu cua AI (MUL). Mo ta tung bien, gia thuyet tuong ung (H1, H2, H3), va cach viec kiem dinh se dien ra. Lien ket voi khung ly thuyet da trinh bay. |
+| **(b) Noi dung** | Ve so do mo hinh nghien cuu the hien: (1) Cac bien doc lap — Nhan thuc ve AI displacement (DIS), Nhan thuc ve AI augmentation (AUG), Khoang cach ky nang (SKG), Nang luc AI ca nhan (AIC); (2) Bien phu thuoc — Muc do san sang nghe nghiep (career readiness — CRD); (3) Bien dieu tiet — Nhan thuc tac dong da chieu cua AI (MUL); (4) Bien bo sung (phan tich mo ta) — Lo au nghe nghiep (ANX), Tu tin hoc hoi (LSE). Mo hinh chinh: H1-H3. ANX va LSE la bien bo sung, khong co gia thuyet chinh thuc. Mo ta tung bien, gia thuyet tuong ung (H1, H2, H3), va cach viec kiem dinh se dien ra. Lien ket voi khung ly thuyet da trinh bay. |
 | **(c) So trang** | ~2-3 trang |
 | **(d) Nguon du lieu** | Tong hop tu khung ly thuyet + research gaps; tham khao Portocarrero Ramos et al. (2025) va bai VN tren KT&DB |
 | **(e) Lien ket Research Gap** | Gap 2 (phan tich da chieu); Gap 5 (khung tich hop) |
@@ -218,7 +218,7 @@ depends_on: docs/research/
 | Tieu chi | Noi dung |
 |----------|---------|
 | **(a) Muc dich** | Trinh bay chi tiet cac bien, thang do su dung trong khao sat |
-| **(b) Noi dung** | Liet ke va mo ta tung bien nghien cuu: **Bien doc lap:** (1) Nhan thuc ve AI displacement (DIS) — 5 items; (2) Nhan thuc ve AI augmentation (AUG) — 5 items; (3) Khoang cach ky nang (SKG) — 5 items; (4) Nang luc AI ca nhan (AIC) — 4 items. **Bien phu thuoc:** (5) Muc do san sang nghe nghiep (CRD) — 5 items. **Bien dieu tiet:** (6) Nhan thuc tac dong da chieu (MUL) — 4 items. Moi bien: dinh nghia thao tac (operational definition), nguon tham khao thang do, cac items cu the (chi tiet tai phu luc/instruments.md). |
+| **(b) Noi dung** | Liet ke va mo ta tung bien nghien cuu — tong cong 8 bien (6 chinh + 2 bo sung), 36 items Likert + ma tran ky nang 8 ky nang x 2 chieu: **Bien doc lap:** (1) Nhan thuc ve AI displacement (DIS) — 5 items; (2) Nhan thuc ve AI augmentation (AUG) — 5 items; (3) Khoang cach ky nang (SKG) — 5 items; (4) Nang luc AI ca nhan (AIC) — 5 items. **Bien phu thuoc:** (5) Muc do san sang nghe nghiep (CRD) — 5 items. **Bien dieu tiet:** (6) Nhan thuc tac dong da chieu (MUL) — 5 items. **Bien bo sung (phan tich mo ta va tuong quan):** (7) Lo au nghe nghiep (ANX) — 3 items; (8) Tu tin hoc hoi (LSE) — 3 items. **Cong cu do luong bo sung (RQ2):** Ma tran ky nang (Skills Matrix) — 8 ky nang AI cu the (SK1-SK8) x 2 chieu (muc do quan trong vs. muc do thanh thao), tinh khoang cach SK_gap cho tung ky nang. Moi bien: dinh nghia thao tac (operational definition), nguon tham khao thang do, cac items cu the (chi tiet tai phu luc/instruments.md). ANX va LSE la bien bo sung, duoc phan tich o muc thong ke mo ta va tuong quan; khong co gia thuyet chinh thuc cho 2 bien nay. |
 | **(c) So trang** | ~3-4 trang |
 | **(d) Nguon du lieu** | Portocarrero Ramos et al. (2025); Eloundou et al. (2023); Bankins et al. (2024); bai VN tren KT&DB; tu phat trien cho boi canh VN |
 | **(e) Lien ket Research Gap** | Gap 2 (bien da chieu); Gap 4 (do luong skill gap) |

@@ -69,13 +69,13 @@ Bon cau hoi nghien cuu nay duoc xay dung tu cac khoang trong nghien cuu (researc
 
 **Pham vi thoi gian:** Du lieu so cap duoc thu thap trong nam 2026.
 
-**Pham vi noi dung:** Nghien cuu tap trung vao ba chieu tac dong chinh cua AI: (1) thay the (displacement) — AI thay the cac nhiem vu/cong viec; (2) ho tro (augmentation) — AI nang cao nang suat va tao co hoi moi; (3) chuyen doi ky nang (skill transformation) — yeu cau ky nang moi va khoang cach ky nang. Nghien cuu tiep can tu goc do nhan thuc va trai nghiem cua sinh vien, khong do luong tac dong kinh te vi mo.
+**Pham vi noi dung:** Nghien cuu tap trung vao bon chieu tac dong chinh cua AI: (1) thay the (displacement) — AI thay the cac nhiem vu/cong viec; (2) ho tro (augmentation) — AI nang cao nang suat va tao co hoi moi; (3) chuyen doi ky nang (skill transformation) — yeu cau ky nang moi va khoang cach ky nang; (4) phan ung cam xuc (emotional response) — lo au nghe nghiep truoc nguy co bi thay the va muc do tu tin hoc hoi ky nang moi. Nghien cuu tiep can tu goc do nhan thuc va trai nghiem cua sinh vien, khong do luong tac dong kinh te vi mo.
 
 ## 5. Phuong phap nghien cuu (tom tat)
 
 Nghien cuu su dung thiet ke nghien cuu hon hop tuan tu giai thich (Sequential Explanatory Mixed-Methods Design) theo huong dan cua Creswell (2014) [⚠], bao gom ba giai doan:
 
-**Giai doan 1 — Nghien cuu dinh luong (QUANT):** Khao sat bang bang hoi tu dien (self-administered questionnaire) su dung thang do Likert 5 diem voi 28 items do luong 6 bien nghien cuu. Co mau toi thieu n = 200, doi tuong la sinh vien nam cuoi va cuu sinh vien 22-25 tuoi tai Thanh pho Ho Chi Minh va Ha Noi. Phuong phap chon mau thuan tien ket hop phan tang theo truong va nganh hoc (convenience sampling combined with stratified sampling). Du lieu duoc phan tich bang phan mem SPSS theo pipeline: thong ke mo ta, kiem dinh do tin cay (Cronbach's Alpha), phan tich nhan to kham pha (Exploratory Factor Analysis - EFA), va hoi quy da bien (Multiple Linear Regression) de kiem dinh cac gia thuyet.
+**Giai doan 1 — Nghien cuu dinh luong (QUANT):** Khao sat bang bang hoi tu dien (self-administered questionnaire) su dung thang do Likert 5 diem voi 36 items (30 items do luong 6 bien chinh + 6 items do luong 2 bien bo sung: lo au nghe nghiep va tu tin hoc hoi), kem theo ma tran ky nang (Skills Matrix) 8 ky nang x 2 chieu do luong, phuc vu 8 bien nghien cuu (6 chinh + 2 bo sung). Co mau toi thieu n = 200, doi tuong la sinh vien nam cuoi va cuu sinh vien 22-25 tuoi tai Thanh pho Ho Chi Minh va Ha Noi. Phuong phap chon mau thuan tien ket hop phan tang theo truong va nganh hoc (convenience sampling combined with stratified sampling). Du lieu duoc phan tich bang phan mem SPSS theo pipeline: thong ke mo ta, kiem dinh do tin cay (Cronbach's Alpha), phan tich nhan to kham pha (Exploratory Factor Analysis - EFA), va hoi quy da bien (Multiple Linear Regression) de kiem dinh cac gia thuyet.
 
 **Giai doan 2 — Nghien cuu dinh tinh (qual):** Phong van sau ban cau truc (semi-structured interview) voi 8-12 nguoi tham gia tu ba nhom: sinh vien/cuu sinh vien (4-5 nguoi), nha tuyen dung/HR (2-3 nguoi), va chuyen gia/giang vien (2-3 nguoi). Phuong phap chon mau co muc dich (purposive sampling). Du lieu duoc phan tich bang phuong phap ma hoa chu de (thematic analysis) theo 6 buoc cua Braun va Clarke (2006) [⚠].
 
@@ -95,15 +95,17 @@ Dua tren khung ly thuyet va tong quan tai lieu, nghien cuu de xuat ba gia thuyet
 
 ### 7.1. Dong gop ve ly luan
 
-**Thu nhat,** de tai tich hop khung phan tich da chieu (displacement + augmentation + skill gap) tu nhieu ly thuyet nen tang (Task-based Framework, SBTC, Human Capital Theory, Career Stage Theory) cho boi canh nuoc dang phat trien. Hien tai chua co nghien cuu nao thuc hien su tich hop nay cho doi tuong sinh vien moi ra truong tai cac quoc gia dang phat trien nhu Viet Nam.
+**Thu nhat,** de tai tich hop khung phan tich da chieu (displacement + augmentation + skill gap + emotional response) tu nhieu ly thuyet nen tang (Task-based Framework, SBTC, Human Capital Theory, Career Stage Theory) cho boi canh nuoc dang phat trien. Hien tai chua co nghien cuu nao thuc hien su tich hop nay cho doi tuong sinh vien moi ra truong tai cac quoc gia dang phat trien nhu Viet Nam.
 
 **Thu hai,** de tai cung cap bang chung thuc nghiem dau tien ve tac dong cua AI len sinh vien moi ra truong tai Viet Nam thong qua phuong phap nghien cuu hon hop (mixed methods), gop phan lap day khoang trong nghien cuu da duoc xac dinh trong tai lieu hoc thuat.
 
+**Thu ba (ve ly luan),** de tai bo sung chieu do luong cam xuc (emotional dimension) — cu the la lo au nghe nghiep (career anxiety) va tu tin hoc hoi (learning self-efficacy) — vao nghien cuu tac dong cua AI den sinh vien. Day la khia canh ma hau het cac nghien cuu truoc day chua de cap, du phan ung cam xuc co the la co che trung gian quan trong giua nhan thuc ve AI va muc do san sang nghe nghiep.
+
 ### 7.2. Dong gop ve thuc tien
 
-**Thu ba,** de tai xac dinh bo ky nang cu the (skill taxonomy) ma sinh vien Viet Nam can phat trien de thich ung voi thi truong lao dong trong boi canh AI, dua tren ca du lieu dinh luong (do luong khoang cach ky nang) va du lieu dinh tinh (goc nhin tu sinh vien, nha tuyen dung va chuyen gia).
+**Thu tu,** de tai xac dinh bo ky nang cu the (skill taxonomy) ma sinh vien Viet Nam can phat trien de thich ung voi thi truong lao dong trong boi canh AI, dua tren ca du lieu dinh luong (do luong khoang cach ky nang qua ma tran 8 ky nang AI) va du lieu dinh tinh (goc nhin tu sinh vien, nha tuyen dung va chuyen gia).
 
-**Thu tu,** de tai de xuat cac giai phap cu the, co co so thuc nghiem, cho bon nhom doi tuong: sinh vien, co so dao tao dai hoc, doanh nghiep va co quan hoach dinh chinh sach.
+**Thu nam,** de tai de xuat cac giai phap cu the, co co so thuc nghiem, cho bon nhom doi tuong: sinh vien, co so dao tao dai hoc, doanh nghiep va co quan hoach dinh chinh sach.
 
 ## 8. Ket cau de tai
 

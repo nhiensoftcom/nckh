@@ -413,6 +413,40 @@
 - [ ] In ấn + đóng bìa (theo quy cách trường)
 - [ ] **NỘP BÀI** (đúng hạn, đúng số bản, đúng nơi)
 
+### Tuần 15-16 — Chuẩn bị bảo vệ
+
+- [ ] Viết **tóm tắt đề tài** (abstract) — 1 trang, song ngữ Việt-Anh
+- [ ] Kiểm tra **quy định đạo đức nghiên cứu** của trường (có cần xin phép IRB/Hội đồng đạo đức?)
+- [ ] **Tạo slide bảo vệ** (PowerPoint, 15-20 trang):
+  - [ ] Slide 1: Trang bìa (tên đề tài, sinh viên, GVHD)
+  - [ ] Slide 2: Lý do chọn đề tài + Tính cấp thiết
+  - [ ] Slide 3: Mục tiêu + Câu hỏi nghiên cứu (RQ1-4)
+  - [ ] Slide 4: Tổng quan lý thuyết (sơ đồ 5 lý thuyết)
+  - [ ] Slide 5: Khoảng trống nghiên cứu (Research Gap)
+  - [ ] Slide 6: Mô hình nghiên cứu + Giả thuyết H1-H3
+  - [ ] Slide 7: Phương pháp (Mixed-methods, sơ đồ 3 giai đoạn)
+  - [ ] Slide 8: Mẫu nghiên cứu (n≥200 + 8-12 PVS)
+  - [ ] Slide 9: Thang đo (bảng tóm tắt 8 biến)
+  - [ ] Slide 10: Kết quả Cronbach's Alpha + EFA
+  - [ ] Slide 11: Kết quả hồi quy (bảng hệ số, R²)
+  - [ ] Slide 12: Kiểm định giả thuyết H1-H3 (bảng tóm tắt)
+  - [ ] Slide 13: Kết quả phỏng vấn (6 chủ đề chính)
+  - [ ] Slide 14: Phân tích khoảng cách kỹ năng (biểu đồ radar SK_gap)
+  - [ ] Slide 15: Thảo luận (so sánh quốc tế vs. VN)
+  - [ ] Slide 16: Đề xuất giải pháp (4 nhóm: SV, trường, DN, chính sách)
+  - [ ] Slide 17: Hạn chế + Hướng nghiên cứu tương lai
+  - [ ] Slide 18: Kết luận
+  - [ ] Slide 19: Tài liệu tham khảo chính (10 bài)
+  - [ ] Slide 20: Cảm ơn + Q&A
+- [ ] **Tập trình bày:**
+  - [ ] Lần 1: Tự trình bày trước gương/quay video (10-15 phút)
+  - [ ] Lần 2: Trình bày trước 2-3 bạn, nhận góp ý
+  - [ ] Lần 3: Trình bày trước GVHD (nếu được)
+- [ ] **Chuẩn bị trả lời câu hỏi hội đồng:**
+  - Tham khảo 10 câu hỏi mô phỏng trong `docs/reviews/review.md`
+  - [ ] Viết dàn ý trả lời cho từng câu (2-3 ý chính)
+  - [ ] Tập trả lời với bạn (đóng vai hội đồng)
+
 ---
 
 ## Lịch gặp GVHD (8 lần)

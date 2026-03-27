@@ -45,7 +45,7 @@ Quy trinh nghien cuu duoc thuc hien theo sau buoc chinh:
 
 **Buoc 1 — Tong quan ly thuyet va xay dung khung nghien cuu:** Tong hop cac ly thuyet nen tang, phan tich cac nghien cuu truoc, xac dinh khoang trong nghien cuu va de xuat mo hinh nghien cuu (da trinh bay tai Chuong 1).
 
-**Buoc 2 — Xay dung cong cu nghien cuu:** Thiet ke bang hoi Likert 5 diem voi 28 items do luong 6 bien nghien cuu; thiet ke bo cau hoi phong van ban cau truc cho 3 nhom doi tuong; GVHD duyet va gop y; pilot test voi 20-30 sinh vien de kiem tra su ro rang va do tin cay so bo.
+**Buoc 2 — Xay dung cong cu nghien cuu:** Thiet ke bang hoi gom 32 items Likert 5 diem do luong 6 bien chinh (DIS, AUG, SKG, AIC, CRD, MUL), 6 items bo sung do luong 2 bien mo ta (ANX, LSE), ma tran ky nang AI (SK1-SK8), 4 cau tinh huong (SC1-SC4), va 13 cau nhan khau hoc; thiet ke bo cau hoi phong van ban cau truc cho 3 nhom doi tuong; GVHD duyet va gop y; pilot test voi 20-30 sinh vien de kiem tra su ro rang va do tin cay so bo.
 
 **Buoc 3 — Thu thap du lieu dinh luong:** Phat khao sat qua nhieu kenh (Google Forms, nhom lop, fanpage, email khoa); thoi gian 3-4 tuan; muc tieu n >= 200.
 
@@ -84,13 +84,13 @@ Viec chon ba nhom doi tuong phong van giup tao ra su tam giac hoa du lieu (data 
 
 ### 2.2.1. Du lieu so cap — Khao sat dinh luong
 
-**Cong cu:** Bang hoi tu dien (self-administered questionnaire) duoc thiet ke tren nen tang Google Forms hoac tuong duong. Bang hoi bao gom hai phan chinh: phan thong tin nhan khau hoc (10 cau hoi) va phan do luong cac bien nghien cuu (28 items thang do Likert 5 diem, tu 1 = "Hoan toan khong dong y" den 5 = "Hoan toan dong y").
+**Cong cu:** Bang hoi tu dien (self-administered questionnaire) duoc thiet ke tren nen tang Google Forms hoac tuong duong. Bang hoi bao gom nhieu phan: (1) thong tin nhan khau hoc (13 cau hoi, D1-D13); (2) 32 items thang do Likert 5 diem do luong 6 bien chinh (tu 1 = "Hoan toan khong dong y" den 5 = "Hoan toan dong y"); (3) 6 items Likert bo sung do luong 2 bien mo ta (ANX — Lo au Nghe nghiep, LSE — Tu tin Hoc hoi); (4) Ma tran tu danh gia ky nang AI (SK1-SK8, moi ky nang danh gia 2 chieu: thanh thao va quan trong); (5) 4 cau hoi tinh huong (SC1-SC4); (6) 2 cau kiem tra su tap trung (attention check, AC1-AC2); va (7) 2 cau hoi mo. Tong cong khoang 75 items.
 
-**Pilot test:** Truoc khi phat chinh thuc, bang hoi duoc kiem tra thu voi 20-30 sinh vien nham: (1) kiem tra su ro rang va de hieu cua cau hoi; (2) do thoi gian hoan thanh (muc tieu 10-15 phut); (3) chay Cronbach's Alpha so bo cho tung thang do; (4) dieu chinh cau chu hoac loai items khong phu hop. Viec pilot test la buoc bat buoc de dam bao chat luong cong cu nghien cuu.
+**Pilot test:** Truoc khi phat chinh thuc, bang hoi duoc kiem tra thu voi 20-30 sinh vien nham: (1) kiem tra su ro rang va de hieu cua cau hoi; (2) do thoi gian hoan thanh (muc tieu 15-20 phut); (3) chay Cronbach's Alpha so bo cho tung thang do; (4) dieu chinh cau chu hoac loai items khong phu hop. Viec pilot test la buoc bat buoc de dam bao chat luong cong cu nghien cuu.
 
 **Quy trinh phat:** Bang hoi duoc phat qua toi thieu 5 kenh: (1) nhom lop tren Zalo/Facebook; (2) fanpage sinh vien cua cac truong; (3) email khoa gui cho sinh vien; (4) phat truc tiep giay tai lop (tang muc do nghiem tuc); (5) lien he phong cong tac sinh vien. Du lieu duoc thu thap trong 3-4 tuan, chia lam 3 dot de kiem soat tien do.
 
-**Kiem soat chat luong:** De dam bao chat luong du lieu, mot so bien phap duoc ap dung: (1) thiet ke cau hoi kiem tra su tap trung (attention check items); (2) su dung items ma hoa nguoc (reverse-coded items) de phat hien nguoi tra loi theo khuon mau (straight-lining); (3) loai phieu tra loi trong thoi gian qua ngan (duoi 3 phut); (4) thu them 20-30% du phong (muc tieu 240-250 phieu) de bu dap cho phieu khong hop le.
+**Kiem soat chat luong:** De dam bao chat luong du lieu, mot so bien phap duoc ap dung: (1) thiet ke 2 cau hoi kiem tra su tap trung (attention check): AC1 yeu cau chon dap an cu the, AC2 kiem tra viec doc ky cau hoi — phieu khong dat se bi loai; (2) su dung 2 items ma hoa nguoc (reverse-coded items): DIS6_R ("Toi khong nghi rang AI co the thay the duoc bat ky phan nao trong cong viec ma toi huong toi") va AUG6_R ("Toi khong thay AI mang lai loi ich gi dang ke cho cong viec cua sinh vien moi ra truong") de phat hien nguoi tra loi theo khuon mau (straight-lining) — khi nhap SPSS, diem cac items nay duoc dao nguoc (6 - diem tra loi); (3) loai phieu tra loi trong thoi gian qua ngan (duoi 3 phut); (4) thu them 20-30% du phong (muc tieu 240-260 phieu) de bu dap cho phieu khong hop le.
 
 ### 2.2.2. Du lieu so cap — Phong van sau ban cau truc
 
@@ -156,11 +156,14 @@ Ket qua bao gom: he so hoi quy chuan hoa (Beta), he so xac dinh (R-squared va Ad
 - *Buoc 2:* AIC + MUL → CRD. Kiem tra su thay doi R² khi them MUL.
 - *Buoc 3:* AIC + MUL + (AIC x MUL) → CRD. Kiem tra su thay doi R² khi them bien tuong tac. Neu Delta R² o Buoc 3 co y nghia thong ke (p < 0.05), ket luan hieu ung dieu tiet ton tai.
 
-**Buoc 7 — Kiem dinh bo sung:**
+**Buoc 7 — Kiem dinh bo sung va phan tich mo rong:**
 
 - *t-test doc lap (Independent samples t-test):* So sanh diem trung binh career readiness giua nam va nu.
 - *ANOVA mot yeu to (One-way ANOVA):* So sanh diem trung binh career readiness theo nganh hoc. Neu F-test co y nghia (p < 0.05), thuc hien kiem dinh hau nghiem (post-hoc) Tukey hoac Bonferroni de xac dinh nhom nao khac biet.
 - So sanh theo tinh trang lam viec (da di lam vs. chua di lam) va theo muc do su dung AI.
+- *Phan tich Skills Gap (SK_gap):* Voi moi ky nang AI (SK1-SK8), tinh SK_gap_i = SK_i_B (quan trong) - SK_i_A (thanh thao). Tinh SK_gap_mean = trung binh cua 8 skill gap. Xep hang SK_gap tu cao den thap de xac dinh ky nang nao can duoc uu tien dao tao. So sanh SK_gap_mean theo nganh hoc (ANOVA) de xac dinh nhom sinh vien nao co khoang cach ky nang lon nhat. Ket qua nay bo sung cho thang do SKG (do khoang cach ky nang theo nhan thuc chung) bang du lieu chi tiet ve tung ky nang cu the, giup tra loi RQ2 mot cach cu the hon.
+- *Thong ke mo ta ANX va LSE:* Tinh trung binh, do lech chuan, phan bo diem cua ANX_mean va LSE_mean. Phan tich tuong quan Pearson giua ANX, LSE voi cac bien chinh (DIS, AUG, SKG, AIC, CRD, MUL). Luu y: ANX va LSE la bien mo ta bo sung, chi phan tich o muc thong ke mo ta va tuong quan, khong dua vao mo hinh hoi quy chinh.
+- *Phan tich cau hoi tinh huong (SC1-SC4):* Thong ke tan suat (frequency analysis) cho SC1 va SC2 de mo ta cac kieu ung pho (coping strategy) va hanh vi y dinh cua sinh vien. Phan tich SC3 (san sang dau tu thoi gian) va SC4 (trai nghiem gan gui) nhu bien kiem soat hoac bien nhom.
 
 ### 2.3.2. Phan tich du lieu dinh tinh (Thematic Analysis)
 
@@ -254,17 +257,33 @@ Nhung van de nay la co so de thiet ke cong cu nghien cuu (thang do va cau hoi ph
 
 ### 2.5.1. Tong quan cac bien nghien cuu
 
-Nghien cuu su dung 6 bien chinh, duoc do luong boi 28 items thang do Likert 5 diem (1 = "Hoan toan khong dong y" den 5 = "Hoan toan dong y"):
+Nghien cuu su dung 6 bien chinh va 2 bien mo ta bo sung, duoc do luong boi tong cong 38 items thang do Likert 5 diem (1 = "Hoan toan khong dong y" den 5 = "Hoan toan dong y"). Ngoai ra, cong cu con bao gom ma tran ky nang AI (SK1-SK8), cau hoi tinh huong (SC1-SC4), va cau hoi kiem tra (AC1-AC2).
+
+**A. Cac bien chinh trong mo hinh (6 bien, 32 items Likert):**
 
 | Bien | Ky hieu | Loai | So items | Nguon tham khao chinh |
 |------|---------|------|----------|-----------------------|
-| Nhan thuc AI Displacement | DIS | Doc lap | 5 | Brynjolfsson et al. (2025); Eloundou et al. (2023) |
-| Nhan thuc AI Augmentation | AUG | Doc lap | 5 | ILO/Gmyrek et al. (2023); Brynjolfsson et al. (2025) |
+| Nhan thuc AI Displacement | DIS | Doc lap | 5 + 1R | Brynjolfsson et al. (2025); Eloundou et al. (2023) |
+| Nhan thuc AI Augmentation | AUG | Doc lap | 5 + 1R | ILO/Gmyrek et al. (2023); Brynjolfsson et al. (2025) |
 | Khoang cach Ky nang | SKG | Doc lap | 5 | Portocarrero Ramos et al. (2025); Forbes et al. (2025) |
-| Nang luc AI Ca nhan | AIC | Doc lap | 4 | Portocarrero Ramos et al. (2025) |
+| Nang luc AI Ca nhan | AIC | Doc lap | 5 | Portocarrero Ramos et al. (2025) |
 | San sang Nghe nghiep | CRD | Phu thuoc | 5 | Bankins et al. (2024); Portocarrero Ramos et al. (2025) |
-| Nhan thuc Da chieu | MUL | Dieu tiet | 4 | Task-based framework; ILO (2023) |
-| **TONG** | | | **28 items** | |
+| Nhan thuc Da chieu | MUL | Dieu tiet | 5 | Task-based framework; ILO (2023) |
+| **TONG BIEN CHINH** | | | **32 items** (gom 2 reverse-coded) | |
+
+*Ghi chu:* DIS va AUG moi thang do co 5 items chinh cong 1 item ma hoa nguoc (DIS6_R va AUG6_R). AIC tang tu 4 len 5 items (bo sung AIC5 — ket hop nhieu cong cu AI). MUL tang tu 4 len 5 items (bo sung MUL5 — hieu ca mat tich cuc lan tieu cuc).
+
+**B. Cac bien mo ta bo sung (2 bien, 6 items Likert):**
+
+| Bien | Ky hieu | Loai | So items | Nguon tham khao chinh |
+|------|---------|------|----------|-----------------------|
+| Lo au Nghe nghiep (AI Career Anxiety) | ANX | Mo ta bo sung | 3 | Career anxiety literature; bo sung chieu cam xuc |
+| Tu tin Hoc hoi (Learning Self-Efficacy) | LSE | Mo ta bo sung | 3 | Bandura (1977/1997) — Self-efficacy theory |
+| **TONG BIEN BO SUNG** | | | **6 items** | |
+
+Bien ANX do luong muc do lo au, bat an cua sinh vien ve tuong lai nghe nghiep do tac dong cua AI. Bien LSE do luong muc do tu tin cua sinh vien ve kha nang hoc va lam chu cac ky nang AI moi (khac voi AIC — do ky nang hien tai, LSE do niem tin ve kha nang hoc hoi). Hai bien nay duoc phan tich o muc thong ke mo ta va tuong quan, khong dua vao mo hinh hoi quy chinh (H1, H2, H3). Ket qua ANX va LSE giup lam phong phu buc tranh "tac dong da chieu" bao gom ca chieu cam xuc va chieu nang luc thich ung, bo sung cho cac ket qua dinh luong chinh.
+
+**TONG CONG:** 38 items Likert (32 chinh + 6 bo sung).
 
 Tat ca cac thang do deu duoc tu phat trien dua tren cac nghien cuu tham khao, dieu chinh cho phu hop voi boi canh sinh vien Viet Nam. Day la thang do de xuat va can duoc kiem chung qua pilot test va phan tich do tin cay (Cronbach's Alpha) truoc khi su dung chinh thuc.
 
@@ -283,6 +302,7 @@ Nguon tham khao: Brynjolfsson va cong su (2025) — khung automation vs. augment
 | DIS3 | Mot so vi tri tuyen dung dau vao (entry-level) da yeu cau it nhan su hon vi co AI |
 | DIS4 | Trong 5 nam toi, AI se thay the dang ke cac cong viec co tinh lap di lap lai ma SV moi ra truong thuong dam nhan |
 | DIS5 | Sinh vien cam thay ap luc canh tranh voi AI trong viec tim kiem viec lam phu hop |
+| DIS6_R | Khong nghi rang AI co the thay the duoc bat ky phan nao trong cong viec ma minh huong toi | *(Reverse-coded: khi nhap SPSS, dao nguoc diem = 6 - diem tra loi)* |
 
 **Bien 2 — Nhan thuc ve AI Augmentation (AUG)**
 
@@ -297,6 +317,7 @@ Nguon tham khao: ILO/Gmyrek va cong su (2023) — khung augmentation; Brynjolfss
 | AUG3 | AI se tao ra nhieu loai hinh cong viec moi ma truoc day chua ton tai |
 | AUG4 | Nhung nguoi biet su dung AI co loi the canh tranh lon hon trong thi truong lao dong |
 | AUG5 | AI ho tro SV moi ra truong phat trien nhanh hon trong su nghiep nho tu dong hoa cac nhiem vu thu cong |
+| AUG6_R | Khong thay AI mang lai loi ich gi dang ke cho cong viec cua sinh vien moi ra truong | *(Reverse-coded: khi nhap SPSS, dao nguoc diem = 6 - diem tra loi)* |
 
 **Bien 3 — Khoang cach Ky nang (Skill Gap - SKG)**
 
@@ -320,10 +341,11 @@ Nguon tham khao: Portocarrero Ramos va cong su (2025) — AI skills va employabi
 
 | Ma | Noi dung item |
 |----|--------------|
-| AIC1 | Co the su dung thanh thao it nhat mot cong cu AI (ChatGPT, Gemini, Copilot, Midjourney) de ho tro hoc tap/cong viec |
+| AIC1 | Co the su dung thanh thao it nhat mot cong cu AI (ChatGPT, Gemini, Copilot, Midjourney, Claude) de ho tro hoc tap/cong viec |
 | AIC2 | Biet cach viet chi thi (prompt) hieu qua de lay ket qua tot tu cong cu AI |
 | AIC3 | Co kha nang danh gia va kiem tra tinh chinh xac cua thong tin do AI tao ra truoc khi su dung |
 | AIC4 | Thuong xuyen cap nhat kien thuc va ky nang moi ve AI thong qua tu hoc, khoa hoc, hoac thuc hanh |
+| AIC5 | Co the ket hop nhieu cong cu AI khac nhau de hoan thanh mot nhiem vu phuc tap (vi du: dung AI nghien cuu + AI viet + AI trinh bay) |
 
 **Bien 5 — Muc do San sang Nghe nghiep (Career Readiness - CRD) — BIEN PHU THUOC**
 
@@ -351,15 +373,88 @@ Nguon tham khao: Task-based framework (Autor, 2013 [⚠]); khung augmentation vs
 | MUL2 | Nhan thuc rang tac dong cua AI khac nhau tuy theo tung nganh nghe va tung nhiem vu cu the |
 | MUL3 | Thuong tim hieu thong tin tu nhieu nguon khac nhau de co cai nhin toan dien ve AI va viec lam |
 | MUL4 | Co the phan tich duoc trong cong viec minh huong toi, nhiem vu nao AI co the lam thay va nhiem vu nao can su sang tao cua con nguoi |
+| MUL5 | De thich ung voi AI, can phai hieu ro ca mat tich cuc lan tieu cuc cua no, chu khong chi tap trung vao mot phia |
 
-### 2.5.3. Phieu thong tin nhan khau hoc
+**Bien bo sung 1 — Lo au Nghe nghiep (AI Career Anxiety - ANX) — BIEN MO TA BO SUNG**
 
-Ngoai cac thang do Likert, bang hoi con bao gom 10 cau hoi nhan khau hoc (D1-D10) thu thap thong tin ve gioi tinh, tuoi, truong dai hoc, nganh hoc, tinh trang hoc tap/cong viec, thoi gian da lam viec, muc do su dung AI, thu nhap, khu vuc, va nguon hoc ve AI. Cac bien nhan khau hoc nay dong vai tro la bien kiem soat (control variables) trong mo hinh hoi quy va duoc su dung de phan tich bo sung (so sanh nhom).
+Dinh nghia thao tac: Muc do lo au, bat an cua sinh vien ve tuong lai nghe nghiep do tac dong cua AI gay ra.
 
-### 2.5.4. Luu y ve thang do
+Co so ly thuyet: Career anxiety literature; bo sung chieu "cam xuc" (emotional dimension) trong khai niem "tac dong da chieu" ma de tai huong den. Ve mat ly thuyet, ANX co the dong vai tro trung gian: nhan thuc AI thay the (DIS) lam tang lo au (ANX), tu do lam giam su san sang nghe nghiep (CRD).
 
-Can nhan manh rang tat ca 6 thang do (DIS, AUG, SKG, AIC, CRD, MUL) deu la thang do tu phat trien (self-developed scales) dua tren cac nghien cuu truoc, chua phai la thang do da duoc validate quoc te. Do do, viec pilot test va kiem tra do tin cay (Cronbach's Alpha), do gia tri (EFA) la dac biet quan trong truoc khi su dung chinh thuc. Ket qua cua qua trinh kiem dinh thang do se duoc bao cao chi tiet trong Chuong 3. Day la mot han che can duoc ghi nhan, va cac nghien cuu tiep theo co the kiem chung va hoan thien cac thang do nay.
+*Luu y:* ANX la bien mo ta bo sung, khong phai bien chinh trong mo hinh. Phan tich ANX chi o muc thong ke mo ta va tuong quan, khong dua vao kiem dinh gia thuyet H1, H2, H3.
+
+| Ma | Noi dung item |
+|----|--------------|
+| ANX1 | Thuong cam thay lo lang khi nghi ve tuong lai nghe nghiep cua minh trong boi canh AI phat trien manh me |
+| ANX2 | Viec doc tin tuc hoac nghe nguoi khac noi ve AI thay the con nguoi khien cam thay bat an ve con duong su nghiep |
+| ANX3 | Doi khi cam thay mat phuong huong ve viec nen hoc gi, lam gi de khong bi AI "vuot mat" trong cong viec |
+
+**Bien bo sung 2 — Tu tin Hoc hoi (Learning Self-Efficacy - LSE) — BIEN MO TA BO SUNG**
+
+Dinh nghia thao tac: Muc do tu tin cua sinh vien ve kha nang hoc va lam chu cac ky nang AI moi. LSE khac voi AIC: AIC do ky nang AI hien tai, con LSE do niem tin ve kha nang hoc hoi trong tuong lai.
+
+Co so ly thuyet: Self-efficacy theory (Bandura, 1977/1997 [⚠]) — la predictor manh cua career adaptability va willingness to reskill.
+
+*Luu y:* LSE la bien mo ta bo sung, khong phai bien chinh trong mo hinh. Phan tich LSE chi o muc thong ke mo ta va tuong quan, khong dua vao kiem dinh gia thuyet H1, H2, H3.
+
+| Ma | Noi dung item |
+|----|--------------|
+| LSE1 | Tu tin rang minh co kha nang hoc bat ky cong cu AI moi nao trong vong vai tuan neu can |
+| LSE2 | Khi gap mot cong nghe AI moi va phuc tap, khong ngai kho khan ma san sang thu va hoc hoi |
+| LSE3 | Tin rang voi no luc, co the bat kip su thay doi cua cong nghe AI du hien tai chua gioi lam |
+
+### 2.5.3. Ma tran Tu danh gia Ky nang AI (Skills Self-Assessment Matrix)
+
+Ngoai thang do SKG do khoang cach ky nang theo nhan thuc chung, nghien cuu bo sung ma tran tu danh gia ky nang AI (SK1-SK8) nham do luong skill gap cu the cho tung ky nang. Voi moi ky nang, nguoi tra loi danh gia theo 2 chieu: (A) Muc do thanh thao hien tai va (B) Muc do quan trong cua ky nang do cho cong viec huong toi, deu tren thang 5 diem (1 = Rat thap/Khong quan trong, 5 = Rat cao/Cuc ky quan trong).
+
+| Ma | Ky nang AI |
+|----|-----------|
+| SK1 | Viet chi thi (prompt) cho AI hieu qua |
+| SK2 | Phan tich du lieu bang cong cu AI (vi du: dung AI de xu ly Excel, thong ke) |
+| SK3 | Tao noi dung / viet bai voi ho tro AI (content creation) |
+| SK4 | Lap trinh / viet code voi AI (GitHub Copilot, ChatGPT code) |
+| SK5 | Danh gia va kiem tra do chinh xac cua output AI (critical evaluation) |
+| SK6 | Su dung AI cho nghien cuu va hoc tap (tim tai lieu, tom tat, dich) |
+| SK7 | Lam viec ket hop con nguoi - AI hieu qua (human-AI collaboration) |
+| SK8 | Hieu biet ve dao duc AI, bien kien (bias), ban quyen, quyen rieng tu |
+
+**Cach tinh skill gap:** Voi moi ky nang i, SK_gap_i = SK_i_B (quan trong) - SK_i_A (thanh thao). Neu SK_gap > 0: ky nang do quan trong nhung sinh vien chua thanh thao, can dao tao. SK_gap_mean la trung binh cua 8 skill gap, do luong tong the muc do chenh lech ky nang. Ket qua nay bo sung truc tiep cho viec tra loi RQ2: "Khoang cach ky nang lon nhat nam o dau?" — xep hang SK_gap tu cao den thap cho danh sach ky nang can uu tien dao tao.
+
+### 2.5.4. Cau hoi Tinh huong va Hanh vi Y dinh (Scenario — SC1-SC4)
+
+Phan nay gom 4 cau hoi tinh huong, yeu cau nguoi tra loi tuong tuong minh trong cac tinh huong cu the va chon phuong an phan ung gan nhat. Muc dich la thu thap du lieu hanh vi y dinh (behavioral intention) bo sung cho du lieu nhan thuc tu cac thang do Likert.
+
+| Ma | Noi dung | Muc dich do luong |
+|----|---------|-------------------|
+| SC1 | Gia su AI co the thuc hien 70% nhiem vu trong cong viec ban huong toi. Ban se phan ung nhu the nao? (5 lua chon) | Coping strategy (thich ung / chuyen doi / tran / phu nhan) |
+| SC2 | Neu cong ty thong bao cat giam 30% vi tri entry-level do ung dung AI, ban se lam gi truoc tien? (5 lua chon) | Behavioral intention khi doi mat tu dong hoa |
+| SC3 | San sang danh bao nhieu gio moi tuan de hoc them ky nang AI (ngoai gio hoc/lam viec)? (5 muc) | Willingness to invest (thoi gian) |
+| SC4 | Co biet ai trong gia dinh, ban be, dong nghiep da bi mat viec/giam luong/doi cong viec vi AI khong? (4 lua chon) | Vicarious experience (trai nghiem gan gui) — phan biet nhom lo ngai tu thuc te vs. tu truyen thong |
+
+Du lieu SC1-SC2 duoc phan tich bang thong ke tan suat (frequency analysis). SC3 va SC4 co the duoc su dung lam bien kiem soat hoac bien nhom (grouping variable) trong phan tich bo sung.
+
+### 2.5.5. Phieu thong tin nhan khau hoc
+
+Ngoai cac thang do Likert, bang hoi con bao gom 13 cau hoi nhan khau hoc (D1-D13) thu thap thong tin ve gioi tinh, tuoi, truong dai hoc, nganh hoc, tinh trang hoc tap/cong viec, thoi gian da lam viec, muc do su dung AI, thu nhap, khu vuc, nguon hoc ve AI, xep loai hoc luc/GPA (D11), so gio su dung AI moi tuan (D12), va checklist cong cu AI da su dung (D13). Ba cau D11-D13 duoc bo sung nham: (1) D11 la proxy cho nang luc hoc thuat, giam omitted variable bias trong mo hinh hoi quy; (2) D12 do thoi gian su dung AI cu the (behavioral proxy khach quan hon so voi D7 chi do "muc do thuong xuyen"); (3) D13 do "breadth of AI usage" — so luong cong cu AI da su dung, tinh bien D13_count. Cac bien nhan khau hoc nay dong vai tro la bien kiem soat (control variables) trong mo hinh hoi quy va duoc su dung de phan tich bo sung (so sanh nhom).
+
+### 2.5.6. Luu y ve thang do
+
+Can nhan manh rang tat ca 8 thang do (6 bien chinh: DIS, AUG, SKG, AIC, CRD, MUL va 2 bien bo sung: ANX, LSE) deu la thang do tu phat trien (self-developed scales) dua tren cac nghien cuu truoc, chua phai la thang do da duoc validate quoc te. Do do, viec pilot test va kiem tra do tin cay (Cronbach's Alpha), do gia tri (EFA) la dac biet quan trong truoc khi su dung chinh thuc. Ket qua cua qua trinh kiem dinh thang do se duoc bao cao chi tiet trong Chuong 3. Day la mot han che can duoc ghi nhan, va cac nghien cuu tiep theo co the kiem chung va hoan thien cac thang do nay.
+
+## 2.6. Dao duc nghien cuu (Research Ethics)
+
+Nghien cuu nay tuan thu cac nguyen tac dao duc nghien cuu co ban, dam bao quyen loi va su an toan cua nguoi tham gia:
+
+**Dong thuan tham gia (Informed Consent):** Truoc khi tham gia khao sat, nguoi tra loi duoc cung cap day du thong tin ve muc dich nghien cuu, thoi gian du kien, quyen tu choi tham gia, va cam ket bao mat. Trang dau cua Google Form trinh bay ro cac thong tin nay va yeu cau nguoi tra loi xac nhan dong y truoc khi tiep tuc. Doi voi phong van sau, phieu dong thuan (informed consent form) duoc gui truoc it nhat 3 ngay va duoc ky truoc khi bat dau phong van. Ghi am chi duoc thuc hien khi co su dong y bang loi cua nguoi tham gia.
+
+**An danh va Bao mat (Anonymity and Confidentiality):** Khao sat hoan toan an danh — khong thu thap email, ho ten, hoac bat ky thong tin dinh danh ca nhan nao. Du lieu phong van duoc ma hoa (vi du: "Nguoi tham gia SV03", "PV-HR01") va ten, truong, cong ty duoc thay the bang ky hieu khi trinh bay ket qua. File ghi am va ban chep phong van duoc luu tru bao mat, chi nghien cuu vien va giang vien huong dan co quyen truy cap.
+
+**Quyen tu choi va Rut lui (Right to Withdraw):** Nguoi tham gia co quyen dung tra loi bat cu luc nao ma khong can giai thich ly do va khong chiu bat ky hau qua nao. Dieu nay duoc ghi ro trong phan gioi thieu khao sat va trong phieu dong thuan phong van.
+
+**Su dung du lieu:** Du lieu thu thap chi duoc su dung cho muc dich nghien cuu khoa hoc trong khuon kho de tai nay. Ket qua duoc trinh bay o dang tong hop (thong ke nhom), khong cong bo thong tin ca nhan cua bat ky nguoi tham gia nao.
+
+**Giam thieu rui ro:** Cac cau hoi trong bang hoi va phong van khong lien quan den thong tin nhay cam. Tuy nhien, mot so cau hoi ve lo au nghe nghiep (ANX) co the gay khong thoai mai cho nguoi tra loi. De giam thieu, nghien cuu su dung huong dan nhe nhang ("Khong co cau tra loi dung hay sai — ban hay tra loi theo suy nghi that cua minh") va nhac lai quyen tu choi tra loi bat ky cau hoi nao.
 
 ---
 
-*Tom tat Chuong 2: Chuong nay da trinh bay chi tiet thiet ke nghien cuu hon hop tuan tu giai thich, quy trinh thu thap du lieu (khao sat n >= 200 va phong van 8-12 nguoi), pipeline phan tich du lieu (SPSS 7 buoc va thematic analysis 6 buoc), thuc trang AI va thi truong lao dong (tu toan cau den Viet Nam den sinh vien moi ra truong), va 6 thang do voi 28 items. Chuong 3 tiep theo se trinh bay ket qua phan tich du lieu va thao luan.*
+*Tom tat Chuong 2: Chuong nay da trinh bay chi tiet thiet ke nghien cuu hon hop tuan tu giai thich, quy trinh thu thap du lieu (khao sat n >= 200 va phong van 8-12 nguoi), pipeline phan tich du lieu (SPSS 7 buoc va thematic analysis 6 buoc), thuc trang AI va thi truong lao dong (tu toan cau den Viet Nam den sinh vien moi ra truong), 6 thang do chinh voi 32 items va 2 thang do bo sung (ANX, LSE) voi 6 items, ma tran ky nang AI (SK1-SK8), 4 cau tinh huong (SC1-SC4), va cac bien phap dam bao dao duc nghien cuu. Tong cong khoang 75 items, thoi gian hoan thanh 15-20 phut. Chuong 3 tiep theo se trinh bay ket qua phan tich du lieu va thao luan.*
